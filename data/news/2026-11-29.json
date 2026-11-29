@@ -1,0 +1,262 @@
+{
+ "versao": 1,
+ "dia": "2026-11-29",
+ "gerado_em": "2026-11-29T16:18:15Z",
+ "fontes": {
+  "catalogo": [
+   "2026-11-22",
+   "2026-11-29"
+  ],
+  "trafego": null
+ },
+ "citacao": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-11-29",
+ "licenca": "CC BY 4.0",
+ "estado": null,
+ "principal": "preco:deepseek/deepseek-v4.1-flash-20260910",
+ "eventos": [
+  {
+   "tipo": "preco",
+   "slug": "deepseek/deepseek-v4.1-flash-20260910",
+   "id": "deepseek/deepseek-v4.1-flash",
+   "nome": "DeepSeek V4.1 Flash",
+   "lab": "DeepSeek",
+   "vendor": "deepseek",
+   "dados": {
+    "de": 0.0887,
+    "para": 0.18,
+    "variacao_pct": 102.9,
+    "entrada_de": 0.0507,
+    "entrada_para": 0.051,
+    "saida_de": 0.2028,
+    "saida_para": 0.567,
+    "desde": "2026-11-28"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 6.75,
+     "rank_7d": 3,
+     "pico_share": 23.843,
+     "semanas_com_volume": 10
+    },
+    "laboratorio": {
+     "share_tokens": 41.09,
+     "share_gasto": 7.35,
+     "lider": {
+      "slug": "deepseek/deepseek-v4.1-flash-20261017",
+      "nome": "DeepSeek V4.1 Flash 1017",
+      "share_7d": 26.26,
+      "preco_misto": 0.152
+     }
+    }
+   },
+   "relevancia": 60
+  },
+  {
+   "tipo": "preco",
+   "slug": "z-ai/glm-5.2-20260616",
+   "id": "z-ai/glm-5.2",
+   "nome": "GLM 5.2",
+   "lab": "Z.ai (GLM)",
+   "vendor": "z-ai",
+   "dados": {
+    "de": 1.07,
+    "para": 1.7053,
+    "variacao_pct": 59.4,
+    "entrada_de": 0.62,
+    "entrada_para": 0.007,
+    "saida_de": 2.42,
+    "saida_para": 6.8,
+    "desde": "2026-11-28"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.41,
+     "rank_7d": 34,
+     "pico_share": 6.065,
+     "semanas_com_volume": 22
+    },
+    "laboratorio": {
+     "share_tokens": 8.39,
+     "share_gasto": 3.58,
+     "lider": {
+      "slug": "z-ai/glm-5.3-flash-20260826",
+      "nome": "GLM 5.3 Flash",
+      "share_7d": 4.9,
+      "preco_misto": 0.2375
+     }
+    }
+   },
+   "relevancia": 33
+  },
+  {
+   "tipo": "preco",
+   "slug": "thinkingmachines/inkling-2-small-20261107",
+   "id": "thinkingmachines/inkling-2-small",
+   "nome": "Inkling 2 Small",
+   "lab": "Thinking Machines",
+   "vendor": "thinkingmachines",
+   "dados": {
+    "de": 0.475,
+    "para": 0.2375,
+    "variacao_pct": -50.0,
+    "entrada_de": 0.3,
+    "entrada_para": 0.15,
+    "saida_de": 1.0,
+    "saida_para": 0.5,
+    "desde": "2026-11-28"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.67,
+     "rank_7d": 26,
+     "pico_share": 0.542,
+     "semanas_com_volume": 1
+    },
+    "laboratorio": null
+   },
+   "relevancia": 32
+  },
+  {
+   "tipo": "removido",
+   "slug": "moonshotai/kimi-k2",
+   "id": "moonshotai/kimi-k2",
+   "nome": "Kimi K2 0711",
+   "lab": "Moonshot AI",
+   "vendor": "moonshotai",
+   "dados": {
+    "visto_em": "2026-11-28",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 3.349,
+     "semanas_com_volume": 14
+    },
+    "laboratorio": {
+     "share_tokens": 2.33,
+     "share_gasto": 7.54,
+     "lider": {
+      "slug": "moonshotai/kimi-k3.1-pro-20261023",
+      "nome": "Kimi K3.1 Pro",
+      "share_7d": 1.44,
+      "preco_misto": 2.2808
+     }
+    }
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "preco",
+   "slug": "google/gemma-4-26b-a4b-it-20260403",
+   "id": "google/gemma-4-26b-a4b-it",
+   "nome": "Gemma 4 26B A4B",
+   "lab": "Google",
+   "vendor": "google",
+   "dados": {
+    "de": 0.1425,
+    "para": 0.1069,
+    "variacao_pct": -25.0,
+    "entrada_de": 0.09,
+    "entrada_para": 0.0675,
+    "saida_de": 0.3,
+    "saida_para": 0.225,
+    "desde": "2026-11-28"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.19,
+     "rank_7d": 48,
+     "pico_share": 0.737,
+     "semanas_com_volume": 32
+    },
+    "laboratorio": {
+     "share_tokens": 2.51,
+     "share_gasto": 5.9,
+     "lider": {
+      "slug": "google/gemini-3.8-flash-20260902",
+      "nome": "Gemini 3.8 Flash",
+      "share_7d": 0.7,
+      "preco_misto": 1.65
+     }
+    }
+   },
+   "relevancia": 26
+  },
+  {
+   "tipo": "preco",
+   "slug": "qwen/qwen3.5-9b-20260310",
+   "id": "qwen/qwen3.5-9b",
+   "nome": "Qwen3.5-9B",
+   "lab": "Qwen",
+   "vendor": "qwen",
+   "dados": {
+    "de": 0.1375,
+    "para": 0.095,
+    "variacao_pct": -30.9,
+    "entrada_de": 0.1,
+    "entrada_para": 0.085,
+    "saida_de": 0.25,
+    "saida_para": 0.125,
+    "desde": "2026-11-28"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.205,
+     "semanas_com_volume": 5
+    },
+    "laboratorio": {
+     "share_tokens": 1.25,
+     "share_gasto": 0.48,
+     "lider": {
+      "slug": "qwen/qwen3.8-flash-20260826",
+      "nome": "Qwen3.8 Flash",
+      "share_7d": 0.54,
+      "preco_misto": 0.23
+     }
+    }
+   },
+   "relevancia": 26
+  },
+  {
+   "tipo": "preco",
+   "slug": "nvidia/nemotron-3.5-lightning-20260807",
+   "id": "nvidia/nemotron-3.5-lightning",
+   "nome": "Nemotron 3.5 Lightning",
+   "lab": "NVIDIA",
+   "vendor": "nvidia",
+   "dados": {
+    "de": 0.1025,
+    "para": 0.0875,
+    "variacao_pct": -14.6,
+    "entrada_de": 0.07,
+    "entrada_para": 0.05,
+    "saida_de": 0.2,
+    "saida_para": 0.2,
+    "desde": "2026-11-28"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.49,
+     "rank_7d": 32,
+     "pico_share": 1.04,
+     "semanas_com_volume": 14
+    },
+    "laboratorio": {
+     "share_tokens": 3.98,
+     "share_gasto": 0.08,
+     "lider": {
+      "slug": "nvidia/nemotron-3.5-super-vl-20261015",
+      "nome": "Nemotron 3.5 Super VL",
+      "share_7d": 1.45,
+      "preco_misto": 0.2375
+     }
+    }
+   },
+   "relevancia": 24
+  }
+ ]
+}
