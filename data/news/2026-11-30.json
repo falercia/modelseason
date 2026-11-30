@@ -1,0 +1,369 @@
+{
+ "versao": 1,
+ "dia": "2026-11-30",
+ "gerado_em": "2026-11-30T20:16:53Z",
+ "fontes": {
+  "catalogo": [
+   "2026-11-23",
+   "2026-11-30"
+  ],
+  "trafego": null
+ },
+ "citacao": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-11-30",
+ "licenca": "CC BY 4.0",
+ "estado": null,
+ "principal": "novo:stepfun/step-5-20261130",
+ "eventos": [
+  {
+   "tipo": "novo",
+   "slug": "stepfun/step-5-20261130",
+   "id": "stepfun/step-5",
+   "nome": "Step 5",
+   "lab": "StepFun",
+   "vendor": "stepfun",
+   "dados": {
+    "criado": "2026-11-30",
+    "contexto": 1000000,
+    "preco_entrada": 1.0,
+    "preco_saida": 2.7,
+    "preco_misto": 1.425,
+    "raciocinio": true,
+    "raciocinio_obrigatorio": true,
+    "modalidade": "text+image+video->text",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 3.23,
+     "share_gasto": 5.43,
+     "lider": {
+      "slug": "stepfun/step-5-preview-20261008",
+      "nome": "Step 5 Preview",
+      "share_7d": 2.78,
+      "preco_misto": 1.425
+     }
+    }
+   },
+   "relevancia": 41
+  },
+  {
+   "tipo": "novo",
+   "slug": "inclusionai/ling-3.2-air-20261125",
+   "id": "inclusionai/ling-3.2-air",
+   "nome": "Ling 3.2 Air",
+   "lab": "InclusionAI",
+   "vendor": "inclusionai",
+   "dados": {
+    "criado": "2026-11-25",
+    "contexto": 262144,
+    "preco_entrada": 0.5,
+    "preco_saida": 1.0,
+    "preco_misto": 0.625,
+    "raciocinio": true,
+    "raciocinio_obrigatorio": false,
+    "modalidade": "text+image->text",
+    "pesos_abertos": true,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "lider": {
+      "slug": "inclusionai/ling-3.2-flash-20261113",
+      "nome": "Ling 3.2 Flash (free)",
+      "share_7d": 0.03,
+      "preco_misto": 0.0
+     }
+    }
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "preco",
+   "slug": "openai/gpt-oss-20b",
+   "id": "openai/gpt-oss-20b",
+   "nome": "gpt-oss-20b",
+   "lab": "OpenAI",
+   "vendor": "openai",
+   "dados": {
+    "de": 0.055,
+    "para": 0.1312,
+    "variacao_pct": 138.6,
+    "entrada_de": 0.03,
+    "entrada_para": 0.075,
+    "saida_de": 0.13,
+    "saida_para": 0.3,
+    "desde": "2026-11-29"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 2.903,
+     "semanas_com_volume": 49
+    },
+    "laboratorio": {
+     "share_tokens": 7.63,
+     "share_gasto": 11.73,
+     "lider": {
+      "slug": "openai/gpt-6-luna-20260922",
+      "nome": "GPT-6 Luna",
+      "share_7d": 3.55,
+      "preco_misto": 0.2
+     }
+    }
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "desativacao",
+   "slug": "upstage/solar-mini4-20260922",
+   "id": "upstage/solar-mini4",
+   "nome": "Solar Mini 4",
+   "lab": "Upstage",
+   "vendor": "upstage",
+   "dados": {
+    "data": "2026-12-03",
+    "anterior": null
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.6,
+     "rank_7d": 28,
+     "pico_share": 0.717,
+     "semanas_com_volume": 7
+    },
+    "laboratorio": null
+   },
+   "relevancia": 38
+  },
+  {
+   "tipo": "desativacao",
+   "slug": "fish-audio/s1-20260729",
+   "id": "fish-audio/s1",
+   "nome": "S1",
+   "lab": "Fish Audio",
+   "vendor": "fish-audio",
+   "dados": {
+    "data": "2026-12-31",
+    "anterior": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 35
+  },
+  {
+   "tipo": "removido",
+   "slug": "nvidia/nemotron-3.5-content-safety-20260604",
+   "id": "nvidia/nemotron-3.5-content-safety",
+   "nome": "Nemotron 3.5 Content Safety",
+   "lab": "NVIDIA",
+   "vendor": "nvidia",
+   "dados": {
+    "visto_em": "2026-11-29",
+    "expira": "2026-11-30"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 3.98,
+     "share_gasto": 0.08,
+     "lider": {
+      "slug": "nvidia/nemotron-3.5-super-vl-20261015",
+      "nome": "Nemotron 3.5 Super VL",
+      "share_7d": 1.45,
+      "preco_misto": 0.2375
+     }
+    }
+   },
+   "relevancia": 34
+  },
+  {
+   "tipo": "removido",
+   "slug": "inclusionai/ling-3.0-tiny-20260806",
+   "id": "inclusionai/ling-3.0-tiny",
+   "nome": "Ling 3.0 Tiny",
+   "lab": "InclusionAI",
+   "vendor": "inclusionai",
+   "dados": {
+    "visto_em": "2026-11-29",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "lider": {
+      "slug": "inclusionai/ling-3.2-flash-20261113",
+      "nome": "Ling 3.2 Flash (free)",
+      "share_7d": 0.03,
+      "preco_misto": 0.0
+     }
+    }
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "removido",
+   "slug": "moondream/moondream3-preview-20261013",
+   "id": "moondream/moondream3-preview",
+   "nome": "Moondream 3 Preview",
+   "lab": "Moondream",
+   "vendor": "moondream",
+   "dados": {
+    "visto_em": "2026-11-29",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "removido",
+   "slug": "moondream/moondream3.1-9b-a2b-20261013",
+   "id": "moondream/moondream3.1-9b-a2b",
+   "nome": "Moondream 3.1",
+   "lab": "Moondream",
+   "vendor": "moondream",
+   "dados": {
+    "visto_em": "2026-11-29",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "removido",
+   "slug": "nex-agi/nex-n2.5-mini-20260908",
+   "id": "nex-agi/nex-n2.5-mini",
+   "nome": "Nex-N2.5-Mini",
+   "lab": "Nex AGI",
+   "vendor": "nex-agi",
+   "dados": {
+    "visto_em": "2026-11-29",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "removido",
+   "slug": "nex-agi/nex-n2.5-pro-20260907",
+   "id": "nex-agi/nex-n2.5-pro",
+   "nome": "Nex-N2.5-Pro",
+   "lab": "Nex AGI",
+   "vendor": "nex-agi",
+   "dados": {
+    "visto_em": "2026-11-29",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.431,
+     "semanas_com_volume": 3
+    },
+    "laboratorio": null
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "removido",
+   "slug": "nex-agi/nex-n2.6-20261110",
+   "id": "nex-agi/nex-n2.6",
+   "nome": "Nex-N2.6",
+   "lab": "Nex AGI",
+   "vendor": "nex-agi",
+   "dados": {
+    "visto_em": "2026-11-29",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "contexto",
+   "slug": "stepfun/step-5-preview-20261008",
+   "id": "stepfun/step-5-preview",
+   "nome": "Step 5 Preview",
+   "lab": "StepFun",
+   "vendor": "stepfun",
+   "dados": {
+    "de": 1000000,
+    "para": 262144
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 2.78,
+     "rank_7d": 8,
+     "pico_share": 6.984,
+     "semanas_com_volume": 6
+    },
+    "laboratorio": {
+     "share_tokens": 3.23,
+     "share_gasto": 5.43
+    }
+   },
+   "relevancia": 21
+  },
+  {
+   "tipo": "alias",
+   "slug": "~moonshotai/kimi-pro-latest",
+   "id": "~moonshotai/kimi-pro-latest",
+   "nome": "Kimi Pro Latest",
+   "lab": "Moonshot AI",
+   "vendor": "moonshotai",
+   "dados": {
+    "alvo_slug": "moonshotai/kimi-k3.1-pro",
+    "alvo_nome": "Kimi K3.1 Pro",
+    "anterior": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 2.33,
+     "share_gasto": 7.54,
+     "lider": {
+      "slug": "moonshotai/kimi-k3.1-pro-20261023",
+      "nome": "Kimi K3.1 Pro",
+      "share_7d": 1.44,
+      "preco_misto": 2.2808
+     }
+    }
+   },
+   "relevancia": 15
+  },
+  {
+   "tipo": "contexto",
+   "slug": "baseten/bison-1-20261120",
+   "id": "baseten/bison-1",
+   "nome": "Bison 1",
+   "lab": "Baseten",
+   "vendor": "baseten",
+   "dados": {
+    "de": 32768,
+    "para": 135168
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 15
+  }
+ ]
+}
