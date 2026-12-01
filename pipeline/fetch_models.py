@@ -40,6 +40,11 @@ COLUNAS = [
 # snapshot novo. O resto (first_seen) e imutavel.
 MUTAVEIS = [c for c in COLUNAS if c not in ("canonical_slug", "first_seen")]
 
+# Benchmarks de terceiros: quando a fonte para de publicar um indice (em 12/2026 o
+# catalogo passou a trazer coding_index e agentic_index nulos para todos os modelos),
+# vale o ultimo valor conhecido, em vez de apagar o historico. Valor novo sempre ganha.
+BENCHMARKS = ["aa_intelligence", "aa_coding", "aa_agentic", "da_elo_models", "da_categorias"]
+
 
 def num(v):
     """Converte string de preco em float. Devolve None para ausente, invalido ou negativo."""
@@ -160,7 +165,20 @@ def main() -> int:
 
         # Sobrescreve os campos mutaveis dos modelos ainda listados.
         comuns = list(atuais & conhecidos)
-        velho.loc[comuns, MUTAVEIS] = novo_i.loc[comuns, MUTAVEIS]
+        # Coluna por coluna: o pandas 3 recusa gravar None (dtype object) numa coluna
+        # float64 do CSV antigo. Numero vai como numero (None vira NaN), como no pandas 2;
+        # se o tipo ainda nao aceitar, a coluna vira object antes de receber o valor.
+        for c in MUTAVEIS:
+            valor = novo_i.loc[comuns, c]
+            if pd.api.types.is_numeric_dtype(velho[c]) and not pd.api.types.is_bool_dtype(velho[c]):
+                valor = pd.to_numeric(valor, errors="coerce")
+            if c in BENCHMARKS:
+                valor = valor.where(valor.notna(), velho.loc[comuns, c])
+            try:
+                velho.loc[comuns, c] = valor
+            except (TypeError, ValueError):
+                velho[c] = velho[c].astype(object)
+                velho.loc[comuns, c] = valor
         velho.loc[comuns, "first_seen"] = first_seen_antigo.loc[comuns]
 
         merged = pd.concat([velho, novo_i.loc[list(entraram)]]).reset_index()

@@ -126,6 +126,8 @@ Desde 10/09/2026, o repositório também arquiva uma foto diária das fontes que
 
 Em `data/backfill/` fica o passado das séries que a fonte ainda entrega com data: o ranking diário por modalidade, faixa de contexto, categoria de uso e tipo de linguagem, e o ranking semanal de apps desde janeiro de 2025. O ranking de apps é completado sozinho todo dia, gravando cada semana assim que ela fecha.
 
+O catálogo de modelos (`data/models_catalog.csv`) é o estado atual de cada modelo, sobrescrito todo dia. Nas colunas de benchmark de terceiros, valor que some da fonte mantém o último conhecido. As versões do pipeline Python ficam travadas em `pipeline/requirements.txt`: atualizar o pandas é decisão, não efeito colateral.
+
 Use à vontade, inclusive comercialmente. A licença exige apenas atribuição.
 
 ## Idiomas

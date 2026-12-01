@@ -318,10 +318,14 @@ def escrever_manchete(top7, subiram, estreias, idade, top30):
         sub = next((s for s in subiram if s["slug"] == x["slug"]), None)
         detalhe = (f"{x['nome']} ({x['lab']}) foi de {pp(sub['de'])}% para {pp(sub['para'])}% em uma semana."
                    if sub else f"{x['nome']} ({x['lab']}) está entre os três mais usados da semana.")
+        # Plural igual ao do front (components/agora/Agora.tsx): "1 dia", "1 modelo estreou".
+        dias = f"{x['dias']} {'dia' if x['dias'] == 1 else 'dias'}"
+        n = len(estreias)
+        estrearam = "modelo estreou" if n == 1 else "modelos estrearam"
         return {"regra": "lancamento_recente_no_topo",
-                "titulo": f"Um modelo lançado há {x['dias']} dias já leva {pp(x['share'])}% do tráfego.",
-                "destaques": [f"{x['dias']} dias", f"{pp(x['share'])}%"],
-                "texto": detalhe + (f" {len(estreias)} modelos estrearam nos últimos sete dias." if estreias else ""),
+                "titulo": f"Um modelo lançado há {dias} já leva {pp(x['share'])}% do tráfego.",
+                "destaques": [dias, f"{pp(x['share'])}%"],
+                "texto": detalhe + (f" {n} {estrearam} nos últimos sete dias." if estreias else ""),
                 "dados": {"slug": x["slug"], "nome": x["nome"], "lab": x["lab"], "dias": x["dias"], "share": x["share"],
                           "de": sub["de"] if sub else None, "para": sub["para"] if sub else None, "estreias": len(estreias)}}
     if subiram and subiram[0]["delta_pp"] >= 3:
