@@ -1,0 +1,1107 @@
+{
+ "versao": 1,
+ "dia": "2026-12-03",
+ "gerado_em": "2026-12-03T09:04:22Z",
+ "fontes": {
+  "catalogo": [
+   "2026-11-25",
+   "2026-12-03"
+  ],
+  "trafego": "2026-12-02"
+ },
+ "citacao": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-03",
+ "licenca": "CC BY 4.0",
+ "estado": {
+  "ultimo_dia": "2026-12-02",
+  "lider_7d": "deepseek/deepseek-v4.1-flash-20261017",
+  "top10_7d": [
+   "deepseek/deepseek-v4.1-flash-20261017",
+   "tencent/hy4-flash-20261116",
+   "deepseek/deepseek-v4.1-flash-20260910",
+   "z-ai/glm-5.3-flash-20260826",
+   "anthropic/claude-opus-5.5-20260921",
+   "openai/gpt-6-luna-20260922",
+   "minimax/minimax-m3.1-flash-20261019",
+   "moonshotai/kimi-k3.1-pro-20261023",
+   "z-ai/glm-5.3-20260816",
+   "google/gemini-4-neon-20261118"
+  ]
+ },
+ "principal": "preco:deepseek/deepseek-v4.1-flash-20261017",
+ "eventos": [
+  {
+   "tipo": "preco",
+   "slug": "deepseek/deepseek-v4.1-flash-20261017",
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "nome": "DeepSeek V4.1 Flash 1017",
+   "lab": "DeepSeek",
+   "vendor": "deepseek",
+   "dados": {
+    "de": 0.2625,
+    "para": 0.065,
+    "variacao_pct": -75.2,
+    "entrada_de": 0.15,
+    "entrada_para": 0.02,
+    "saida_de": 0.6,
+    "saida_para": 0.2,
+    "desde": "2026-12-02"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 41.7,
+     "rank_7d": 1,
+     "pico_share": 38.345,
+     "semanas_com_volume": 7
+    },
+    "laboratorio": {
+     "share_tokens": 48.38,
+     "share_gasto": 5.82
+    }
+   },
+   "relevancia": 65
+  },
+  {
+   "tipo": "top10",
+   "slug": "google/gemini-4-neon-20261118",
+   "id": null,
+   "nome": "Gemini 4 Neon",
+   "lab": "Google",
+   "vendor": "google",
+   "dados": {
+    "posicao": 10,
+    "share": 1.67,
+    "lancamento": "2026-11-18"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 1.67,
+     "rank_7d": 10,
+     "pico_share": 1.208,
+     "semanas_com_volume": 2
+    },
+    "laboratorio": {
+     "share_tokens": 3.79,
+     "share_gasto": 20.5
+    }
+   },
+   "relevancia": 53
+  },
+  {
+   "tipo": "preco",
+   "slug": "minimax/minimax-m3.1-flash-20261019",
+   "id": "minimax/minimax-m3.1-flash",
+   "nome": "MiniMax M3.1 Flash",
+   "lab": "MiniMax",
+   "vendor": "minimax",
+   "dados": {
+    "de": 0.1312,
+    "para": 0.2625,
+    "variacao_pct": 100.0,
+    "entrada_de": 0.075,
+    "entrada_para": 0.15,
+    "saida_de": 0.3,
+    "saida_para": 0.6,
+    "desde": "2026-12-02"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 1.86,
+     "rank_7d": 7,
+     "pico_share": 7.666,
+     "semanas_com_volume": 6
+    },
+    "laboratorio": {
+     "share_tokens": 1.98,
+     "share_gasto": 0.71
+    }
+   },
+   "relevancia": 46
+  },
+  {
+   "tipo": "preco",
+   "slug": "google/gemini-4-argon-20261013",
+   "id": "google/gemini-4-argon",
+   "nome": "Gemini 4 Argon",
+   "lab": "Google",
+   "vendor": "google",
+   "dados": {
+    "de": 4.0,
+    "para": 8.0,
+    "variacao_pct": 100.0,
+    "entrada_de": 2.0,
+    "entrada_para": 4.0,
+    "saida_de": 10.0,
+    "saida_para": 20.0,
+    "desde": "2026-12-02"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.18,
+     "rank_7d": 47,
+     "pico_share": 0.598,
+     "semanas_com_volume": 7
+    },
+    "laboratorio": {
+     "share_tokens": 3.79,
+     "share_gasto": 20.5,
+     "lider": {
+      "slug": "google/gemini-4-neon-20261118",
+      "nome": "Gemini 4 Neon",
+      "share_7d": 1.67,
+      "preco_misto": 6.0
+     }
+    }
+   },
+   "relevancia": 41
+  },
+  {
+   "tipo": "preco",
+   "slug": "google/gemini-4-carbon-20261110",
+   "id": "google/gemini-4-carbon",
+   "nome": "Gemini 4 Carbon",
+   "lab": "Google",
+   "vendor": "google",
+   "dados": {
+    "de": 4.0,
+    "para": 8.0,
+    "variacao_pct": 100.0,
+    "entrada_de": 2.0,
+    "entrada_para": 4.0,
+    "saida_de": 10.0,
+    "saida_para": 20.0,
+    "desde": "2026-12-02"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.35,
+     "rank_7d": 31,
+     "pico_share": 0.77,
+     "semanas_com_volume": 3
+    },
+    "laboratorio": {
+     "share_tokens": 3.79,
+     "share_gasto": 20.5,
+     "lider": {
+      "slug": "google/gemini-4-neon-20261118",
+      "nome": "Gemini 4 Neon",
+      "share_7d": 1.67,
+      "preco_misto": 6.0
+     }
+    }
+   },
+   "relevancia": 41
+  },
+  {
+   "tipo": "novo",
+   "slug": "bytedance-seed/seed-audio-1-5-20261128",
+   "id": "bytedance-seed/seed-audio-1-5",
+   "nome": "Seed Audio 1.5",
+   "lab": "ByteDance",
+   "vendor": "bytedance-seed",
+   "dados": {
+    "criado": "2026-12-02",
+    "contexto": 0,
+    "preco_entrada": 0.0,
+    "preco_saida": 2500.0,
+    "preco_misto": 625.0,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text->speech",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "novo",
+   "slug": "qwen/qwen-audio-3.1-tts-flash-20261202",
+   "id": "qwen/qwen-audio-3.1-tts-flash",
+   "nome": "Qwen-Audio-3.1-TTS Flash",
+   "lab": "Qwen",
+   "vendor": "qwen",
+   "dados": {
+    "criado": "2026-12-02",
+    "contexto": 0,
+    "preco_entrada": 0.23,
+    "preco_saida": 1.87,
+    "preco_misto": 0.64,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text->speech",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 0.75,
+     "share_gasto": 0.34,
+     "lider": {
+      "slug": "qwen/qwen3.8-flash-20260826",
+      "nome": "Qwen3.8 Flash",
+      "share_7d": 0.33,
+      "preco_misto": 0.23
+     }
+    }
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "novo",
+   "slug": "qwen/qwen-audio-3.1-tts-plus-20261202",
+   "id": "qwen/qwen-audio-3.1-tts-plus",
+   "nome": "Qwen-Audio-3.1-TTS Plus",
+   "lab": "Qwen",
+   "vendor": "qwen",
+   "dados": {
+    "criado": "2026-12-02",
+    "contexto": 0,
+    "preco_entrada": 30.0,
+    "preco_saida": 0.0,
+    "preco_misto": 22.5,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text->speech",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 0.75,
+     "share_gasto": 0.34,
+     "lider": {
+      "slug": "qwen/qwen3.8-flash-20260826",
+      "nome": "Qwen3.8 Flash",
+      "share_7d": 0.33,
+      "preco_misto": 0.23
+     }
+    }
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "novo",
+   "slug": "z-ai/glm-5.4-20261202",
+   "id": "z-ai/glm-5.4",
+   "nome": "GLM 5.4",
+   "lab": "Z.ai (GLM)",
+   "vendor": "z-ai",
+   "dados": {
+    "criado": "2026-12-02",
+    "contexto": 1048576,
+    "preco_entrada": 1.4,
+    "preco_saida": 4.4,
+    "preco_misto": 2.15,
+    "raciocinio": true,
+    "raciocinio_obrigatorio": true,
+    "modalidade": "text+image+video->text",
+    "pesos_abertos": true,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.05,
+     "rank_7d": 58,
+     "pico_share": 0.0,
+     "semanas_com_volume": 0
+    },
+    "laboratorio": {
+     "share_tokens": 7.0,
+     "share_gasto": 3.22,
+     "lider": {
+      "slug": "z-ai/glm-5.3-flash-20260826",
+      "nome": "GLM 5.3 Flash",
+      "share_7d": 4.19,
+      "preco_misto": 0.2375
+     }
+    }
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "preco",
+   "slug": "heygen/heygen-decision-1-20261112",
+   "id": "heygen/heygen-decision-1",
+   "nome": "HeyGen Decision 1",
+   "lab": "Heygen",
+   "vendor": "heygen",
+   "dados": {
+    "de": 0.0525,
+    "para": 0.105,
+    "variacao_pct": 100.0,
+    "entrada_de": 0.07,
+    "entrada_para": 0.14,
+    "saida_de": 0.0,
+    "saida_para": 0.0,
+    "desde": "2026-12-02"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "preco",
+   "slug": "heygen/heygen-decision-1-turbo-20261112",
+   "id": "heygen/heygen-decision-1-turbo",
+   "nome": "HeyGen Decision 1 Turbo",
+   "lab": "Heygen",
+   "vendor": "heygen",
+   "dados": {
+    "de": 0.0315,
+    "para": 0.0675,
+    "variacao_pct": 114.3,
+    "entrada_de": 0.042,
+    "entrada_para": 0.09,
+    "saida_de": 0.0,
+    "saida_para": 0.0,
+    "desde": "2026-12-02"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "estreia",
+   "slug": "amazon/ergo-1.0-20261201",
+   "id": null,
+   "nome": "Amazon Ergo",
+   "lab": "Amazon",
+   "vendor": "amazon",
+   "dados": {
+    "primeiro_dia": "2026-12-02",
+    "share_7d": 0.14,
+    "lancamento": "2026-12-01",
+    "dias_desde_catalogo": 1
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.14,
+     "rank_7d": 52,
+     "pico_share": 0.0,
+     "semanas_com_volume": 0
+    },
+    "laboratorio": null
+   },
+   "relevancia": 36
+  },
+  {
+   "tipo": "removido",
+   "slug": "openai/gpt-image-1",
+   "id": "openai/gpt-image-1",
+   "nome": "GPT Image 1",
+   "lab": "OpenAI",
+   "vendor": "openai",
+   "dados": {
+    "visto_em": "2026-12-02",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 5.63,
+     "share_gasto": 14.22,
+     "lider": {
+      "slug": "openai/gpt-6-luna-20260922",
+      "nome": "GPT-6 Luna",
+      "share_7d": 2.72,
+      "preco_misto": 0.2
+     }
+    }
+   },
+   "relevancia": 36
+  },
+  {
+   "tipo": "estreia",
+   "slug": "scaledown/toolcall-20261201",
+   "id": null,
+   "nome": "Toolcall (free)",
+   "lab": "Scaledown",
+   "vendor": "scaledown",
+   "dados": {
+    "primeiro_dia": "2026-12-02",
+    "share_7d": 0.05,
+    "lancamento": "2026-12-01",
+    "dias_desde_catalogo": 1
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.05,
+     "rank_7d": 59,
+     "pico_share": 0.0,
+     "semanas_com_volume": 0
+    },
+    "laboratorio": null
+   },
+   "relevancia": 35
+  },
+  {
+   "tipo": "estreia",
+   "slug": "z-ai/glm-5.4-20261202",
+   "id": null,
+   "nome": "GLM 5.4",
+   "lab": "Z.ai (GLM)",
+   "vendor": "z-ai",
+   "dados": {
+    "primeiro_dia": "2026-12-02",
+    "share_7d": 0.05,
+    "lancamento": "2026-12-02",
+    "dias_desde_catalogo": 0
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.05,
+     "rank_7d": 58,
+     "pico_share": 0.0,
+     "semanas_com_volume": 0
+    },
+    "laboratorio": {
+     "share_tokens": 7.0,
+     "share_gasto": 3.22,
+     "lider": {
+      "slug": "z-ai/glm-5.3-flash-20260826",
+      "nome": "GLM 5.3 Flash",
+      "share_7d": 4.19,
+      "preco_misto": 0.2375
+     }
+    }
+   },
+   "relevancia": 35
+  },
+  {
+   "tipo": "preco",
+   "slug": "google/gemma-3-27b-it",
+   "id": "google/gemma-3-27b-it",
+   "nome": "Gemma 3 27B",
+   "lab": "Google",
+   "vendor": "google",
+   "dados": {
+    "de": 0.1,
+    "para": 0.1725,
+    "variacao_pct": 72.5,
+    "entrada_de": 0.08,
+    "entrada_para": 0.08,
+    "saida_de": 0.16,
+    "saida_para": 0.45,
+    "desde": "2026-12-02"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.721,
+     "semanas_com_volume": 50
+    },
+    "laboratorio": {
+     "share_tokens": 3.79,
+     "share_gasto": 20.5,
+     "lider": {
+      "slug": "google/gemini-4-neon-20261118",
+      "nome": "Gemini 4 Neon",
+      "share_7d": 1.67,
+      "preco_misto": 6.0
+     }
+    }
+   },
+   "relevancia": 34
+  },
+  {
+   "tipo": "preco",
+   "slug": "openai/gpt-oss-20b",
+   "id": "openai/gpt-oss-20b",
+   "nome": "gpt-oss-20b",
+   "lab": "OpenAI",
+   "vendor": "openai",
+   "dados": {
+    "de": 0.1312,
+    "para": 0.2175,
+    "variacao_pct": 65.7,
+    "entrada_de": 0.075,
+    "entrada_para": 0.17,
+    "saida_de": 0.3,
+    "saida_para": 0.36,
+    "desde": "2026-12-02"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 2.903,
+     "semanas_com_volume": 49
+    },
+    "laboratorio": {
+     "share_tokens": 5.63,
+     "share_gasto": 14.22,
+     "lider": {
+      "slug": "openai/gpt-6-luna-20260922",
+      "nome": "GPT-6 Luna",
+      "share_7d": 2.72,
+      "preco_misto": 0.2
+     }
+    }
+   },
+   "relevancia": 33
+  },
+  {
+   "tipo": "preco",
+   "slug": "openai/gpt-oss-safeguard-20b",
+   "id": "openai/gpt-oss-safeguard-20b",
+   "nome": "gpt-oss-safeguard-20b",
+   "lab": "OpenAI",
+   "vendor": "openai",
+   "dados": {
+    "de": 0.1312,
+    "para": 0.2175,
+    "variacao_pct": 65.7,
+    "entrada_de": 0.075,
+    "entrada_para": 0.17,
+    "saida_de": 0.3,
+    "saida_para": 0.36,
+    "desde": "2026-12-02"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.087,
+     "semanas_com_volume": 1
+    },
+    "laboratorio": {
+     "share_tokens": 5.63,
+     "share_gasto": 14.22,
+     "lider": {
+      "slug": "openai/gpt-6-luna-20260922",
+      "nome": "GPT-6 Luna",
+      "share_7d": 2.72,
+      "preco_misto": 0.2
+     }
+    }
+   },
+   "relevancia": 33
+  },
+  {
+   "tipo": "preco",
+   "slug": "tencent/hy3-20260706",
+   "id": "tencent/hy3",
+   "nome": "Hy3",
+   "lab": "Tencent",
+   "vendor": "tencent",
+   "dados": {
+    "de": 0.1444,
+    "para": 0.231,
+    "variacao_pct": 60.0,
+    "entrada_de": 0.0825,
+    "entrada_para": 0.132,
+    "saida_de": 0.33,
+    "saida_para": 0.528,
+    "desde": "2026-12-02"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 18.346,
+     "semanas_com_volume": 19
+    },
+    "laboratorio": {
+     "share_tokens": 13.12,
+     "share_gasto": 2.45,
+     "lider": {
+      "slug": "tencent/hy4-flash-20261116",
+      "nome": "Hy4 flash",
+      "share_7d": 8.95,
+      "preco_misto": 0.1228
+     }
+    }
+   },
+   "relevancia": 32
+  },
+  {
+   "tipo": "removido",
+   "slug": "upstage/solar-mini4-20260922",
+   "id": "upstage/solar-mini4",
+   "nome": "Solar Mini 4",
+   "lab": "Upstage",
+   "vendor": "upstage",
+   "dados": {
+    "visto_em": "2026-12-02",
+    "expira": "2026-12-03"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.39,
+     "rank_7d": 28,
+     "pico_share": 0.717,
+     "semanas_com_volume": 9
+    },
+    "laboratorio": null
+   },
+   "relevancia": 32
+  },
+  {
+   "tipo": "removido",
+   "slug": "stepfun/step-5-preview-20261008",
+   "id": "stepfun/step-5-preview",
+   "nome": "Step 5 Preview",
+   "lab": "StepFun",
+   "vendor": "stepfun",
+   "dados": {
+    "visto_em": "2026-12-02",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.18,
+     "rank_7d": 46,
+     "pico_share": 6.984,
+     "semanas_com_volume": 8
+    },
+    "laboratorio": null
+   },
+   "relevancia": 31
+  },
+  {
+   "tipo": "removido",
+   "slug": "moonshotai/kimi-k2-0905",
+   "id": "moonshotai/kimi-k2-0905",
+   "nome": "Kimi K2 0905",
+   "lab": "Moonshot AI",
+   "vendor": "moonshotai",
+   "dados": {
+    "visto_em": "2026-12-02",
+    "expira": "2026-12-31"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.628,
+     "semanas_com_volume": 24
+    },
+    "laboratorio": {
+     "share_tokens": 2.22,
+     "share_gasto": 7.78,
+     "lider": {
+      "slug": "moonshotai/kimi-k3.1-pro-20261023",
+      "nome": "Kimi K3.1 Pro",
+      "share_7d": 1.7,
+      "preco_misto": 2.3898
+     }
+    }
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "preco",
+   "slug": "google/gemma-3-4b-it",
+   "id": "google/gemma-3-4b-it",
+   "nome": "Gemma 3 4B",
+   "lab": "Google",
+   "vendor": "google",
+   "dados": {
+    "de": 0.0425,
+    "para": 0.0625,
+    "variacao_pct": 47.1,
+    "entrada_de": 0.04,
+    "entrada_para": 0.05,
+    "saida_de": 0.05,
+    "saida_para": 0.1,
+    "desde": "2026-12-02"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.367,
+     "semanas_com_volume": 11
+    },
+    "laboratorio": {
+     "share_tokens": 3.79,
+     "share_gasto": 20.5,
+     "lider": {
+      "slug": "google/gemini-4-neon-20261118",
+      "nome": "Gemini 4 Neon",
+      "share_7d": 1.67,
+      "preco_misto": 6.0
+     }
+    }
+   },
+   "relevancia": 29
+  },
+  {
+   "tipo": "preco",
+   "slug": "openai/gpt-5.6-sol-20260709",
+   "id": "openai/gpt-5.6-sol",
+   "nome": "GPT-5.6 Sol",
+   "lab": "OpenAI",
+   "vendor": "openai",
+   "dados": {
+    "de": 8.0,
+    "para": 11.25,
+    "variacao_pct": 40.6,
+    "entrada_de": 4.0,
+    "entrada_para": 5.0,
+    "saida_de": 20.0,
+    "saida_para": 30.0,
+    "desde": "2026-12-02"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 1.63,
+     "semanas_com_volume": 17
+    },
+    "laboratorio": {
+     "share_tokens": 5.63,
+     "share_gasto": 14.22,
+     "lider": {
+      "slug": "openai/gpt-6-luna-20260922",
+      "nome": "GPT-6 Luna",
+      "share_7d": 2.72,
+      "preco_misto": 0.2
+     }
+    }
+   },
+   "relevancia": 28
+  },
+  {
+   "tipo": "preco",
+   "slug": "openai/gpt-5.6-sol-pro-20260709",
+   "id": "openai/gpt-5.6-sol-pro",
+   "nome": "GPT-5.6 Sol Pro",
+   "lab": "OpenAI",
+   "vendor": "openai",
+   "dados": {
+    "de": 8.0,
+    "para": 11.25,
+    "variacao_pct": 40.6,
+    "entrada_de": 4.0,
+    "entrada_para": 5.0,
+    "saida_de": 20.0,
+    "saida_para": 30.0,
+    "desde": "2026-12-02"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.154,
+     "semanas_com_volume": 1
+    },
+    "laboratorio": {
+     "share_tokens": 5.63,
+     "share_gasto": 14.22,
+     "lider": {
+      "slug": "openai/gpt-6-luna-20260922",
+      "nome": "GPT-6 Luna",
+      "share_7d": 2.72,
+      "preco_misto": 0.2
+     }
+    }
+   },
+   "relevancia": 28
+  },
+  {
+   "tipo": "preco",
+   "slug": "qwen/qwen3.6-27b-20260422",
+   "id": "qwen/qwen3.6-27b",
+   "nome": "Qwen3.6 27B",
+   "lab": "Qwen",
+   "vendor": "qwen",
+   "dados": {
+    "de": 1.04,
+    "para": 0.6875,
+    "variacao_pct": -33.9,
+    "entrada_de": 0.32,
+    "entrada_para": 0.25,
+    "saida_de": 3.2,
+    "saida_para": 2.0,
+    "desde": "2026-12-02"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.0,
+     "semanas_com_volume": 0
+    },
+    "laboratorio": {
+     "share_tokens": 0.75,
+     "share_gasto": 0.34,
+     "lider": {
+      "slug": "qwen/qwen3.8-flash-20260826",
+      "nome": "Qwen3.8 Flash",
+      "share_7d": 0.33,
+      "preco_misto": 0.23
+     }
+    }
+   },
+   "relevancia": 27
+  },
+  {
+   "tipo": "preco",
+   "slug": "openai/gpt-oss-120b",
+   "id": "openai/gpt-oss-120b",
+   "nome": "gpt-oss-120b",
+   "lab": "OpenAI",
+   "vendor": "openai",
+   "dados": {
+    "de": 0.1,
+    "para": 0.0692,
+    "variacao_pct": -30.8,
+    "entrada_de": 0.05,
+    "entrada_para": 0.03,
+    "saida_de": 0.25,
+    "saida_para": 0.187,
+    "desde": "2026-12-02"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 5.596,
+     "semanas_com_volume": 68
+    },
+    "laboratorio": {
+     "share_tokens": 5.63,
+     "share_gasto": 14.22,
+     "lider": {
+      "slug": "openai/gpt-6-luna-20260922",
+      "nome": "GPT-6 Luna",
+      "share_7d": 2.72,
+      "preco_misto": 0.2
+     }
+    }
+   },
+   "relevancia": 26
+  },
+  {
+   "tipo": "preco",
+   "slug": "z-ai/glm-5.2-20260616",
+   "id": "z-ai/glm-5.2",
+   "nome": "GLM 5.2",
+   "lab": "Z.ai (GLM)",
+   "vendor": "z-ai",
+   "dados": {
+    "de": 1.7053,
+    "para": 1.4553,
+    "variacao_pct": -14.7,
+    "entrada_de": 0.007,
+    "entrada_para": 0.007,
+    "saida_de": 6.8,
+    "saida_para": 5.8,
+    "desde": "2026-12-02"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.38,
+     "rank_7d": 29,
+     "pico_share": 6.065,
+     "semanas_com_volume": 24
+    },
+    "laboratorio": {
+     "share_tokens": 7.0,
+     "share_gasto": 3.22,
+     "lider": {
+      "slug": "z-ai/glm-5.3-flash-20260826",
+      "nome": "GLM 5.3 Flash",
+      "share_7d": 4.19,
+      "preco_misto": 0.2375
+     }
+    }
+   },
+   "relevancia": 24
+  },
+  {
+   "tipo": "preco",
+   "slug": "nvidia/nemotron-3.5-lightning-20260807",
+   "id": "nvidia/nemotron-3.5-lightning",
+   "nome": "Nemotron 3.5 Lightning",
+   "lab": "NVIDIA",
+   "vendor": "nvidia",
+   "dados": {
+    "de": 0.0875,
+    "para": 0.0775,
+    "variacao_pct": -11.4,
+    "entrada_de": 0.05,
+    "entrada_para": 0.05,
+    "saida_de": 0.2,
+    "saida_para": 0.16,
+    "desde": "2026-12-02"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 1.04,
+     "semanas_com_volume": 16
+    },
+    "laboratorio": {
+     "share_tokens": 2.86,
+     "share_gasto": 0.0,
+     "lider": {
+      "slug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+      "nome": "Nemotron 3 Ultra",
+      "share_7d": 1.64,
+      "preco_misto": 0.9125
+     }
+    }
+   },
+   "relevancia": 22
+  },
+  {
+   "tipo": "preco",
+   "slug": "tencent/hy4-preview-20260827",
+   "id": "tencent/hy4-preview",
+   "nome": "Hy4 preview",
+   "lab": "Tencent",
+   "vendor": "tencent",
+   "dados": {
+    "de": 1.1257,
+    "para": 1.2507,
+    "variacao_pct": 11.1,
+    "entrada_de": 0.7506,
+    "entrada_para": 0.834,
+    "saida_de": 2.2509,
+    "saida_para": 2.501,
+    "desde": "2026-12-02"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 13.266,
+     "semanas_com_volume": 11
+    },
+    "laboratorio": {
+     "share_tokens": 13.12,
+     "share_gasto": 2.45,
+     "lider": {
+      "slug": "tencent/hy4-flash-20261116",
+      "nome": "Hy4 flash",
+      "share_7d": 8.95,
+      "preco_misto": 0.1228
+     }
+    }
+   },
+   "relevancia": 22
+  },
+  {
+   "tipo": "alias",
+   "slug": "~z-ai/glm-latest",
+   "id": "~z-ai/glm-latest",
+   "nome": "GLM Latest",
+   "lab": "Z.ai (GLM)",
+   "vendor": "z-ai",
+   "dados": {
+    "alvo_slug": "z-ai/glm-5.4",
+    "alvo_nome": "GLM 5.4",
+    "anterior": "z-ai/glm-5.3"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 7.0,
+     "share_gasto": 3.22,
+     "lider": {
+      "slug": "z-ai/glm-5.3-flash-20260826",
+      "nome": "GLM 5.3 Flash",
+      "share_7d": 4.19,
+      "preco_misto": 0.2375
+     }
+    }
+   },
+   "relevancia": 16
+  },
+  {
+   "tipo": "alias",
+   "slug": "~perplexity/pplx-decider-flash-latest",
+   "id": "~perplexity/pplx-decider-flash-latest",
+   "nome": "Decider Flash Latest",
+   "lab": "Perplexity",
+   "vendor": "perplexity",
+   "dados": {
+    "alvo_slug": "perplexity/pplx-decider-flash-v1.2",
+    "alvo_nome": "Decider Flash V1.2",
+    "anterior": "perplexity/pplx-decider-flash-v1.3"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "lider": {
+      "slug": "perplexity/pplx-decider-v1.3-20261112",
+      "nome": "pplx-decider-v1.3",
+      "share_7d": 0.17,
+      "preco_misto": null
+     }
+    }
+   },
+   "relevancia": 15
+  },
+  {
+   "tipo": "alias",
+   "slug": "~perplexity/pplx-decider-latest",
+   "id": "~perplexity/pplx-decider-latest",
+   "nome": "Decider Latest",
+   "lab": "Perplexity",
+   "vendor": "perplexity",
+   "dados": {
+    "alvo_slug": "perplexity/pplx-decider-v1.2",
+    "alvo_nome": "Decider V1.2",
+    "anterior": "perplexity/pplx-decider-v1.3"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "lider": {
+      "slug": "perplexity/pplx-decider-v1.3-20261112",
+      "nome": "pplx-decider-v1.3",
+      "share_7d": 0.17,
+      "preco_misto": null
+     }
+    }
+   },
+   "relevancia": 15
+  },
+  {
+   "tipo": "contexto",
+   "slug": "z-ai/glm-4.7-20251222",
+   "id": "z-ai/glm-4.7",
+   "nome": "GLM 4.7",
+   "lab": "Z.ai (GLM)",
+   "vendor": "z-ai",
+   "dados": {
+    "de": 204800,
+    "para": 202752
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 2.63,
+     "semanas_com_volume": 25
+    },
+    "laboratorio": {
+     "share_tokens": 7.0,
+     "share_gasto": 3.22,
+     "lider": {
+      "slug": "z-ai/glm-5.3-flash-20260826",
+      "nome": "GLM 5.3 Flash",
+      "share_7d": 4.19,
+      "preco_misto": 0.2375
+     }
+    }
+   },
+   "relevancia": 15
+  }
+ ]
+}
