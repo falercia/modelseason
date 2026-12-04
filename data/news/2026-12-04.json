@@ -1,0 +1,511 @@
+{
+ "versao": 1,
+ "dia": "2026-12-04",
+ "gerado_em": "2026-12-04T15:59:45Z",
+ "fontes": {
+  "catalogo": [
+   "2026-11-26",
+   "2026-12-04"
+  ],
+  "trafego": "2026-12-03"
+ },
+ "citacao": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-04",
+ "licenca": "CC BY 4.0",
+ "estado": {
+  "ultimo_dia": "2026-12-03",
+  "lider_7d": "deepseek/deepseek-v4.1-flash-20261017",
+  "top10_7d": [
+   "deepseek/deepseek-v4.1-flash-20261017",
+   "tencent/hy4-flash-20261116",
+   "deepseek/deepseek-v4.1-flash-20260910",
+   "z-ai/glm-5.3-flash-20260826",
+   "anthropic/claude-opus-5.5-20260921",
+   "openai/gpt-6-luna-20260922",
+   "minimax/minimax-m3.1-flash-20261019",
+   "google/gemini-4-neon-20261118",
+   "moonshotai/kimi-k3.1-pro-20261023",
+   "nvidia/nemotron-3-ultra-550b-a55b-20260604"
+  ]
+ },
+ "principal": "top10:nvidia/nemotron-3-ultra-550b-a55b-20260604",
+ "eventos": [
+  {
+   "tipo": "top10",
+   "slug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+   "id": null,
+   "nome": "Nemotron 3 Ultra",
+   "lab": "NVIDIA",
+   "vendor": "nvidia",
+   "dados": {
+    "posicao": 10,
+    "share": 1.67,
+    "lancamento": "2026-06-04"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 1.67,
+     "rank_7d": 10,
+     "pico_share": 5.084,
+     "semanas_com_volume": 26
+    },
+    "laboratorio": {
+     "share_tokens": 2.86,
+     "share_gasto": 0.0
+    }
+   },
+   "relevancia": 53
+  },
+  {
+   "tipo": "novo",
+   "slug": "minimax/minimax-m4-20261203",
+   "id": "minimax/minimax-m4",
+   "nome": "MiniMax M4",
+   "lab": "MiniMax",
+   "vendor": "minimax",
+   "dados": {
+    "criado": "2026-12-03",
+    "contexto": 1000000,
+    "preco_entrada": 0.8,
+    "preco_saida": 3.1,
+    "preco_misto": 1.375,
+    "raciocinio": true,
+    "raciocinio_obrigatorio": true,
+    "modalidade": "text+image+video->text",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 1.98,
+     "share_gasto": 0.38,
+     "lider": {
+      "slug": "minimax/minimax-m3.1-flash-20261019",
+      "nome": "MiniMax M3.1 Flash",
+      "share_7d": 1.84,
+      "preco_misto": 0.1312
+     }
+    }
+   },
+   "relevancia": 41
+  },
+  {
+   "tipo": "novo",
+   "slug": "amazon/rerank-v1-20261203",
+   "id": "amazon/rerank-v1",
+   "nome": "Rerank 1.0",
+   "lab": "Amazon",
+   "vendor": "amazon",
+   "dados": {
+    "criado": "2026-12-03",
+    "contexto": 512,
+    "preco_entrada": 0.0,
+    "preco_saida": 0.0,
+    "preco_misto": 0.0,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text->rerank",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "lider": {
+      "slug": "amazon/ergo-1.0-20261201",
+      "nome": "Amazon Ergo",
+      "share_7d": 0.32,
+      "preco_misto": 1.5
+     }
+    }
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "novo",
+   "slug": "black-forest-labs/flux-3-1-image-20261203",
+   "id": "black-forest-labs/flux-3-1-image",
+   "nome": "FLUX 3.1 Image",
+   "lab": "Black Forest Labs",
+   "vendor": "black-forest-labs",
+   "dados": {
+    "criado": "2026-12-03",
+    "contexto": 46864,
+    "preco_entrada": 0.0,
+    "preco_saida": 0.0,
+    "preco_misto": 0.0,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text+image->image",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "novo",
+   "slug": "cohere/embed-english-v3.0-20261203",
+   "id": "cohere/embed-english-v3.0",
+   "nome": "Embed English v3",
+   "lab": "Cohere",
+   "vendor": "cohere",
+   "dados": {
+    "criado": "2026-12-03",
+    "contexto": 512,
+    "preco_entrada": 0.1,
+    "preco_saida": 0.0,
+    "preco_misto": 0.075,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text->embeddings",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "novo",
+   "slug": "cohere/embed-multilingual-v3.0-20261203",
+   "id": "cohere/embed-multilingual-v3.0",
+   "nome": "Embed Multilingual v3",
+   "lab": "Cohere",
+   "vendor": "cohere",
+   "dados": {
+    "criado": "2026-12-03",
+    "contexto": 512,
+    "preco_entrada": 0.1,
+    "preco_saida": 0.0,
+    "preco_misto": 0.075,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text->embeddings",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "novo",
+   "slug": "cohere/embed-v4.0",
+   "id": "cohere/embed-v4",
+   "nome": "Embed v4",
+   "lab": "Cohere",
+   "vendor": "cohere",
+   "dados": {
+    "criado": "2025-11-15",
+    "contexto": 128000,
+    "preco_entrada": 0.12,
+    "preco_saida": 0.0,
+    "preco_misto": 0.09,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text+image->embeddings",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "novo",
+   "slug": "microsoft/mai-transcribe-2.5-20261203",
+   "id": "microsoft/mai-transcribe-2.5",
+   "nome": "MAI-Transcribe 2.5",
+   "lab": "Microsoft",
+   "vendor": "microsoft",
+   "dados": {
+    "criado": "2026-12-03",
+    "contexto": 0,
+    "preco_entrada": 100000.0,
+    "preco_saida": 0.0,
+    "preco_misto": 75000.0,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "audio->transcription",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "novo",
+   "slug": "qwen/qwen4-35b-a3b-20261203",
+   "id": "qwen/qwen4-35b-a3b",
+   "nome": "Qwen4 35B A3B",
+   "lab": "Qwen",
+   "vendor": "qwen",
+   "dados": {
+    "criado": "2026-12-04",
+    "contexto": 1048576,
+    "preco_entrada": 0.06,
+    "preco_saida": 0.36,
+    "preco_misto": 0.135,
+    "raciocinio": true,
+    "raciocinio_obrigatorio": false,
+    "modalidade": "text+image+video->text",
+    "pesos_abertos": true,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 0.75,
+     "share_gasto": 0.35,
+     "lider": {
+      "slug": "qwen/qwen3.8-flash-20260826",
+      "nome": "Qwen3.8 Flash",
+      "share_7d": 0.32,
+      "preco_misto": 0.23
+     }
+    }
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "novo",
+   "slug": "recraft/recraft-v2-20261203",
+   "id": "recraft/recraft-v2",
+   "nome": "Recraft V2",
+   "lab": "Recraft",
+   "vendor": "recraft",
+   "dados": {
+    "criado": "2026-12-03",
+    "contexto": 65536,
+    "preco_entrada": 0.0,
+    "preco_saida": 0.0,
+    "preco_misto": 0.0,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text->image",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "estreia",
+   "slug": "upstage/solar-mini-4-5-20261125",
+   "id": null,
+   "nome": "Solar Mini 4.5",
+   "lab": "Upstage",
+   "vendor": "upstage",
+   "dados": {
+    "primeiro_dia": "2026-12-03",
+    "share_7d": 0.04,
+    "lancamento": "2026-11-24",
+    "dias_desde_catalogo": 9
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.04,
+     "rank_7d": 59,
+     "pico_share": 0.0,
+     "semanas_com_volume": 0
+    },
+    "laboratorio": {
+     "lider": {
+      "slug": "upstage/solar-mini4-20260922",
+      "nome": "Solar Mini 4",
+      "share_7d": 0.33,
+      "preco_misto": 0.0875
+     }
+    }
+   },
+   "relevancia": 35
+  },
+  {
+   "tipo": "preco",
+   "slug": "xiaomi/mimo-v2.6-flash-mopd-20260927",
+   "id": "xiaomi/mimo-v2.6-flash-mopd",
+   "nome": "MiMo-V2.6-Flash-MOPD",
+   "lab": "Xiaomi",
+   "vendor": "xiaomi",
+   "dados": {
+    "de": 0.625,
+    "para": 0.3125,
+    "variacao_pct": -50.0,
+    "entrada_de": 0.5,
+    "entrada_para": 0.25,
+    "saida_de": 1.0,
+    "saida_para": 0.5,
+    "desde": "2026-12-03"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 1.4,
+     "share_gasto": 0.48,
+     "lider": {
+      "slug": "xiaomi/mimo-v2.6-flash-20260921",
+      "nome": "MiMo-V2.6-Flash",
+      "share_7d": 0.97,
+      "preco_misto": 0.175
+     }
+    }
+   },
+   "relevancia": 31
+  },
+  {
+   "tipo": "preco",
+   "slug": "google/gemma-4-26b-a4b-it-20260403",
+   "id": "google/gemma-4-26b-a4b-it",
+   "nome": "Gemma 4 26B A4B",
+   "lab": "Google",
+   "vendor": "google",
+   "dados": {
+    "de": 0.1211,
+    "para": 0.1425,
+    "variacao_pct": 17.6,
+    "entrada_de": 0.0765,
+    "entrada_para": 0.09,
+    "saida_de": 0.255,
+    "saida_para": 0.3,
+    "desde": "2026-12-03"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.15,
+     "rank_7d": 49,
+     "pico_share": 0.737,
+     "semanas_com_volume": 34
+    },
+    "laboratorio": {
+     "share_tokens": 3.79,
+     "share_gasto": 20.57,
+     "lider": {
+      "slug": "google/gemini-4-neon-20261118",
+      "nome": "Gemini 4 Neon",
+      "share_7d": 1.72,
+      "preco_misto": 6.0
+     }
+    }
+   },
+   "relevancia": 24
+  },
+  {
+   "tipo": "preco",
+   "slug": "moonshotai/kimi-k2.5-0127",
+   "id": "moonshotai/kimi-k2.5",
+   "nome": "Kimi K2.5",
+   "lab": "Moonshot AI",
+   "vendor": "moonshotai",
+   "dados": {
+    "de": 1.2,
+    "para": 1.0,
+    "variacao_pct": -16.7,
+    "entrada_de": 0.6,
+    "entrada_para": 0.5,
+    "saida_de": 3.0,
+    "saida_para": 2.5,
+    "desde": "2026-12-03"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 11.819,
+     "semanas_com_volume": 28
+    },
+    "laboratorio": {
+     "share_tokens": 2.22,
+     "share_gasto": 7.81,
+     "lider": {
+      "slug": "moonshotai/kimi-k3.1-pro-20261023",
+      "nome": "Kimi K3.1 Pro",
+      "share_7d": 1.7,
+      "preco_misto": 2.3898
+     }
+    }
+   },
+   "relevancia": 23
+  },
+  {
+   "tipo": "contexto",
+   "slug": "nvidia/nemotron-3.5-lightning-20260807",
+   "id": "nvidia/nemotron-3.5-lightning",
+   "nome": "Nemotron 3.5 Lightning",
+   "lab": "NVIDIA",
+   "vendor": "nvidia",
+   "dados": {
+    "de": 1048576,
+    "para": 262144
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 1.04,
+     "semanas_com_volume": 16
+    },
+    "laboratorio": {
+     "share_tokens": 2.86,
+     "share_gasto": 0.0,
+     "lider": {
+      "slug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+      "nome": "Nemotron 3 Ultra",
+      "share_7d": 1.67,
+      "preco_misto": 0.9125
+     }
+    }
+   },
+   "relevancia": 15
+  },
+  {
+   "tipo": "contexto",
+   "slug": "ricursiveai/ripple-65b-preview-20261104",
+   "id": "ricursiveai/ripple-65b-preview",
+   "nome": "Ripple 65B Preview",
+   "lab": "Ricursiveai",
+   "vendor": "ricursiveai",
+   "dados": {
+    "de": 1048576,
+    "para": 131072
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 15
+  },
+  {
+   "tipo": "contexto",
+   "slug": "stepfun/step-5-20261130",
+   "id": "stepfun/step-5",
+   "nome": "Step 5",
+   "lab": "StepFun",
+   "vendor": "stepfun",
+   "dados": {
+    "de": 1000000,
+    "para": 1048576
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 15
+  }
+ ]
+}
