@@ -1,0 +1,585 @@
+{
+ "versao": 1,
+ "dia": "2026-12-06",
+ "gerado_em": "2026-12-06T16:25:05Z",
+ "fontes": {
+  "catalogo": [
+   "2026-11-28",
+   "2026-12-06"
+  ],
+  "trafego": "2026-12-05"
+ },
+ "citacao": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-06",
+ "licenca": "CC BY 4.0",
+ "estado": {
+  "ultimo_dia": "2026-12-05",
+  "lider_7d": "deepseek/deepseek-v4.1-flash-20261017",
+  "top10_7d": [
+   "deepseek/deepseek-v4.1-flash-20261017",
+   "tencent/hy4-flash-20261116",
+   "deepseek/deepseek-v4.1-flash-20260910",
+   "z-ai/glm-5.3-flash-20260826",
+   "anthropic/claude-opus-5.5-20260921",
+   "openai/gpt-6-luna-20260922",
+   "moonshotai/kimi-k3.1-pro-20261023",
+   "minimax/minimax-m3.1-flash-20261019",
+   "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+   "z-ai/glm-5.3-20260816"
+  ]
+ },
+ "principal": "top10:z-ai/glm-5.3-20260816",
+ "eventos": [
+  {
+   "tipo": "top10",
+   "slug": "z-ai/glm-5.3-20260816",
+   "id": null,
+   "nome": "GLM 5.3",
+   "lab": "Z.ai (GLM)",
+   "vendor": "z-ai",
+   "dados": {
+    "posicao": 10,
+    "share": 1.61,
+    "lancamento": "2026-08-18"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 1.61,
+     "rank_7d": 10,
+     "pico_share": 3.165,
+     "semanas_com_volume": 15
+    },
+    "laboratorio": {
+     "share_tokens": 7.0,
+     "share_gasto": 3.24,
+     "lider": {
+      "slug": "z-ai/glm-5.3-flash-20260826",
+      "nome": "GLM 5.3 Flash",
+      "share_7d": 4.91,
+      "preco_misto": 0.2375
+     }
+    }
+   },
+   "relevancia": 53
+  },
+  {
+   "tipo": "preco",
+   "slug": "tencent/hy4-20261104",
+   "id": "tencent/hy4",
+   "nome": "Hy4",
+   "lab": "Tencent",
+   "vendor": "tencent",
+   "dados": {
+    "de": 0.6254,
+    "para": 1.2507,
+    "variacao_pct": 100.0,
+    "entrada_de": 0.417,
+    "entrada_para": 0.834,
+    "saida_de": 1.2505,
+    "saida_para": 2.501,
+    "desde": "2026-12-05"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.48,
+     "rank_7d": 29,
+     "pico_share": 8.577,
+     "semanas_com_volume": 4
+    },
+    "laboratorio": {
+     "share_tokens": 13.12,
+     "share_gasto": 2.84,
+     "lider": {
+      "slug": "tencent/hy4-flash-20261116",
+      "nome": "Hy4 flash",
+      "share_7d": 5.57,
+      "preco_misto": 0.1228
+     }
+    }
+   },
+   "relevancia": 41
+  },
+  {
+   "tipo": "preco",
+   "slug": "openai/gpt-oss-120b",
+   "id": "openai/gpt-oss-120b",
+   "nome": "gpt-oss-120b",
+   "lab": "OpenAI",
+   "vendor": "openai",
+   "dados": {
+    "de": 0.0692,
+    "para": 0.1575,
+    "variacao_pct": 127.4,
+    "entrada_de": 0.03,
+    "entrada_para": 0.09,
+    "saida_de": 0.187,
+    "saida_para": 0.36,
+    "desde": "2026-12-05"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 5.596,
+     "semanas_com_volume": 68
+    },
+    "laboratorio": {
+     "share_tokens": 5.63,
+     "share_gasto": 14.29,
+     "lider": {
+      "slug": "openai/gpt-6-luna-20260922",
+      "nome": "GPT-6 Luna",
+      "share_7d": 2.95,
+      "preco_misto": 0.2
+     }
+    }
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "removido",
+   "slug": "openai/gpt-3.5-turbo-0613",
+   "id": "openai/gpt-3.5-turbo-0613",
+   "nome": "GPT-3.5 Turbo (older v0613)",
+   "lab": "OpenAI",
+   "vendor": "openai",
+   "dados": {
+    "visto_em": "2026-12-05",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 5.63,
+     "share_gasto": 14.29,
+     "lider": {
+      "slug": "openai/gpt-6-luna-20260922",
+      "nome": "GPT-6 Luna",
+      "share_7d": 2.95,
+      "preco_misto": 0.2
+     }
+    }
+   },
+   "relevancia": 36
+  },
+  {
+   "tipo": "removido",
+   "slug": "openai/gpt-3.5-turbo-16k",
+   "id": "openai/gpt-3.5-turbo-16k",
+   "nome": "GPT-3.5 Turbo 16k",
+   "lab": "OpenAI",
+   "vendor": "openai",
+   "dados": {
+    "visto_em": "2026-12-05",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 5.63,
+     "share_gasto": 14.29,
+     "lider": {
+      "slug": "openai/gpt-6-luna-20260922",
+      "nome": "GPT-6 Luna",
+      "share_7d": 2.95,
+      "preco_misto": 0.2
+     }
+    }
+   },
+   "relevancia": 36
+  },
+  {
+   "tipo": "removido",
+   "slug": "openai/gpt-4",
+   "id": "openai/gpt-4",
+   "nome": "GPT-4",
+   "lab": "OpenAI",
+   "vendor": "openai",
+   "dados": {
+    "visto_em": "2026-12-05",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 5.63,
+     "share_gasto": 14.29,
+     "lider": {
+      "slug": "openai/gpt-6-luna-20260922",
+      "nome": "GPT-6 Luna",
+      "share_7d": 2.95,
+      "preco_misto": 0.2
+     }
+    }
+   },
+   "relevancia": 36
+  },
+  {
+   "tipo": "estreia",
+   "slug": "qwen/qwen4-35b-a3b-20261203",
+   "id": null,
+   "nome": "Qwen4 35B A3B",
+   "lab": "Qwen",
+   "vendor": "qwen",
+   "dados": {
+    "primeiro_dia": "2026-12-05",
+    "share_7d": 0.05,
+    "lancamento": "2026-12-04",
+    "dias_desde_catalogo": 1
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.05,
+     "rank_7d": 60,
+     "pico_share": 0.0,
+     "semanas_com_volume": 0
+    },
+    "laboratorio": {
+     "share_tokens": 0.75,
+     "share_gasto": 0.35,
+     "lider": {
+      "slug": "qwen/qwen3.8-flash-20260826",
+      "nome": "Qwen3.8 Flash",
+      "share_7d": 0.35,
+      "preco_misto": 0.23
+     }
+    }
+   },
+   "relevancia": 35
+  },
+  {
+   "tipo": "estreia",
+   "slug": "stealth/tinsel-alpha",
+   "id": null,
+   "nome": "Tinsel Alpha",
+   "lab": "Anônimo (stealth)",
+   "vendor": "stealth",
+   "dados": {
+    "primeiro_dia": "2026-12-05",
+    "share_7d": 0.04,
+    "lancamento": "2026-12-04",
+    "dias_desde_catalogo": 1
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.04,
+     "rank_7d": 61,
+     "pico_share": 0.0,
+     "semanas_com_volume": 0
+    },
+    "laboratorio": null
+   },
+   "relevancia": 35
+  },
+  {
+   "tipo": "preco",
+   "slug": "gryphe/mythomax-l2-13b",
+   "id": "gryphe/mythomax-l2-13b",
+   "nome": "MythoMax 13B",
+   "lab": "Gryphe",
+   "vendor": "gryphe",
+   "dados": {
+    "de": 0.35,
+    "para": 0.0875,
+    "variacao_pct": -75.0,
+    "entrada_de": 0.3,
+    "entrada_para": 0.08,
+    "saida_de": 0.5,
+    "saida_para": 0.11,
+    "desde": "2026-12-05"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 2.479,
+     "semanas_com_volume": 23
+    },
+    "laboratorio": null
+   },
+   "relevancia": 35
+  },
+  {
+   "tipo": "preco",
+   "slug": "openai/gpt-oss-20b",
+   "id": "openai/gpt-oss-20b",
+   "nome": "gpt-oss-20b",
+   "lab": "OpenAI",
+   "vendor": "openai",
+   "dados": {
+    "de": 0.2175,
+    "para": 0.055,
+    "variacao_pct": -74.7,
+    "entrada_de": 0.17,
+    "entrada_para": 0.03,
+    "saida_de": 0.36,
+    "saida_para": 0.13,
+    "desde": "2026-12-05"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 2.903,
+     "semanas_com_volume": 49
+    },
+    "laboratorio": {
+     "share_tokens": 5.63,
+     "share_gasto": 14.29,
+     "lider": {
+      "slug": "openai/gpt-6-luna-20260922",
+      "nome": "GPT-6 Luna",
+      "share_7d": 2.95,
+      "preco_misto": 0.2
+     }
+    }
+   },
+   "relevancia": 35
+  },
+  {
+   "tipo": "removido",
+   "slug": "mistralai/devstral-2512",
+   "id": "mistralai/devstral-2512",
+   "nome": "Devstral 2 2512",
+   "lab": "Mistral AI",
+   "vendor": "mistralai",
+   "dados": {
+    "visto_em": "2026-12-05",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 2.426,
+     "semanas_com_volume": 8
+    },
+    "laboratorio": {
+     "lider": {
+      "slug": "mistralai/mistral-nemo",
+      "nome": "Mistral Nemo",
+      "share_7d": 0.03,
+      "preco_misto": 0.0293
+     }
+    }
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "removido",
+   "slug": "mistralai/mistral-large",
+   "id": "mistralai/mistral-large",
+   "nome": "Mistral Large",
+   "lab": "Mistral AI",
+   "vendor": "mistralai",
+   "dados": {
+    "visto_em": "2026-12-05",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "lider": {
+      "slug": "mistralai/mistral-nemo",
+      "nome": "Mistral Nemo",
+      "share_7d": 0.03,
+      "preco_misto": 0.0293
+     }
+    }
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "removido",
+   "slug": "mistralai/mistral-large-2407",
+   "id": "mistralai/mistral-large-2407",
+   "nome": "Mistral Large 2407",
+   "lab": "Mistral AI",
+   "vendor": "mistralai",
+   "dados": {
+    "visto_em": "2026-12-05",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.044,
+     "semanas_com_volume": 1
+    },
+    "laboratorio": {
+     "lider": {
+      "slug": "mistralai/mistral-nemo",
+      "nome": "Mistral Nemo",
+      "share_7d": 0.03,
+      "preco_misto": 0.0293
+     }
+    }
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "removido",
+   "slug": "mistralai/mistral-saba-2502",
+   "id": "mistralai/mistral-saba",
+   "nome": "Saba",
+   "lab": "Mistral AI",
+   "vendor": "mistralai",
+   "dados": {
+    "visto_em": "2026-12-05",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "lider": {
+      "slug": "mistralai/mistral-nemo",
+      "nome": "Mistral Nemo",
+      "share_7d": 0.03,
+      "preco_misto": 0.0293
+     }
+    }
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "removido",
+   "slug": "mistralai/mixtral-8x22b-instruct",
+   "id": "mistralai/mixtral-8x22b-instruct",
+   "nome": "Mixtral 8x22B Instruct",
+   "lab": "Mistral AI",
+   "vendor": "mistralai",
+   "dados": {
+    "visto_em": "2026-12-05",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.023,
+     "semanas_com_volume": 2
+    },
+    "laboratorio": {
+     "lider": {
+      "slug": "mistralai/mistral-nemo",
+      "nome": "Mistral Nemo",
+      "share_7d": 0.03,
+      "preco_misto": 0.0293
+     }
+    }
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "preco",
+   "slug": "tencent/hy3-20260706",
+   "id": "tencent/hy3",
+   "nome": "Hy3",
+   "lab": "Tencent",
+   "vendor": "tencent",
+   "dados": {
+    "de": 0.231,
+    "para": 0.1444,
+    "variacao_pct": -37.5,
+    "entrada_de": 0.132,
+    "entrada_para": 0.0825,
+    "saida_de": 0.528,
+    "saida_para": 0.33,
+    "desde": "2026-12-05"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 18.346,
+     "semanas_com_volume": 19
+    },
+    "laboratorio": {
+     "share_tokens": 13.12,
+     "share_gasto": 2.84,
+     "lider": {
+      "slug": "tencent/hy4-flash-20261116",
+      "nome": "Hy4 flash",
+      "share_7d": 5.57,
+      "preco_misto": 0.1228
+     }
+    }
+   },
+   "relevancia": 28
+  },
+  {
+   "tipo": "preco",
+   "slug": "moonshotai/kimi-k2.6-20260420",
+   "id": "moonshotai/kimi-k2.6",
+   "nome": "Kimi K2.6",
+   "lab": "Moonshot AI",
+   "vendor": "moonshotai",
+   "dados": {
+    "de": 1.34,
+    "para": 1.7125,
+    "variacao_pct": 27.8,
+    "entrada_de": 0.65,
+    "entrada_para": 0.95,
+    "saida_de": 3.41,
+    "saida_para": 4.0,
+    "desde": "2026-12-05"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 7.613,
+     "semanas_com_volume": 20
+    },
+    "laboratorio": {
+     "share_tokens": 2.22,
+     "share_gasto": 7.36,
+     "lider": {
+      "slug": "moonshotai/kimi-k3.1-pro-20261023",
+      "nome": "Kimi K3.1 Pro",
+      "share_7d": 1.94,
+      "preco_misto": 2.2148
+     }
+    }
+   },
+   "relevancia": 26
+  },
+  {
+   "tipo": "preco",
+   "slug": "google/gemma-4-26b-a4b-it-20260403",
+   "id": "google/gemma-4-26b-a4b-it",
+   "nome": "Gemma 4 26B A4B",
+   "lab": "Google",
+   "vendor": "google",
+   "dados": {
+    "de": 0.1425,
+    "para": 0.1069,
+    "variacao_pct": -25.0,
+    "entrada_de": 0.09,
+    "entrada_para": 0.0675,
+    "saida_de": 0.3,
+    "saida_para": 0.225,
+    "desde": "2026-12-05"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.08,
+     "rank_7d": 56,
+     "pico_share": 0.737,
+     "semanas_com_volume": 34
+    },
+    "laboratorio": {
+     "share_tokens": 3.79,
+     "share_gasto": 20.58,
+     "lider": {
+      "slug": "google/gemini-4-neon-20261118",
+      "nome": "Gemini 4 Neon",
+      "share_7d": 1.6,
+      "preco_misto": 6.0
+     }
+    }
+   },
+   "relevancia": 25
+  }
+ ]
+}
