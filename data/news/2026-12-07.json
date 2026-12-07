@@ -1,0 +1,211 @@
+{
+ "versao": 1,
+ "dia": "2026-12-07",
+ "gerado_em": "2026-12-07T20:48:35Z",
+ "fontes": {
+  "catalogo": [
+   "2026-11-29",
+   "2026-12-07"
+  ],
+  "trafego": "2026-12-06"
+ },
+ "citacao": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-07",
+ "licenca": "CC BY 4.0",
+ "estado": {
+  "ultimo_dia": "2026-12-06",
+  "lider_7d": "deepseek/deepseek-v4.1-flash-20261017",
+  "top10_7d": [
+   "deepseek/deepseek-v4.1-flash-20261017",
+   "deepseek/deepseek-v4.1-flash-20260910",
+   "z-ai/glm-5.3-flash-20260826",
+   "tencent/hy4-flash-20261116",
+   "anthropic/claude-opus-5.5-20260921",
+   "openai/gpt-6-luna-20260922",
+   "moonshotai/kimi-k3.1-pro-20261023",
+   "minimax/minimax-m3.1-flash-20261019",
+   "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+   "z-ai/glm-5.3-20260816"
+  ]
+ },
+ "principal": "novo:baidu/ernie-5.5-flash-preview-20261110",
+ "eventos": [
+  {
+   "tipo": "novo",
+   "slug": "baidu/ernie-5.5-flash-preview-20261110",
+   "id": "baidu/ernie-5.5-flash-preview",
+   "nome": "ERNIE-5.5-Flash-Preview",
+   "lab": "Baidu",
+   "vendor": "baidu",
+   "dados": {
+    "criado": "2026-11-10",
+    "contexto": 1024000,
+    "preco_entrada": 0.28,
+    "preco_saida": 1.13,
+    "preco_misto": 0.4925,
+    "raciocinio": true,
+    "raciocinio_obrigatorio": false,
+    "modalidade": "text->text",
+    "pesos_abertos": true,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 1.27,
+     "rank_7d": 15,
+     "pico_share": 1.269,
+     "semanas_com_volume": 4
+    },
+    "laboratorio": {
+     "share_tokens": 1.36,
+     "share_gasto": 0.0
+    }
+   },
+   "relevancia": 43
+  },
+  {
+   "tipo": "novo",
+   "slug": "inclusionai/ling-3.2-flash-20261113",
+   "id": "inclusionai/ling-3.2-flash",
+   "nome": "Ling 3.2 Flash",
+   "lab": "InclusionAI",
+   "vendor": "inclusionai",
+   "dados": {
+    "criado": "2026-11-13",
+    "contexto": 262144,
+    "preco_entrada": 0.3,
+    "preco_saida": 0.9,
+    "preco_misto": 0.45,
+    "raciocinio": true,
+    "raciocinio_obrigatorio": false,
+    "modalidade": "text+image->text",
+    "pesos_abertos": true,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.029,
+     "semanas_com_volume": 1
+    },
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "novo",
+   "slug": "qwen/qwen-audio-3.1-asr-flash-20261207",
+   "id": "qwen/qwen-audio-3.1-asr-flash",
+   "nome": "Qwen-Audio-3.1-ASR Flash",
+   "lab": "Qwen",
+   "vendor": "qwen",
+   "dados": {
+    "criado": "2026-12-07",
+    "contexto": 0,
+    "preco_entrada": 0.15,
+    "preco_saida": 0.47,
+    "preco_misto": 0.23,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "audio->transcription",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "lider": {
+      "slug": "qwen/qwen3.8-flash-20260826",
+      "nome": "Qwen3.8 Flash",
+      "share_7d": 0.37,
+      "preco_misto": 0.23
+     }
+    }
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "desativacao",
+   "slug": "liquid/d1.2-ultra-20261116",
+   "id": "liquid/d1.2-ultra",
+   "nome": "d1.2-ultra",
+   "lab": "Liquid AI",
+   "vendor": "liquid",
+   "dados": {
+    "data": "2026-12-11",
+    "anterior": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "lider": {
+      "slug": "liquid/d1-ultra-20261015",
+      "nome": "d1-ultra",
+      "share_7d": 0.32,
+      "preco_misto": null
+     }
+    }
+   },
+   "relevancia": 35
+  },
+  {
+   "tipo": "preco",
+   "slug": "deepseek/deepseek-v4-flash-20260731",
+   "id": "deepseek/deepseek-v4-flash-0731",
+   "nome": "DeepSeek V4 Flash 0731",
+   "lab": "DeepSeek",
+   "vendor": "deepseek",
+   "dados": {
+    "de": 0.1018,
+    "para": 0.09,
+    "variacao_pct": -11.6,
+    "entrada_de": 0.0458,
+    "entrada_para": 0.06,
+    "saida_de": 0.27,
+    "saida_para": 0.18,
+    "desde": "2026-12-06"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 1.02,
+     "rank_7d": 20,
+     "pico_share": 14.84,
+     "semanas_com_volume": 19
+    },
+    "laboratorio": {
+     "share_tokens": 47.26,
+     "share_gasto": 4.25,
+     "lider": {
+      "slug": "deepseek/deepseek-v4.1-flash-20261017",
+      "nome": "DeepSeek V4.1 Flash 1017",
+      "share_7d": 36.3,
+      "preco_misto": 0.065
+     }
+    }
+   },
+   "relevancia": 25
+  },
+  {
+   "tipo": "contexto",
+   "slug": "mistralai/mistral-small-3.2-24b-instruct-2506",
+   "id": "mistralai/mistral-small-3.2-24b-instruct",
+   "nome": "Mistral Small 3.2 24B",
+   "lab": "Mistral AI",
+   "vendor": "mistralai",
+   "dados": {
+    "de": 256000,
+    "para": 131072
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.536,
+     "semanas_com_volume": 36
+    },
+    "laboratorio": null
+   },
+   "relevancia": 15
+  }
+ ]
+}
