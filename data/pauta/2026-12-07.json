@@ -1,0 +1,2641 @@
+{
+ "versao": 1,
+ "dia": "2026-12-07",
+ "gerado_em": "2026-12-07T23:27:16Z",
+ "janela_horas": 78,
+ "modelo": "claude-sonnet-5-5",
+ "uso_tokens": {
+  "entrada": 28697,
+  "saida": 15504
+ },
+ "fontes": {
+  "openai": {
+   "ok": true,
+   "itens": 1
+  },
+  "google": {
+   "ok": true,
+   "itens": 1
+  },
+  "anthropic": {
+   "ok": true,
+   "itens": 0
+  },
+  "huggingface": {
+   "ok": true,
+   "itens": 1
+  },
+  "techcrunch": {
+   "ok": true,
+   "itens": 19
+  },
+  "mittr": {
+   "ok": true,
+   "itens": 2
+  },
+  "verge": {
+   "ok": true,
+   "itens": 8
+  },
+  "ars": {
+   "ok": true,
+   "itens": 5
+  },
+  "simonwillison": {
+   "ok": true,
+   "itens": 8
+  },
+  "tecnoblog": {
+   "ok": true,
+   "itens": 4
+  },
+  "scmp": {
+   "ok": true,
+   "itens": 11
+  },
+  "technode": {
+   "ok": true,
+   "itens": 0
+  },
+  "nist": {
+   "ok": true,
+   "itens": 0
+  },
+  "ue": {
+   "ok": true,
+   "itens": 0
+  },
+  "hf": {
+   "ok": true,
+   "itens": 0
+  },
+  "deepseek": {
+   "ok": false,
+   "erro": "RuntimeError: link de noticias nao encontrado"
+  },
+  "camara": {
+   "ok": true,
+   "itens": 0
+  },
+  "techmeme": {
+   "ok": true,
+   "itens": 10
+  },
+  "hn": {
+   "ok": true,
+   "itens": 34
+  },
+  "dado": {
+   "ok": true,
+   "itens": 0
+  }
+ },
+ "assuntos": [
+  {
+   "id": "a1",
+   "categoria": "seguranca",
+   "nota": 25.11,
+   "labs": [
+    "anthropic",
+    "openai"
+   ],
+   "publicado_em": "2026-12-05T09:00:00Z",
+   "fontes": [
+    {
+     "veiculo": "OpenAI",
+     "titulo": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+     "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "data": "2026-12-05T09:00:00Z",
+     "discussao": "https://news.ycombinator.com/item?id=50775658",
+     "pontos": 90
+    },
+    {
+     "veiculo": "Anthropic",
+     "titulo": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "data": "2026-12-05T17:22:31Z",
+     "discussao": "https://news.ycombinator.com/item?id=50775641",
+     "pontos": 1247
+    },
+    {
+     "veiculo": "Simon Willison",
+     "titulo": "Quoting Joint statement from OpenAI and Anthropic",
+     "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+     "data": "2026-12-05T18:13:53Z"
+    },
+    {
+     "veiculo": "The Verge",
+     "titulo": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+     "data": "2026-12-05T19:49:32Z"
+    },
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+     "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+     "data": "2026-12-05T20:22:40Z"
+    },
+    {
+     "veiculo": "MIT Technology Review",
+     "titulo": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+     "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+     "data": "2026-12-07T18:28:21Z"
+    }
+   ],
+   "pt": {
+    "titulo": "OpenAI e Anthropic relatam fragilidades em criptografia usada na internet",
+    "resumo": "Em comunicado conjunto, OpenAI e Anthropic dizem que pesquisadores das duas empresas encontraram, separadamente e ao testar modelos ainda não lançados, fragilidades em parte da criptografia que protege a internet. Segundo as empresas, os padrões pós-quânticos do NIST não são afetados e não há ameaça imediata ao público."
+   },
+   "en": {
+    "titulo": "OpenAI and Anthropic report weaknesses in cryptography used online",
+    "resumo": "In a joint statement, OpenAI and Anthropic say researchers at the two companies separately found weaknesses in some of the cryptography that protects the internet while testing unreleased models. According to the companies, NIST's post-quantum standards are unaffected and the findings are not an immediate threat to the public."
+   },
+   "cruzamento": [
+    {
+     "vendor": "anthropic",
+     "lab": "Anthropic",
+     "share_tokens": 7.81,
+     "share_gasto": 49.76,
+     "lider": {
+      "slug": "anthropic/claude-opus-5.5-20260921",
+      "nome": "Claude Opus 5.5",
+      "share_7d": 3.89,
+      "preco_misto": 8.0
+     }
+    },
+    {
+     "vendor": "openai",
+     "lab": "OpenAI",
+     "share_tokens": 7.31,
+     "share_gasto": 16.83,
+     "lider": {
+      "slug": "openai/gpt-6-luna-20260922",
+      "nome": "GPT-6 Luna",
+      "share_7d": 3.13,
+      "preco_misto": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "categoria": "regulacao",
+   "nota": 14.0,
+   "labs": [
+    "deepseek",
+    "nvidia"
+   ],
+   "publicado_em": "2026-12-07T16:40:02Z",
+   "fontes": [
+    {
+     "veiculo": "cbsnews.com",
+     "titulo": "Chinese filings detail Nvidia's 2020 \"secret agreement\" with Beijing to secure Nvidia's Mellanox acquisition, including to \"keep supplying\" Nvidia GPUs to China",
+     "link": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+     "data": "2026-12-07T16:40:02Z"
+    },
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+     "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+     "data": "2026-12-07T21:23:35Z"
+    }
+   ],
+   "pt": {
+    "titulo": "Rede usada pela DeepSeek está ligada a acordo não público da Nvidia com a China",
+    "resumo": "Segundo o TechCrunch, a DeepSeek descreveu, em relatório sobre o modelo V3, o uso de redes InfiniBand para compensar a menor largura de banda dos chips H800 da Nvidia. A tecnologia é da Mellanox, cuja compra a Nvidia só teve aprovada na China após um acordo não público com o regulador antitruste chinês."
+   },
+   "en": {
+    "titulo": "Network used by DeepSeek is tied to Nvidia's nonpublic deal with China",
+    "resumo": "According to TechCrunch, DeepSeek described in its report on the V3 model using InfiniBand networking to offset the lower bandwidth of Nvidia's H800 chips. The technology comes from Mellanox, whose acquisition Nvidia got approved in China only after a nonpublic agreement with the Chinese antitrust regulator."
+   },
+   "cruzamento": [
+    {
+     "vendor": "deepseek",
+     "lab": "DeepSeek",
+     "share_tokens": 47.26,
+     "share_gasto": 4.25,
+     "lider": {
+      "slug": "deepseek/deepseek-v4.1-flash-20261017",
+      "nome": "DeepSeek V4.1 Flash 1017",
+      "share_7d": 36.3,
+      "preco_misto": 0.065
+     }
+    },
+    {
+     "vendor": "nvidia",
+     "lab": "NVIDIA",
+     "share_tokens": 3.42,
+     "share_gasto": 0.0,
+     "lider": {
+      "slug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+      "nome": "Nemotron 3 Ultra",
+      "share_7d": 1.96,
+      "preco_misto": 0.6875
+     }
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "categoria": "mercado",
+   "nota": 12.46,
+   "labs": [
+    "nvidia"
+   ],
+   "publicado_em": "2026-12-04T22:12:40Z",
+   "fontes": [
+    {
+     "veiculo": "The Wall Street Journal",
+     "titulo": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+     "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+     "data": "2026-12-04T22:12:40Z",
+     "discussao": "https://news.ycombinator.com/item?id=50767641",
+     "pontos": 216
+    },
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+     "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+     "data": "2026-12-05T01:29:08Z"
+    },
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "Nvidia crisis deepens as ‘material weaknesses’ in financial controls emerge, delays filing",
+     "link": "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing",
+     "data": "2026-12-05T10:19:00Z"
+    }
+   ],
+   "pt": {
+    "titulo": "Nvidia adia relatório trimestral e admite deficiências materiais em controles internos",
+    "resumo": "Segundo o South China Morning Post, a Nvidia adiou a entrega do Form 10-Q após identificar deficiências materiais nos controles internos sobre relatórios financeiros. Segundo o TechCrunch, o aviso enviado à SEC diz que a alta gestão falhou em estabelecer o tom adequado na liderança e que a empresa reavalia remessas de produtos controlados em Taiwan."
+   },
+   "en": {
+    "titulo": "Nvidia delays quarterly report and admits material weaknesses in internal controls",
+    "resumo": "According to the South China Morning Post, Nvidia delayed filing its Form 10-Q after identifying material weaknesses in its internal controls over financial reporting. According to TechCrunch, the notice sent to the SEC says senior management failed to set an appropriate tone at the top and that the company is re-evaluating shipments of controlled products in Taiwan."
+   },
+   "cruzamento": [
+    {
+     "vendor": "nvidia",
+     "lab": "NVIDIA",
+     "share_tokens": 3.42,
+     "share_gasto": 0.0,
+     "lider": {
+      "slug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+      "nome": "Nemotron 3 Ultra",
+      "share_7d": 1.96,
+      "preco_misto": 0.6875
+     }
+    }
+   ]
+  }
+ ],
+ "descartados": [
+  {
+   "id": "a3",
+   "categoria": "lancamento",
+   "nota": 13.1,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-06T22:53:09Z",
+   "fontes": [
+    {
+     "veiculo": "X",
+     "titulo": "Claude now burns your own tokens preparing bug reports for Anthropic",
+     "link": "https://twitter.com/game00dev/status/2129709935953076495",
+     "data": "2026-12-06T22:53:09Z",
+     "discussao": "https://news.ycombinator.com/item?id=50788769",
+     "pontos": 571
+    }
+   ],
+   "motivo": "editor: fonte única sem reputação"
+  },
+  {
+   "id": "a5",
+   "categoria": "regulacao",
+   "nota": 12.28,
+   "labs": [
+    "nvidia"
+   ],
+   "publicado_em": "2026-12-06T20:21:36Z",
+   "fontes": [
+    {
+     "veiculo": "newrepublic.com",
+     "titulo": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+     "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+     "data": "2026-12-06T20:21:36Z",
+     "discussao": "https://news.ycombinator.com/item?id=50787332",
+     "pontos": 739
+    }
+   ],
+   "motivo": "editor: fonte única sem reputação"
+  },
+  {
+   "id": "a6",
+   "categoria": "seguranca",
+   "nota": 11.3,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-04T18:03:19Z",
+   "fontes": [
+    {
+     "veiculo": "spectrum.ieee.org",
+     "titulo": "Claude still falls for old jailbreak exploits",
+     "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+     "data": "2026-12-04T18:03:19Z",
+     "discussao": "https://news.ycombinator.com/item?id=50764475",
+     "pontos": 409
+    }
+   ],
+   "motivo": "editor: fonte única sem reputação"
+  },
+  {
+   "id": "a7",
+   "categoria": "regulacao",
+   "nota": 11.14,
+   "labs": [
+    "nvidia"
+   ],
+   "publicado_em": "2026-12-04T18:45:03Z",
+   "fontes": [
+    {
+     "veiculo": "The Verge",
+     "titulo": "Trump is flip-flopping on Jensen Huang — or is he?",
+     "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+     "data": "2026-12-04T18:45:03Z"
+    },
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+     "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+     "data": "2026-12-06T20:29:22Z"
+    },
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "US told Nvidia’s Jensen Huang he is not under investigation, Vance says",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3377195/us-told-nvidias-jensen-huang-he-not-under-investigation-vance-says",
+     "data": "2026-12-07T20:12:35Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a8",
+   "categoria": "regulacao",
+   "nota": 11.14,
+   "labs": [
+    "nvidia"
+   ],
+   "publicado_em": "2026-12-04T18:52:15Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+     "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+     "data": "2026-12-04T18:52:15Z"
+    },
+    {
+     "veiculo": "Ars Technica",
+     "titulo": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+     "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+     "data": "2026-12-04T21:12:07Z"
+    },
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "Jensen Huang does not recall",
+     "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+     "data": "2026-12-05T16:45:11Z"
+    },
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
+     "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+     "data": "2026-12-06T21:03:40Z"
+    },
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "Trump fee, China strategy, security lapses: Nvidia CEO Jensen Huang’s closed-door grilling",
+     "link": "https://www.scmp.com/tech/big-tech/article/3377128/trumps-fee-china-strategy-security-lapses-inside-nvidia-ceos-closed-door-grilling",
+     "data": "2026-12-07T14:30:12Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a9",
+   "categoria": "seguranca",
+   "nota": 11.0,
+   "labs": [
+    "deepseek"
+   ],
+   "publicado_em": "2026-12-07T09:10:39Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "AI’s cybersecurity concerns just keep on growing",
+     "link": "https://www.scmp.com/plus/business/article/3377136/ais-cybersecurity-concerns-just-keep-growing",
+     "data": "2026-12-07T09:10:39Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a10",
+   "categoria": "mercado",
+   "nota": 10.83,
+   "labs": [
+    "openai"
+   ],
+   "publicado_em": "2026-12-06T14:46:23Z",
+   "fontes": [
+    {
+     "veiculo": "X",
+     "titulo": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+     "link": "https://twitter.com/ns123abc/status/2128911006709457268",
+     "data": "2026-12-06T14:46:23Z",
+     "discussao": "https://news.ycombinator.com/item?id=50784182",
+     "pontos": 358
+    }
+   ],
+   "motivo": "editor: fonte única sem reputação"
+  },
+  {
+   "id": "a11",
+   "categoria": "regulacao",
+   "nota": 10.14,
+   "labs": [
+    "nvidia"
+   ],
+   "publicado_em": "2026-12-07T21:35:06Z",
+   "fontes": [
+    {
+     "veiculo": "cbsnews.com",
+     "titulo": "The House Foreign Affairs and China committees release a 183-page transcript of Nvidia general counsel Tim Teter's closed-door interview last week",
+     "link": "https://www.cbsnews.com/news/tim-teter-nvidia-general-counsel-house-transcript-jensen-huang-china/",
+     "data": "2026-12-07T21:35:06Z"
+    },
+    {
+     "veiculo": "Bloomberg",
+     "titulo": "Transcript: Tim Teter said \"I don't know what Jensen was thinking\" in bringing his personal devices to China, and Teter and other Nvidia execs use loaners there (Bloomberg)",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-s-teter-left-congress-with-questions-transcript-shows",
+     "data": "2026-12-07T22:10:01Z"
+    },
+    {
+     "veiculo": "Bloomberg",
+     "titulo": "Transcript: Nvidia's board asked Tim Teter whether he would resign if it reinstated Jensen Huang as CEO; Teter responded he wanted to stay and help the company",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-asked-if-top-lawyer-would-resign-when-ceo-came-back",
+     "data": "2026-12-07T22:20:14Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a12",
+   "categoria": "outro",
+   "nota": 10.13,
+   "labs": [],
+   "publicado_em": "2026-12-06T13:36:11Z",
+   "fontes": [
+    {
+     "veiculo": "gist.github.com",
+     "titulo": "LLM UI smells and how to avoid them",
+     "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+     "data": "2026-12-06T13:36:11Z",
+     "discussao": "https://news.ycombinator.com/item?id=50783703",
+     "pontos": 1084
+    },
+    {
+     "veiculo": "Simon Willison",
+     "titulo": "LLM UI Smells & How to Avoid Them",
+     "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+     "data": "2026-12-07T05:33:18Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a13",
+   "categoria": "lancamento",
+   "nota": 10.11,
+   "labs": [
+    "mistralai"
+   ],
+   "publicado_em": "2026-12-05T15:38:36Z",
+   "fontes": [
+    {
+     "veiculo": "Mistral AI",
+     "titulo": "Mistral Vibe: The coding agent for chonky codebases",
+     "link": "https://mistral.ai/products/vibe/",
+     "data": "2026-12-05T15:38:36Z",
+     "discussao": "https://news.ycombinator.com/item?id=50774578",
+     "pontos": 487
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a14",
+   "categoria": "regulacao",
+   "nota": 10.03,
+   "labs": [],
+   "publicado_em": "2026-12-06T20:29:13Z",
+   "fontes": [
+    {
+     "veiculo": "Reuters",
+     "titulo": "NSA weighing restrictions on AI-powered cryptography work",
+     "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+     "data": "2026-12-06T20:29:13Z",
+     "discussao": "https://news.ycombinator.com/item?id=50787397",
+     "pontos": 471
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a15",
+   "categoria": "capacidade",
+   "nota": 10.01,
+   "labs": [
+    "openai"
+   ],
+   "publicado_em": "2026-12-04T22:01:24Z",
+   "fontes": [
+    {
+     "veiculo": "newscientist.com",
+     "titulo": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+     "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+     "data": "2026-12-04T22:01:24Z",
+     "discussao": "https://news.ycombinator.com/item?id=50767519",
+     "pontos": 245
+    },
+    {
+     "veiculo": "vitalik.eth.limo",
+     "titulo": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+     "link": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+     "data": "2026-12-07T07:08:03Z",
+     "discussao": "https://news.ycombinator.com/item?id=50792109",
+     "pontos": 233
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a16",
+   "categoria": "outro",
+   "nota": 9.82,
+   "labs": [
+    "openai"
+   ],
+   "publicado_em": "2026-12-05T00:32:42Z",
+   "fontes": [
+    {
+     "veiculo": "echo.ls",
+     "titulo": "My OpenAI Dot made a discovery without me asking",
+     "link": "https://echo.ls/dots-cwc/",
+     "data": "2026-12-05T00:32:42Z",
+     "discussao": "https://news.ycombinator.com/item?id=50768834",
+     "pontos": 815
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a17",
+   "categoria": "regulacao",
+   "nota": 9.3,
+   "labs": [
+    "google"
+   ],
+   "publicado_em": "2026-12-05T18:51:03Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+     "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+     "data": "2026-12-05T18:51:03Z"
+    },
+    {
+     "veiculo": "The Verge",
+     "titulo": "YouTube is demonetizing AI music",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+     "data": "2026-12-06T16:21:15Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a18",
+   "categoria": "capacidade",
+   "nota": 9.18,
+   "labs": [
+    "openai"
+   ],
+   "publicado_em": "2026-12-05T01:56:13Z",
+   "fontes": [
+    {
+     "veiculo": "GitHub",
+     "titulo": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+     "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+     "data": "2026-12-05T01:56:13Z",
+     "discussao": "https://news.ycombinator.com/item?id=50769342",
+     "pontos": 266
+    }
+   ],
+   "motivo": "editor: fonte única sem reputação"
+  },
+  {
+   "id": "a19",
+   "categoria": "regulacao",
+   "nota": 8.44,
+   "labs": [
+    "openai"
+   ],
+   "publicado_em": "2026-12-07T15:47:33Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+     "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+     "data": "2026-12-07T15:47:33Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a20",
+   "categoria": "outro",
+   "nota": 8.29,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-05T20:43:01Z",
+   "fontes": [
+    {
+     "veiculo": "lesswrong.com",
+     "titulo": "Anthropic is not living up to its ideals",
+     "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+     "data": "2026-12-05T20:43:01Z",
+     "discussao": "https://news.ycombinator.com/item?id=50777628",
+     "pontos": 408
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a21",
+   "categoria": "lancamento",
+   "nota": 8.0,
+   "labs": [
+    "cohere"
+   ],
+   "publicado_em": "2026-12-07T14:00:00Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "Cohere updates its open source transcription model, launches a nano version",
+     "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+     "data": "2026-12-07T14:00:00Z"
+    },
+    {
+     "veiculo": "Simon Willison",
+     "titulo": "A web app for running live transcription through Cohere Transcribe 2",
+     "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+     "data": "2026-12-07T21:46:56Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a22",
+   "categoria": "outro",
+   "nota": 7.81,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-05T23:13:03Z",
+   "fontes": [
+    {
+     "veiculo": "oleksgorpynich.com",
+     "titulo": "I gave Claude a $100 drone and some instructions",
+     "link": "https://oleksgorpynich.com/blog/claude-drone",
+     "data": "2026-12-05T23:13:03Z",
+     "discussao": "https://news.ycombinator.com/item?id=50778976",
+     "pontos": 329
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a23",
+   "categoria": "seguranca",
+   "nota": 7.44,
+   "labs": [
+    "openai"
+   ],
+   "publicado_em": "2026-12-07T11:21:08Z",
+   "fontes": [
+    {
+     "veiculo": "MIT Technology Review",
+     "titulo": "OpenAI’s chief scientist: “We must establish a stopping point”",
+     "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+     "data": "2026-12-07T11:21:08Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a24",
+   "categoria": "mercado",
+   "nota": 7.44,
+   "labs": [
+    "openai"
+   ],
+   "publicado_em": "2026-12-05T00:14:47Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "OpenAI’s annualized revenue reportedly hovers at $50B",
+     "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+     "data": "2026-12-05T00:14:47Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a25",
+   "categoria": "seguranca",
+   "nota": 7.44,
+   "labs": [
+    "openai"
+   ],
+   "publicado_em": "2026-12-04T21:02:42Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+     "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+     "data": "2026-12-04T21:02:42Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a26",
+   "categoria": "outro",
+   "nota": 7.44,
+   "labs": [
+    "microsoft",
+    "nvidia",
+    "openai"
+   ],
+   "publicado_em": "2026-12-07T17:00:50Z",
+   "fontes": [
+    {
+     "veiculo": "Bloomberg",
+     "titulo": "Nvidia, OpenAI, Microsoft, and Notion form a new consortium to expand support for standards that allow for data and context to be shared across different agents",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+     "data": "2026-12-07T17:00:50Z"
+    },
+    {
+     "veiculo": "The Verge",
+     "titulo": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+     "data": "2026-12-07T18:26:12Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a27",
+   "categoria": "regulacao",
+   "nota": 7.0,
+   "labs": [],
+   "publicado_em": "2026-12-07T18:10:00Z",
+   "fontes": [
+    {
+     "veiculo": "The Wall Street Journal",
+     "titulo": "California lawmakers introduce the Assure Act, which would embed auditors inside AI companies and give state officials emergency powers to halt model training",
+     "link": "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23?st=51j4Vk&reflink=desktopwebshare_permalink",
+     "data": "2026-12-07T18:10:00Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a28",
+   "categoria": "outro",
+   "nota": 6.98,
+   "labs": [],
+   "publicado_em": "2026-12-06T00:06:28Z",
+   "fontes": [
+    {
+     "veiculo": "hatchery.build",
+     "titulo": "The bitter lesson for agent memory",
+     "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+     "data": "2026-12-06T00:06:28Z",
+     "discussao": "https://news.ycombinator.com/item?id=50779419",
+     "pontos": 694
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a29",
+   "categoria": "regulacao",
+   "nota": 6.0,
+   "labs": [],
+   "publicado_em": "2026-12-07T08:30:09Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "US-China AI race won’t be won by whoever creates more dependence",
+     "link": "https://www.scmp.com/opinion/world-opinion/article/3376520/us-china-ai-race-wont-be-won-whoever-creates-more-dependence",
+     "data": "2026-12-07T08:30:09Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a30",
+   "categoria": "lancamento",
+   "nota": 6.0,
+   "labs": [],
+   "publicado_em": "2026-12-06T19:11:59Z",
+   "fontes": [
+    {
+     "veiculo": "The Verge",
+     "titulo": "Apple could build an App Store for AI agents",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+     "data": "2026-12-06T19:11:59Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a31",
+   "categoria": "lancamento",
+   "nota": 6.0,
+   "labs": [],
+   "publicado_em": "2026-12-05T23:12:52Z",
+   "fontes": [
+    {
+     "veiculo": "Simon Willison",
+     "titulo": "datasette-llm 0.2a0",
+     "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+     "data": "2026-12-05T23:12:52Z"
+    },
+    {
+     "veiculo": "Simon Willison",
+     "titulo": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+     "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+     "data": "2026-12-05T23:57:34Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a32",
+   "categoria": "regulacao",
+   "nota": 6.0,
+   "labs": [],
+   "publicado_em": "2026-12-04T22:52:03Z",
+   "fontes": [
+    {
+     "veiculo": "Ars Technica",
+     "titulo": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+     "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+     "data": "2026-12-04T22:52:03Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a33",
+   "categoria": "mercado",
+   "nota": 6.0,
+   "labs": [],
+   "publicado_em": "2026-12-07T18:00:00Z",
+   "fontes": [
+    {
+     "veiculo": "The Information",
+     "titulo": "Source: JPMorgan Chase is in talks with AI companies about setting up integrations that let agents use customers' Chase cards to make purchases on their behalf",
+     "link": "https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents",
+     "data": "2026-12-07T18:00:00Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a34",
+   "categoria": "lancamento",
+   "nota": 6.0,
+   "labs": [],
+   "publicado_em": "2026-12-07T23:21:34Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "Instinct and DoorDash team up for agent-led deliveries",
+     "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+     "data": "2026-12-07T23:21:34Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a35",
+   "categoria": "seguranca",
+   "nota": 5.86,
+   "labs": [
+    "minimax"
+   ],
+   "publicado_em": "2026-12-07T12:58:14Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "Restricted, closed-source AI may be needed amid encryption concerns: MiniMax safety head",
+     "link": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head",
+     "data": "2026-12-07T12:58:14Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a36",
+   "categoria": "mercado",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-07T18:50:01Z",
+   "fontes": [
+    {
+     "veiculo": "pitchbook.com",
+     "titulo": "NYC tops the Bay Area in emerging fund closes for the first time in 20+ years, as AI draws capital to Bay Area's largest firms, squeezing out emerging managers",
+     "link": "https://pitchbook.com/news/articles/as-ai-swallows-san-francisco-emerging-vcs-find-refuge-in-the-big-apple",
+     "data": "2026-12-07T18:50:01Z"
+    }
+   ],
+   "motivo": "editor: fonte única sem reputação"
+  },
+  {
+   "id": "a37",
+   "categoria": "mercado",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-07T17:40:03Z",
+   "fontes": [
+    {
+     "veiculo": "tech.eu",
+     "titulo": "London-based Arondite, whose AI tools help militaries manage drones, robots, and sensors from different manufacturers, raised a $30M Series A led by HV Capital",
+     "link": "https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/",
+     "data": "2026-12-07T17:40:03Z"
+    }
+   ],
+   "motivo": "editor: fonte única sem reputação"
+  },
+  {
+   "id": "a38",
+   "categoria": "mercado",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-07T13:00:00Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+     "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+     "data": "2026-12-07T13:00:00Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a39",
+   "categoria": "mercado",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-06T21:42:49Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+     "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+     "data": "2026-12-06T21:42:49Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a40",
+   "categoria": "mercado",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-06T09:00:10Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "KGI dismisses AI bubble fears, sees 24-fold surge in computing demand by 2030",
+     "link": "https://www.scmp.com/tech/tech-trends/article/3376911/kgi-dismisses-ai-bubble-fears-sees-24-fold-surge-computing-demand-2030",
+     "data": "2026-12-06T09:00:10Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a41",
+   "categoria": "seguranca",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-05T08:00:13Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "‘Harvest now, decrypt later’: understanding the hacking threat from AI, quantum computing",
+     "link": "https://www.scmp.com/tech/tech-trends/article/3376917/harvest-now-decrypt-later-understanding-hacking-threat-ai-quantum-computing",
+     "data": "2026-12-05T08:00:13Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a42",
+   "categoria": "mercado",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-05T06:00:13Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "‘Extreme panic’ over ‘code red’ in crypto sector as assets lose US$200b on NSA warning",
+     "link": "https://www.scmp.com/business/cryptocurrency/article/3376870/extreme-panic-over-code-red-crypto-sector-assets-lose-us200b-nsa-warning",
+     "data": "2026-12-05T06:00:13Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a43",
+   "categoria": "outro",
+   "nota": 4.3,
+   "labs": [
+    "google"
+   ],
+   "publicado_em": "2026-12-07T18:00:00Z",
+   "fontes": [
+    {
+     "veiculo": "Google",
+     "titulo": "Join Google and Kaggle’s new AI Evaluation Intensive",
+     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+     "data": "2026-12-07T18:00:00Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a44",
+   "categoria": "infraestrutura",
+   "nota": 4.0,
+   "labs": [],
+   "publicado_em": "2026-12-07T04:22:39Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "Moore Threads jumps as record 20,000-GPU cluster goes live, defying lock-up expiry",
+     "link": "https://www.scmp.com/tech/tech-war/article/3377076/moore-threads-jumps-record-20000-gpu-cluster-goes-live-defying-lock-expiry",
+     "data": "2026-12-07T04:22:39Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a45",
+   "categoria": "infraestrutura",
+   "nota": 4.0,
+   "labs": [],
+   "publicado_em": "2026-12-04T22:07:35Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+     "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+     "data": "2026-12-04T22:07:35Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a46",
+   "categoria": "outro",
+   "nota": 2.0,
+   "labs": [],
+   "publicado_em": "2026-12-07T20:00:00Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "Suno wants to redefine what counts as AI-generated music with new label",
+     "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+     "data": "2026-12-07T20:00:00Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a47",
+   "categoria": "outro",
+   "nota": 2.0,
+   "labs": [],
+   "publicado_em": "2026-12-07T17:52:54Z",
+   "fontes": [
+    {
+     "veiculo": "Ars Technica",
+     "titulo": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+     "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+     "data": "2026-12-07T17:52:54Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a48",
+   "categoria": "outro",
+   "nota": 2.0,
+   "labs": [],
+   "publicado_em": "2026-12-07T16:00:39Z",
+   "fontes": [
+    {
+     "veiculo": "Ars Technica",
+     "titulo": "Ars Live: How to make sure AI benefits society",
+     "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+     "data": "2026-12-07T16:00:39Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a49",
+   "categoria": "outro",
+   "nota": 2.0,
+   "labs": [],
+   "publicado_em": "2026-12-07T14:27:44Z",
+   "fontes": [
+    {
+     "veiculo": "Ars Technica",
+     "titulo": "Tidal is getting rid of 29 million AI songs nobody asked for",
+     "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+     "data": "2026-12-07T14:27:44Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a50",
+   "categoria": "outro",
+   "nota": 2.0,
+   "labs": [],
+   "publicado_em": "2026-12-07T12:30:00Z",
+   "fontes": [
+    {
+     "veiculo": "The Verge",
+     "titulo": "Welcome to the age of AI paranoia",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+     "data": "2026-12-07T12:30:00Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a51",
+   "categoria": "outro",
+   "nota": 2.0,
+   "labs": [],
+   "publicado_em": "2026-12-06T16:32:36Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+     "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+     "data": "2026-12-06T16:32:36Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a52",
+   "categoria": "outro",
+   "nota": 2.0,
+   "labs": [],
+   "publicado_em": "2026-12-05T15:00:00Z",
+   "fontes": [
+    {
+     "veiculo": "The Verge",
+     "titulo": "How to train your robot, with Odyssey CEO Oliver Cameron",
+     "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+     "data": "2026-12-05T15:00:00Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  }
+ ],
+ "itens": [
+  {
+   "fonte": "openai",
+   "peso": 3,
+   "titulo": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "data": "2026-12-05T09:00:00Z",
+   "trecho": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "veiculo": "OpenAI",
+   "pontos": 90,
+   "discussao": "https://news.ycombinator.com/item?id=50775658",
+   "id": "i1"
+  },
+  {
+   "fonte": "techmeme",
+   "peso": 3,
+   "titulo": "Transcript: Nvidia's board asked Tim Teter whether he would resign if it reinstated Jensen Huang as CEO; Teter responded he wanted to stay and help the company",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-asked-if-top-lawyer-would-resign-when-ceo-came-back",
+   "data": "2026-12-07T22:20:14Z",
+   "trecho": "",
+   "veiculo": "Bloomberg",
+   "via": "https://www.techmeme.com/261207/p58#a261207p58",
+   "id": "i2"
+  },
+  {
+   "fonte": "techmeme",
+   "peso": 3,
+   "titulo": "Transcript: Tim Teter said \"I don't know what Jensen was thinking\" in bringing his personal devices to China, and Teter and other Nvidia execs use loaners there (Bloomberg)",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-s-teter-left-congress-with-questions-transcript-shows",
+   "data": "2026-12-07T22:10:01Z",
+   "trecho": "",
+   "veiculo": "Bloomberg",
+   "via": "https://www.techmeme.com/261207/p57#a261207p57",
+   "id": "i3"
+  },
+  {
+   "fonte": "techmeme",
+   "peso": 3,
+   "titulo": "California lawmakers introduce the Assure Act, which would embed auditors inside AI companies and give state officials emergency powers to halt model training",
+   "link": "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23?st=51j4Vk&reflink=desktopwebshare_permalink",
+   "data": "2026-12-07T18:10:00Z",
+   "trecho": "",
+   "veiculo": "The Wall Street Journal",
+   "via": "https://www.techmeme.com/261207/p52#a261207p52",
+   "id": "i4"
+  },
+  {
+   "fonte": "google",
+   "peso": 3,
+   "titulo": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "data": "2026-12-07T18:00:00Z",
+   "trecho": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+   "veiculo": "Google",
+   "id": "i5"
+  },
+  {
+   "fonte": "techmeme",
+   "peso": 3,
+   "titulo": "Source: JPMorgan Chase is in talks with AI companies about setting up integrations that let agents use customers' Chase cards to make purchases on their behalf",
+   "link": "https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents",
+   "data": "2026-12-07T18:00:00Z",
+   "trecho": "",
+   "veiculo": "The Information",
+   "via": "https://www.techmeme.com/261207/p50#a261207p50",
+   "id": "i6"
+  },
+  {
+   "fonte": "techmeme",
+   "peso": 3,
+   "titulo": "Nvidia, OpenAI, Microsoft, and Notion form a new consortium to expand support for standards that allow for data and context to be shared across different agents",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+   "data": "2026-12-07T17:00:50Z",
+   "trecho": "",
+   "veiculo": "Bloomberg",
+   "via": "https://www.techmeme.com/261207/p47#a261207p47",
+   "id": "i7"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "Instinct and DoorDash team up for agent-led deliveries",
+   "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "data": "2026-12-07T23:21:34Z",
+   "trecho": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+   "veiculo": "TechCrunch",
+   "id": "i8"
+  },
+  {
+   "fonte": "simonwillison",
+   "peso": 2,
+   "titulo": "A web app for running live transcription through Cohere Transcribe 2",
+   "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+   "data": "2026-12-07T21:46:56Z",
+   "trecho": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well…",
+   "veiculo": "Simon Willison",
+   "id": "i9"
+  },
+  {
+   "fonte": "techmeme",
+   "peso": 2,
+   "titulo": "The House Foreign Affairs and China committees release a 183-page transcript of Nvidia general counsel Tim Teter's closed-door interview last week",
+   "link": "https://www.cbsnews.com/news/tim-teter-nvidia-general-counsel-house-transcript-jensen-huang-china/",
+   "data": "2026-12-07T21:35:06Z",
+   "trecho": "",
+   "veiculo": "cbsnews.com",
+   "via": "https://www.techmeme.com/261207/p56#a261207p56",
+   "id": "i10"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "data": "2026-12-07T21:23:35Z",
+   "trecho": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+   "veiculo": "TechCrunch",
+   "id": "i11"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "US told Nvidia’s Jensen Huang he is not under investigation, Vance says",
+   "link": "https://www.scmp.com/news/world/united-states-canada/article/3377195/us-told-nvidias-jensen-huang-he-not-under-investigation-vance-says",
+   "data": "2026-12-07T20:12:35Z",
+   "trecho": "US Vice-President J.D. Vance said on Monday that the US government told Nvidia CEO ‌Jensen Huang that he was not under investigation. “What we said to Jensen Huang is that he was not under investigation because he’s ⁠not,” Vance told reporters in Washington. “Jensen Huang ‌is not under an investigation and he hasn’t…",
+   "veiculo": "South China Morning Post",
+   "id": "i12"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "Suno wants to redefine what counts as AI-generated music with new label",
+   "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+   "data": "2026-12-07T20:00:00Z",
+   "trecho": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+   "veiculo": "TechCrunch",
+   "id": "i13"
+  },
+  {
+   "fonte": "techmeme",
+   "peso": 2,
+   "titulo": "NYC tops the Bay Area in emerging fund closes for the first time in 20+ years, as AI draws capital to Bay Area's largest firms, squeezing out emerging managers",
+   "link": "https://pitchbook.com/news/articles/as-ai-swallows-san-francisco-emerging-vcs-find-refuge-in-the-big-apple",
+   "data": "2026-12-07T18:50:01Z",
+   "trecho": "",
+   "veiculo": "pitchbook.com",
+   "via": "https://www.techmeme.com/261207/p53#a261207p53",
+   "id": "i14"
+  },
+  {
+   "fonte": "mittr",
+   "peso": 2,
+   "titulo": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+   "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+   "data": "2026-12-07T18:28:21Z",
+   "trecho": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But…",
+   "veiculo": "MIT Technology Review",
+   "id": "i15"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "data": "2026-12-07T18:26:12Z",
+   "trecho": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and…",
+   "veiculo": "The Verge",
+   "id": "i16"
+  },
+  {
+   "fonte": "ars",
+   "peso": 2,
+   "titulo": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+   "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+   "data": "2026-12-07T17:52:54Z",
+   "trecho": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+   "veiculo": "Ars Technica",
+   "id": "i17"
+  },
+  {
+   "fonte": "techmeme",
+   "peso": 2,
+   "titulo": "London-based Arondite, whose AI tools help militaries manage drones, robots, and sensors from different manufacturers, raised a $30M Series A led by HV Capital",
+   "link": "https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/",
+   "data": "2026-12-07T17:40:03Z",
+   "trecho": "",
+   "veiculo": "tech.eu",
+   "via": "https://www.techmeme.com/261207/p49#a261207p49",
+   "id": "i18"
+  },
+  {
+   "fonte": "techmeme",
+   "peso": 2,
+   "titulo": "Chinese filings detail Nvidia's 2020 \"secret agreement\" with Beijing to secure Nvidia's Mellanox acquisition, including to \"keep supplying\" Nvidia GPUs to China",
+   "link": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+   "data": "2026-12-07T16:40:02Z",
+   "trecho": "",
+   "veiculo": "cbsnews.com",
+   "via": "https://www.techmeme.com/261207/p46#a261207p46",
+   "id": "i19"
+  },
+  {
+   "fonte": "ars",
+   "peso": 2,
+   "titulo": "Ars Live: How to make sure AI benefits society",
+   "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+   "data": "2026-12-07T16:00:39Z",
+   "trecho": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+   "veiculo": "Ars Technica",
+   "id": "i20"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+   "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "data": "2026-12-07T15:47:33Z",
+   "trecho": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+   "veiculo": "TechCrunch",
+   "id": "i21"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "Trump fee, China strategy, security lapses: Nvidia CEO Jensen Huang’s closed-door grilling",
+   "link": "https://www.scmp.com/tech/big-tech/article/3377128/trumps-fee-china-strategy-security-lapses-inside-nvidia-ceos-closed-door-grilling",
+   "data": "2026-12-07T14:30:12Z",
+   "trecho": "A 253-page transcript of Nvidia CEO Jensen Huang’s closed-door grilling by US lawmakers has added fresh fuel to congressional probes into how the country’s most valuable chipmaker navigated export controls on China. The record of the nearly 12-hour interview on December 1 has been made public by two US House…",
+   "veiculo": "South China Morning Post",
+   "id": "i22"
+  },
+  {
+   "fonte": "ars",
+   "peso": 2,
+   "titulo": "Tidal is getting rid of 29 million AI songs nobody asked for",
+   "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+   "data": "2026-12-07T14:27:44Z",
+   "trecho": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+   "veiculo": "Ars Technica",
+   "id": "i23"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "Tesla, SpaceX call off merger over disagreements on valuation",
+   "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "data": "2026-12-07T14:09:15Z",
+   "trecho": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+   "veiculo": "TechCrunch",
+   "id": "i24"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "Cohere updates its open source transcription model, launches a nano version",
+   "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "data": "2026-12-07T14:00:00Z",
+   "trecho": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+   "veiculo": "TechCrunch",
+   "id": "i25"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+   "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+   "data": "2026-12-07T13:00:00Z",
+   "trecho": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+   "veiculo": "TechCrunch",
+   "id": "i26"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "Restricted, closed-source AI may be needed amid encryption concerns: MiniMax safety head",
+   "link": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head",
+   "data": "2026-12-07T12:58:14Z",
+   "trecho": "Chinese artificial intelligence developer MiniMax has begun restricting access to certain capabilities of its latest model and delayed its open-sourcing amid growing fears that AI systems could compromise the advanced encryption systems underpinning global cyberspace, according to the company’s new head of AI safety.…",
+   "veiculo": "South China Morning Post",
+   "id": "i27"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "Welcome to the age of AI paranoia",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+   "data": "2026-12-07T12:30:00Z",
+   "trecho": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are…",
+   "veiculo": "The Verge",
+   "id": "i28"
+  },
+  {
+   "fonte": "mittr",
+   "peso": 2,
+   "titulo": "OpenAI’s chief scientist: “We must establish a stopping point”",
+   "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "data": "2026-12-07T11:21:08Z",
+   "trecho": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+   "veiculo": "MIT Technology Review",
+   "id": "i29"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "AI’s cybersecurity concerns just keep on growing",
+   "link": "https://www.scmp.com/plus/business/article/3377136/ais-cybersecurity-concerns-just-keep-growing",
+   "data": "2026-12-07T09:10:39Z",
+   "trecho": "DeepSeek signalled that it may no longer offer downloads of cutting-edge artificial intelligence (AI) models as it became the first Chinese AI developer to publish a formal risk-management framework amid rising global cybersecurity concerns. Public downloads would only be supported if an assessment of “red-line”…",
+   "veiculo": "South China Morning Post",
+   "id": "i30"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "US-China AI race won’t be won by whoever creates more dependence",
+   "link": "https://www.scmp.com/opinion/world-opinion/article/3376520/us-china-ai-race-wont-be-won-whoever-creates-more-dependence",
+   "data": "2026-12-07T08:30:09Z",
+   "trecho": "AI has defined much of this year’s diplomatic calendar. At November’s Asia-Pacific Economic Cooperation summit in Shenzhen, President Xi Jinping presented China as the most stable and predictable leader in a turbulent moment for the global economy. His case was bolstered by the turbulence across the Pacific. While…",
+   "veiculo": "South China Morning Post",
+   "id": "i31"
+  },
+  {
+   "fonte": "simonwillison",
+   "peso": 2,
+   "titulo": "LLM UI Smells & How to Avoid Them",
+   "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+   "data": "2026-12-07T05:33:18Z",
+   "trecho": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley…",
+   "veiculo": "Simon Willison",
+   "id": "i32"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "Moore Threads jumps as record 20,000-GPU cluster goes live, defying lock-up expiry",
+   "link": "https://www.scmp.com/tech/tech-war/article/3377076/moore-threads-jumps-record-20000-gpu-cluster-goes-live-defying-lock-expiry",
+   "data": "2026-12-07T04:22:39Z",
+   "trecho": "Shares of Chinese graphics processing unit (GPU) maker Moore Threads rose as much as 9.3 per cent on Monday morning, shrugging off a post-listing share lock-up expiry after the company announced the delivery of its largest single-cluster artificial intelligence chip order. The rally came as a one-year lock-up period…",
+   "veiculo": "South China Morning Post",
+   "id": "i33"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "data": "2026-12-06T21:42:49Z",
+   "trecho": "Anything is recommending that its app-building customers migrate to rival Replit.",
+   "veiculo": "TechCrunch",
+   "id": "i34"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
+   "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+   "data": "2026-12-06T21:03:40Z",
+   "trecho": "This was probably inevitable.",
+   "veiculo": "TechCrunch",
+   "id": "i35"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "data": "2026-12-06T20:29:22Z",
+   "trecho": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+   "veiculo": "TechCrunch",
+   "id": "i36"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "Apple could build an App Store for AI agents",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "data": "2026-12-06T19:11:59Z",
+   "trecho": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further,…",
+   "veiculo": "The Verge",
+   "id": "i37"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "data": "2026-12-06T16:32:36Z",
+   "trecho": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
+   "veiculo": "TechCrunch",
+   "id": "i38"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "YouTube is demonetizing AI music",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "data": "2026-12-06T16:21:15Z",
+   "trecho": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists'…",
+   "veiculo": "The Verge",
+   "id": "i39"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "KGI dismisses AI bubble fears, sees 24-fold surge in computing demand by 2030",
+   "link": "https://www.scmp.com/tech/tech-trends/article/3376911/kgi-dismisses-ai-bubble-fears-sees-24-fold-surge-computing-demand-2030",
+   "data": "2026-12-06T09:00:10Z",
+   "trecho": "The global artificial-intelligence boom is “far from over”, and recent sell-offs across technology and semiconductor stocks represent a sharp overreaction to near-term headwinds, according to Taiwan-headquartered brokerage KGI. In its 2027 Global Market Outlook released at a press briefing in Hong Kong last week, KGI…",
+   "veiculo": "South China Morning Post",
+   "id": "i40"
+  },
+  {
+   "fonte": "simonwillison",
+   "peso": 2,
+   "titulo": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+   "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "data": "2026-12-05T23:57:34Z",
+   "trecho": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking…",
+   "veiculo": "Simon Willison",
+   "id": "i41"
+  },
+  {
+   "fonte": "simonwillison",
+   "peso": 2,
+   "titulo": "datasette-llm 0.2a0",
+   "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+   "data": "2026-12-05T23:12:52Z",
+   "trecho": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette…",
+   "veiculo": "Simon Willison",
+   "id": "i42"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+   "data": "2026-12-05T22:46:47Z",
+   "trecho": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts…",
+   "veiculo": "The Verge",
+   "id": "i43"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "data": "2026-12-05T20:22:40Z",
+   "trecho": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+   "veiculo": "TechCrunch",
+   "id": "i44"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "data": "2026-12-05T19:49:32Z",
+   "trecho": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and…",
+   "veiculo": "The Verge",
+   "id": "i45"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "data": "2026-12-05T18:51:03Z",
+   "trecho": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+   "veiculo": "TechCrunch",
+   "id": "i46"
+  },
+  {
+   "fonte": "simonwillison",
+   "peso": 2,
+   "titulo": "Quoting Joint statement from OpenAI and Anthropic",
+   "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+   "data": "2026-12-05T18:13:53Z",
+   "trecho": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they…",
+   "veiculo": "Simon Willison",
+   "id": "i47"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "Jensen Huang does not recall",
+   "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "data": "2026-12-05T16:45:11Z",
+   "trecho": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+   "veiculo": "TechCrunch",
+   "id": "i48"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "How to train your robot, with Odyssey CEO Oliver Cameron",
+   "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+   "data": "2026-12-05T15:00:00Z",
+   "trecho": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+   "veiculo": "The Verge",
+   "id": "i49"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "Nvidia crisis deepens as ‘material weaknesses’ in financial controls emerge, delays filing",
+   "link": "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing",
+   "data": "2026-12-05T10:19:00Z",
+   "trecho": "Nvidia has delayed filing its quarterly report, known as Form 10-Q, after identifying “material weaknesses” in its internal controls over financial reporting, as a board investigation into chief executive Jensen Huang’s conduct also examines potential violations of US export controls. The artificial intelligence (AI)…",
+   "veiculo": "South China Morning Post",
+   "id": "i50"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "‘Harvest now, decrypt later’: understanding the hacking threat from AI, quantum computing",
+   "link": "https://www.scmp.com/tech/tech-trends/article/3376917/harvest-now-decrypt-later-understanding-hacking-threat-ai-quantum-computing",
+   "data": "2026-12-05T08:00:13Z",
+   "trecho": "Hackers may be sitting on a gold mine of stolen data they cannot yet read, and rapid advances in artificial intelligence could help them unlock it sooner than expected. The prospect of quantum computers breaking widely used encryption has long raised alarms over a cyberattack strategy known as “harvest now, decrypt…",
+   "veiculo": "South China Morning Post",
+   "id": "i51"
+  },
+  {
+   "fonte": "simonwillison",
+   "peso": 2,
+   "titulo": "Quoting Lawrence Lessig",
+   "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+   "data": "2026-12-05T06:14:18Z",
+   "trecho": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us…",
+   "veiculo": "Simon Willison",
+   "id": "i52"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "‘Extreme panic’ over ‘code red’ in crypto sector as assets lose US$200b on NSA warning",
+   "link": "https://www.scmp.com/business/cryptocurrency/article/3376870/extreme-panic-over-code-red-crypto-sector-assets-lose-us200b-nsa-warning",
+   "data": "2026-12-05T06:00:13Z",
+   "trecho": "Cryptocurrency firms are scrambling to upgrade their systems in what some called one of the sector’s biggest tests to date, as looming AI threats to encryption wiped US$200 billion off digital assets. Industry executives have rushed to allay investor concerns that recent artificial intelligence advancements pose a…",
+   "veiculo": "South China Morning Post",
+   "id": "i53"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "Grand Theft Auto VI’s lessons for Chinese gaming giants NetEase, Tencent",
+   "link": "https://www.scmp.com/tech/tech-trends/article/3376871/grand-theft-auto-vis-lessons-chinese-gaming-giants-netease-tencent",
+   "data": "2026-12-05T02:10:34Z",
+   "trecho": "This essay was published in the China Future Tech newsletter, a free weekly look at the SCMP’s in-depth coverage of EVs, AI, semiconductors, aerospace, robotics and biomedicine. Sign up for free here! A lot happened in tech this week. Famed investor Warren Buffett passed away. Jensen Huang, newly back in charge of…",
+   "veiculo": "South China Morning Post",
+   "id": "i54"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "data": "2026-12-05T01:29:08Z",
+   "trecho": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+   "veiculo": "TechCrunch",
+   "id": "i55"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "data": "2026-12-05T00:14:47Z",
+   "trecho": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+   "veiculo": "TechCrunch",
+   "id": "i56"
+  },
+  {
+   "fonte": "simonwillison",
+   "peso": 2,
+   "titulo": "Talk Python: Hello Python 3.15, now we can use 3.11",
+   "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
+   "data": "2026-12-04T23:54:46Z",
+   "trecho": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun…",
+   "veiculo": "Simon Willison",
+   "id": "i57"
+  },
+  {
+   "fonte": "ars",
+   "peso": 2,
+   "titulo": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+   "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+   "data": "2026-12-04T22:52:03Z",
+   "trecho": "Large companies must offer a real person within 15 minutes or schedule a call.",
+   "veiculo": "Ars Technica",
+   "id": "i58"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "data": "2026-12-04T22:07:35Z",
+   "trecho": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+   "veiculo": "TechCrunch",
+   "id": "i59"
+  },
+  {
+   "fonte": "ars",
+   "peso": 2,
+   "titulo": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+   "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+   "data": "2026-12-04T21:12:07Z",
+   "trecho": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+   "veiculo": "Ars Technica",
+   "id": "i60"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "data": "2026-12-04T21:02:42Z",
+   "trecho": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+   "veiculo": "TechCrunch",
+   "id": "i61"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "data": "2026-12-04T18:52:15Z",
+   "trecho": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+   "veiculo": "TechCrunch",
+   "id": "i62"
+  },
+  {
+   "fonte": "simonwillison",
+   "peso": 2,
+   "titulo": "November sponsors-only newsletter",
+   "link": "https://simonwillison.net/2026/Dec/4/november/",
+   "data": "2026-12-04T18:48:52Z",
+   "trecho": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents…",
+   "veiculo": "Simon Willison",
+   "id": "i63"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+   "data": "2026-12-04T18:45:03Z",
+   "trecho": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The…",
+   "veiculo": "The Verge",
+   "id": "i64"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "data": "2026-12-05T17:22:31Z",
+   "trecho": "",
+   "veiculo": "Anthropic",
+   "pontos": 1247,
+   "discussao": "https://news.ycombinator.com/item?id=50775641",
+   "id": "i65"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "LLM UI smells and how to avoid them",
+   "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "data": "2026-12-06T13:36:11Z",
+   "trecho": "",
+   "veiculo": "gist.github.com",
+   "pontos": 1084,
+   "discussao": "https://news.ycombinator.com/item?id=50783703",
+   "id": "i66"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "My OpenAI Dot made a discovery without me asking",
+   "link": "https://echo.ls/dots-cwc/",
+   "data": "2026-12-05T00:32:42Z",
+   "trecho": "",
+   "veiculo": "echo.ls",
+   "pontos": 815,
+   "discussao": "https://news.ycombinator.com/item?id=50768834",
+   "id": "i67"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "data": "2026-12-06T20:21:36Z",
+   "trecho": "",
+   "veiculo": "newrepublic.com",
+   "pontos": 739,
+   "discussao": "https://news.ycombinator.com/item?id=50787332",
+   "id": "i68"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "The bitter lesson for agent memory",
+   "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "data": "2026-12-06T00:06:28Z",
+   "trecho": "",
+   "veiculo": "hatchery.build",
+   "pontos": 694,
+   "discussao": "https://news.ycombinator.com/item?id=50779419",
+   "id": "i69"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Claude now burns your own tokens preparing bug reports for Anthropic",
+   "link": "https://twitter.com/game00dev/status/2129709935953076495",
+   "data": "2026-12-06T22:53:09Z",
+   "trecho": "",
+   "veiculo": "X",
+   "pontos": 571,
+   "discussao": "https://news.ycombinator.com/item?id=50788769",
+   "id": "i70"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Mistral Vibe: The coding agent for chonky codebases",
+   "link": "https://mistral.ai/products/vibe/",
+   "data": "2026-12-05T15:38:36Z",
+   "trecho": "",
+   "veiculo": "Mistral AI",
+   "pontos": 487,
+   "discussao": "https://news.ycombinator.com/item?id=50774578",
+   "id": "i71"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "NSA weighing restrictions on AI-powered cryptography work",
+   "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+   "data": "2026-12-06T20:29:13Z",
+   "trecho": "",
+   "veiculo": "Reuters",
+   "pontos": 471,
+   "discussao": "https://news.ycombinator.com/item?id=50787397",
+   "id": "i72"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Claude still falls for old jailbreak exploits",
+   "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "data": "2026-12-04T18:03:19Z",
+   "trecho": "",
+   "veiculo": "spectrum.ieee.org",
+   "pontos": 409,
+   "discussao": "https://news.ycombinator.com/item?id=50764475",
+   "id": "i73"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Anthropic is not living up to its ideals",
+   "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "data": "2026-12-05T20:43:01Z",
+   "trecho": "",
+   "veiculo": "lesswrong.com",
+   "pontos": 408,
+   "discussao": "https://news.ycombinator.com/item?id=50777628",
+   "id": "i74"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+   "link": "https://twitter.com/ns123abc/status/2128911006709457268",
+   "data": "2026-12-06T14:46:23Z",
+   "trecho": "",
+   "veiculo": "X",
+   "pontos": 358,
+   "discussao": "https://news.ycombinator.com/item?id=50784182",
+   "id": "i75"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "I gave Claude a $100 drone and some instructions",
+   "link": "https://oleksgorpynich.com/blog/claude-drone",
+   "data": "2026-12-05T23:13:03Z",
+   "trecho": "",
+   "veiculo": "oleksgorpynich.com",
+   "pontos": 329,
+   "discussao": "https://news.ycombinator.com/item?id=50778976",
+   "id": "i76"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "data": "2026-12-05T01:56:13Z",
+   "trecho": "",
+   "veiculo": "GitHub",
+   "pontos": 266,
+   "discussao": "https://news.ycombinator.com/item?id=50769342",
+   "id": "i77"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+   "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+   "data": "2026-12-04T22:01:24Z",
+   "trecho": "",
+   "veiculo": "newscientist.com",
+   "pontos": 245,
+   "discussao": "https://news.ycombinator.com/item?id=50767519",
+   "id": "i78"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+   "link": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+   "data": "2026-12-07T07:08:03Z",
+   "trecho": "",
+   "veiculo": "vitalik.eth.limo",
+   "pontos": 233,
+   "discussao": "https://news.ycombinator.com/item?id=50792109",
+   "id": "i79"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+   "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+   "data": "2026-12-04T22:12:40Z",
+   "trecho": "",
+   "veiculo": "The Wall Street Journal",
+   "pontos": 216,
+   "discussao": "https://news.ycombinator.com/item?id=50767641",
+   "id": "i80"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+   "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "data": "2026-12-05T21:20:56Z",
+   "trecho": "",
+   "veiculo": "latinamericanpost.com",
+   "pontos": 205,
+   "discussao": "https://news.ycombinator.com/item?id=50777949",
+   "id": "i81"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Claude refuses to share information on Dario Amodei's wife",
+   "link": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+   "data": "2026-12-05T14:04:26Z",
+   "trecho": "",
+   "veiculo": "reddit.com",
+   "pontos": 164,
+   "discussao": "https://news.ycombinator.com/item?id=50773686",
+   "id": "i82"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+   "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+   "data": "2026-12-05T14:23:49Z",
+   "trecho": "",
+   "veiculo": "journals.sagepub.com",
+   "pontos": 154,
+   "discussao": "https://news.ycombinator.com/item?id=50773867",
+   "id": "i83"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "The Flattening of Culture Enters the A.I. Era",
+   "link": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+   "data": "2026-12-07T13:37:15Z",
+   "trecho": "",
+   "veiculo": "newyorker.com",
+   "pontos": 149,
+   "discussao": "https://news.ycombinator.com/item?id=50795092",
+   "id": "i84"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+   "link": "https://www.cnas.org/publications/reports/sovereign-agents",
+   "data": "2026-12-07T03:10:45Z",
+   "trecho": "",
+   "veiculo": "cnas.org",
+   "pontos": 148,
+   "discussao": "https://news.ycombinator.com/item?id=50790538",
+   "id": "i85"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "OpenAI mcpfs: MCP Filesystem Tools",
+   "link": "https://github.com/openai/mcpfs",
+   "data": "2026-12-05T13:06:08Z",
+   "trecho": "",
+   "veiculo": "GitHub",
+   "pontos": 137,
+   "discussao": "https://news.ycombinator.com/item?id=50773105",
+   "id": "i86"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+   "link": "https://ghollbeck.github.io/claude-coke-blog/",
+   "data": "2026-12-06T00:06:27Z",
+   "trecho": "",
+   "veiculo": "ghollbeck.github.io",
+   "pontos": 134,
+   "discussao": "https://news.ycombinator.com/item?id=50779417",
+   "id": "i87"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "C64 3D first person game written in assembly by an LLM",
+   "link": "https://github.com/needlestack/lest-c64",
+   "data": "2026-12-04T19:33:25Z",
+   "trecho": "",
+   "veiculo": "GitHub",
+   "pontos": 130,
+   "discussao": "https://news.ycombinator.com/item?id=50765708",
+   "id": "i88"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Learnings from running an LLM honeypot network",
+   "link": "https://vectoral.com/blog/llm-honeypot-network",
+   "data": "2026-12-06T20:02:17Z",
+   "trecho": "",
+   "veiculo": "vectoral.com",
+   "pontos": 116,
+   "discussao": "https://news.ycombinator.com/item?id=50787125",
+   "id": "i89"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+   "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+   "data": "2026-12-06T02:30:00Z",
+   "trecho": "",
+   "veiculo": "hazyresearch.stanford.edu",
+   "pontos": 112,
+   "discussao": "https://news.ycombinator.com/item?id=50780294",
+   "id": "i90"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+   "link": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+   "data": "2026-12-07T18:47:02Z",
+   "trecho": "",
+   "veiculo": "thecityreporter.nyc",
+   "pontos": 109,
+   "discussao": "https://news.ycombinator.com/item?id=50798847",
+   "id": "i91"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+   "link": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+   "data": "2026-12-07T08:28:33Z",
+   "trecho": "",
+   "veiculo": "doubleai.com",
+   "pontos": 106,
+   "discussao": "https://news.ycombinator.com/item?id=50792703",
+   "id": "i92"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "StudyBolt – Every AI study tool combined into one platform",
+   "link": "https://studybolt.ai/",
+   "data": "2026-12-06T20:59:31Z",
+   "trecho": "",
+   "veiculo": "studybolt.ai",
+   "pontos": 103,
+   "discussao": "https://news.ycombinator.com/item?id=50787683",
+   "id": "i93"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Mid-conversation system instructions in the Gemini API",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "data": "2026-12-06T17:08:35Z",
+   "trecho": "",
+   "veiculo": "Google",
+   "pontos": 99,
+   "discussao": "https://news.ycombinator.com/item?id=50785466",
+   "id": "i94"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+   "link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+   "data": "2026-12-05T01:08:51Z",
+   "trecho": "",
+   "veiculo": "GitHub",
+   "pontos": 98,
+   "discussao": "https://news.ycombinator.com/item?id=50769076",
+   "id": "i95"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "link": "https://news.ycombinator.com/item?id=50796504",
+   "data": "2026-12-07T15:39:06Z",
+   "trecho": "",
+   "veiculo": "news.ycombinator.com",
+   "pontos": 95,
+   "discussao": "https://news.ycombinator.com/item?id=50796504",
+   "id": "i96"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+   "link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+   "data": "2026-12-05T15:34:07Z",
+   "trecho": "",
+   "veiculo": "ctvnews.ca",
+   "pontos": 82,
+   "discussao": "https://news.ycombinator.com/item?id=50774533",
+   "id": "i97"
+  },
+  {
+   "fonte": "tecnoblog",
+   "peso": 1,
+   "titulo": "Driver open source promete liberar o potencial das GPUs Nvidia no Windows",
+   "link": "https://tecnoblog.net/noticias/driver-open-source-promete-liberar-o-potencial-das-gpus-nvidia-no-windows/",
+   "data": "2026-12-07T19:08:18Z",
+   "trecho": "Projeto nvdriver-windows visa oferecer um driver alternativo de código-aberto e sem \"travas\" para placas de vídeo Nvidia em PCs com Windows. Driver open source promete liberar o potencial das GPUs Nvidia no Windows",
+   "veiculo": "Tecnoblog",
+   "id": "i98"
+  },
+  {
+   "fonte": "tecnoblog",
+   "peso": 1,
+   "titulo": "Esta fonte para computador quer dificultar o trabalho da IA",
+   "link": "https://tecnoblog.net/noticias/universidade-australiana-lanca-fonte-para-dificultar-raspagem-de-textos-por-ia/",
+   "data": "2026-12-07T18:51:28Z",
+   "trecho": "Sans AI troca caracteres por códigos ocultos sem alterar a aparência do texto para leitores humanos. Esta fonte para computador quer dificultar o trabalho da IA",
+   "veiculo": "Tecnoblog",
+   "id": "i99"
+  },
+  {
+   "fonte": "tecnoblog",
+   "peso": 1,
+   "titulo": "Apple pode criar uma App Store para agentes de IA",
+   "link": "https://tecnoblog.net/noticias/apple-pode-criar-uma-app-store-para-agentes-de-ia/",
+   "data": "2026-12-07T15:48:58Z",
+   "trecho": "Uma das propostas prevê instalar automaticamente o agente de IA junto com o app baixado pelo usuário. Apple pode criar uma App Store para agentes de IA",
+   "veiculo": "Tecnoblog",
+   "id": "i100"
+  },
+  {
+   "fonte": "tecnoblog",
+   "peso": 1,
+   "titulo": "Canva economiza uma nota ao alugar GPUs em vez de pagar por tokens",
+   "link": "https://tecnoblog.net/noticias/canva-economiza-uma-nota-ao-alugar-gpus-em-vez-de-pagar-por-tokens/",
+   "data": "2026-12-07T12:48:19Z",
+   "trecho": "Plataforma adaptou modelo de IA da Alibaba e reduziu em 85% os gastos com revisão de imagens. Canva economiza uma nota ao alugar GPUs em vez de pagar por tokens",
+   "veiculo": "Tecnoblog",
+   "id": "i101"
+  },
+  {
+   "fonte": "huggingface",
+   "peso": 1,
+   "titulo": "Harness Adapters for All, Now!",
+   "link": "https://huggingface.co/blog/harness-adapters-for-all",
+   "data": "2026-12-07T00:00:00Z",
+   "trecho": "",
+   "veiculo": "Hugging Face",
+   "id": "i102"
+  }
+ ],
+ "editor": {
+  "aprovada": true,
+  "acoes": [
+   "Barrado antes da redação, fonte única sem reputação: Claude now burns your own tokens preparing bug reports for Anthropic",
+   "Barrado antes da redação, fonte única sem reputação: Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "Barrado antes da redação, fonte única sem reputação: Claude still falls for old jailbreak exploits",
+   "Barrado antes da redação, fonte única sem reputação: OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+   "Barrado antes da redação, fonte única sem reputação: OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "Barrado antes da redação, fonte única sem reputação: NYC tops the Bay Area in emerging fund closes for the first time in 20+ years, a",
+   "Barrado antes da redação, fonte única sem reputação: London-based Arondite, whose AI tools help militaries manage drones, robots, and",
+   "Corrigido (Há fontes primárias (OpenAI e Anthropic), mas o resumo atribui o fato ao The Verge e ao TechCrunch. Reescrito atribuindo às empresas e com mais detalhe da página.): OpenAI e Anthropic relatam fragilidades em criptografia usada na internet",
+   "Corrigido (O resumo atribui à DeepSeek uma afirmação que a página não sustenta e é vago. A página mostra o relatório do V3 descrevendo o uso de InfiniBand e o acordo não público da Nvidia com o regulador chinês.): Rede usada pela DeepSeek está ligada a acordo não público da Nvidia com a China",
+   "Corrigido (Fatos conferem, mas o resumo mantém termos em inglês entre aspas, deixa vaga a causa e omite o principal detalhe do aviso à SEC. Reescrito em português.): Nvidia adia relatório trimestral e admite deficiências materiais em controles internos"
+  ],
+  "revisao": {
+   "a1": {
+    "veredito": "corrigir",
+    "motivo": "Há fontes primárias (OpenAI e Anthropic), mas o resumo atribui o fato ao The Verge e ao TechCrunch. Reescrito atribuindo às empresas e com mais detalhe da página."
+   },
+   "a2": {
+    "veredito": "corrigir",
+    "motivo": "O resumo atribui à DeepSeek uma afirmação que a página não sustenta e é vago. A página mostra o relatório do V3 descrevendo o uso de InfiniBand e o acordo não público da Nvidia com o regulador chinês."
+   },
+   "a4": {
+    "veredito": "corrigir",
+    "motivo": "Fatos conferem, mas o resumo mantém termos em inglês entre aspas, deixa vaga a causa e omite o principal detalhe do aviso à SEC. Reescrito em português."
+   }
+  }
+ },
+ "movimentos": [
+  {
+   "id": "b1fd62e72e55",
+   "lab": "anthropic",
+   "fonte": "Claude Platform release notes",
+   "link": "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform",
+   "data": "2026-12-03",
+   "tipo": "api",
+   "pt": {
+    "titulo": "Claude Platform lança provedor Terraform em beta",
+    "simples": "A Anthropic lançou em beta um provedor Terraform para gerenciar recursos da Claude Platform como código.",
+    "tecnico": "Origem no Terraform Registry: anthropics/anthropic. Gerencia workspaces, contas de serviço, emissores de Workload Identity Federation, regras de federação, agents, environments, vaults e skills. No Amazon Bedrock: agents, memory stores e memories."
+   },
+   "en": {
+    "titulo": "Claude Platform launches Terraform provider in beta",
+    "simples": "Anthropic launched a beta Terraform provider so you can manage Claude Platform resources as code.",
+    "tecnico": "Source address in the Terraform Registry: anthropics/anthropic. Manages workspaces, service accounts, Workload Identity Federation issuers, federation rules, agents, environments, vaults and skills. On Amazon Bedrock: agents, memory stores and memories."
+   }
+  },
+  {
+   "id": "f9d9aaf4125f",
+   "lab": "openai",
+   "fonte": "OpenAI API changelog",
+   "link": "https://developers.openai.com/changelog",
+   "data": "2026-12-06",
+   "tipo": "api",
+   "pt": {
+    "titulo": "OpenAI Java SDK 5.0 chega com pacote próprio da Responses API",
+    "simples": "A OpenAI lançou a versão 5.0 do SDK para Java, com mais extensibilidade e um pacote separado para a Responses API.",
+    "tecnico": "OpenAI Java SDK 5.0: extensibilidade melhorada, dependências de runtime atualizadas, pacote independente da Responses API e remoção de APIs descontinuadas."
+   },
+   "en": {
+    "titulo": "OpenAI Java SDK 5.0 adds standalone Responses API package",
+    "simples": "OpenAI released version 5.0 of its Java SDK, with better extensibility and a separate package for the Responses API.",
+    "tecnico": "OpenAI Java SDK 5.0: improved extensibility, updated runtime dependencies, standalone Responses API package and removal of retired APIs."
+   }
+  },
+  {
+   "id": "a5929df5dc5e",
+   "lab": "openai",
+   "fonte": "OpenAI API changelog",
+   "link": "https://developers.openai.com/changelog",
+   "data": "2026-12-02",
+   "tipo": "api",
+   "pt": {
+    "titulo": "OpenAI Go SDK 4.0 passa a aceitar embeddings em base64",
+    "simples": "A OpenAI lançou a versão 4.0 do SDK para Go, com suporte a embeddings em base64 e verificação de webhooks mais forte.",
+    "tecnico": "OpenAI Go SDK 4.0: suporte a embeddings codificados em base64, serialização de requisições melhorada, autenticação e verificação de webhooks mais fortes e remoção de APIs descontinuadas."
+   },
+   "en": {
+    "titulo": "OpenAI Go SDK 4.0 adds support for base64 embeddings",
+    "simples": "OpenAI released version 4.0 of its Go SDK, with support for base64 embeddings and stronger webhook verification.",
+    "tecnico": "OpenAI Go SDK 4.0: support for base64-encoded embeddings, improved request serialization, stronger authentication and webhook verification, and removal of retired APIs."
+   }
+  },
+  {
+   "id": "04758e901ea3",
+   "lab": "google",
+   "fonte": "Hugging Face",
+   "link": "https://huggingface.co/google",
+   "data": "2026-12-01",
+   "chaves": [
+    "hf:google/medgemma-2-26B-A4B-it",
+    "hf:google/medgemma-2-E4B-it"
+   ],
+   "tipo": "modelo",
+   "pt": {
+    "titulo": "medgemma-2-26B-A4B-it e medgemma-2-E4B-it têm pesos abertos",
+    "simples": "O Google publicou no Hugging Face os pesos abertos de dois modelos da linha MedGemma 2.",
+    "tecnico": "medgemma-2-26B-A4B-it (image-text-to-text) e medgemma-2-E4B-it (any-to-any), publicados com pesos abertos no Hugging Face."
+   },
+   "en": {
+    "titulo": "medgemma-2-26B-A4B-it and medgemma-2-E4B-it get open weights",
+    "simples": "Google published open weights on Hugging Face for two models in the MedGemma 2 line.",
+    "tecnico": "medgemma-2-26B-A4B-it (image-text-to-text) and medgemma-2-E4B-it (any-to-any), published with open weights on Hugging Face."
+   }
+  },
+  {
+   "id": "af80376960dd",
+   "lab": "minimax",
+   "fonte": "MiniMax release notes",
+   "link": "https://platform.minimax.io/docs/release-notes/models",
+   "data": "2026-12-03",
+   "tipo": "modelo",
+   "pt": {
+    "titulo": "MiniMax M4 é lançado como novo modelo principal de pesos abertos",
+    "simples": "A MiniMax apresentou o MiniMax M4, seu novo modelo principal com pesos abertos.",
+    "tecnico": ""
+   },
+   "en": {
+    "titulo": "MiniMax M4 launches as new open-weight flagship model",
+    "simples": "MiniMax introduced MiniMax M4, its new flagship model with open weights.",
+    "tecnico": ""
+   }
+  },
+  {
+   "id": "285290156bc4",
+   "lab": "moonshotai",
+   "fonte": "Kimi platform changelog",
+   "link": "https://platform.kimi.ai/docs/platform-changelog",
+   "data": "2026-11",
+   "tipo": "api",
+   "pt": {
+    "titulo": "Kimi Hosted Agents ganha Project Webhooks com eventos assinados",
+    "simples": "Depois que mudanças nos recursos do projeto são confirmadas, a Kimi pode enviar avisos assinados para o seu endereço HTTPS.",
+    "tecnico": "Project Webhooks enviam notificações de evento assinadas para o endpoint HTTPS configurado, após o commit de mudanças nos recursos do projeto, para atualizar estado de negócio, processar tarefas seguintes ou responder a falhas."
+   },
+   "en": {
+    "titulo": "Kimi Hosted Agents adds Project Webhooks with signed events",
+    "simples": "After changes to project resources are committed, Kimi can send signed notifications to your HTTPS endpoint.",
+    "tecnico": "Project Webhooks send signed event notifications to the configured HTTPS endpoint after changes to project resources are committed, to update business state, process follow-up work or respond to failures."
+   }
+  },
+  {
+   "id": "1041f5caf40f",
+   "lab": "moonshotai",
+   "fonte": "Kimi platform changelog",
+   "link": "https://platform.kimi.ai/docs/platform-changelog",
+   "data": "2026-11",
+   "tipo": "api",
+   "pt": {
+    "titulo": "Kimi Hosted Agents monta repositórios GitHub em sessões e triggers",
+    "simples": "Agora dá para montar repositórios GitHub públicos ou privados ao criar uma sessão ou trigger, e o agente lê código, edita arquivos e roda testes.",
+    "tecnico": "Ao criar sessão ou trigger, é possível montar repositórios GitHub públicos ou privados, com branch, SHA completo do commit e caminho de montagem. Indicado para revisão de código, correção de bugs e migração de código."
+   },
+   "en": {
+    "titulo": "Kimi Hosted Agents mounts GitHub repositories in sessions and triggers",
+    "simples": "You can now mount public or private GitHub repositories when creating a session or trigger, and the agent can read code, edit files and run tests.",
+    "tecnico": "When creating a session or trigger, you can mount public or private GitHub repositories and specify a branch, full commit SHA and mount path. Suited for code review, bug fixes and code migration tasks."
+   }
+  },
+  {
+   "id": "551193dfb45e",
+   "lab": "qwen",
+   "fonte": "Hugging Face",
+   "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "data": "2026-12-03",
+   "chaves": [
+    "hf:Qwen/Qwen4-35B-A3B"
+   ],
+   "tipo": "modelo",
+   "pt": {
+    "titulo": "Qwen4-35B-A3B tem pesos abertos no Hugging Face",
+    "simples": "A Qwen publicou no Hugging Face os pesos abertos do Qwen4-35B-A3B, modelo que recebe imagem e texto e gera texto.",
+    "tecnico": "Qwen4-35B-A3B, tarefa image-text-to-text, publicado com pesos abertos no Hugging Face."
+   },
+   "en": {
+    "titulo": "Qwen4-35B-A3B gets open weights on Hugging Face",
+    "simples": "Qwen published open weights for Qwen4-35B-A3B on Hugging Face, a model that takes images and text and outputs text.",
+    "tecnico": "Qwen4-35B-A3B, image-text-to-text task, published with open weights on Hugging Face."
+   }
+  }
+ ],
+ "movimentos_ignorados": [
+  {
+   "id": "86de383398df",
+   "lab": "openai",
+   "data": "2026-12-04",
+   "motivo": "Recurso administrativo da organização"
+  },
+  {
+   "id": "e21c0402057f",
+   "lab": "anthropic",
+   "data": "2026-12-04",
+   "motivo": "Recurso de conformidade só para planos empresariais"
+  },
+  {
+   "id": "250b447c0923",
+   "lab": "openai",
+   "data": "2026-12-03",
+   "motivo": "Alertas de monitoramento da plataforma, recurso de painel"
+  },
+  {
+   "id": "dcd83d3efc11",
+   "lab": "moonshotai",
+   "data": "2026-11",
+   "motivo": "Detalhe do lançamento de Project Webhooks"
+  },
+  {
+   "id": "b41df451e16d",
+   "lab": "moonshotai",
+   "data": "2026-11",
+   "motivo": "Detalhe do lançamento de Project Webhooks"
+  },
+  {
+   "id": "9f347d1b4872",
+   "lab": "moonshotai",
+   "data": "2026-11",
+   "motivo": "Detalhe do lançamento de repositórios GitHub"
+  },
+  {
+   "id": "8f05b63cbb65",
+   "lab": "moonshotai",
+   "data": "2026-11",
+   "motivo": "Detalhe do lançamento de Project Webhooks"
+  },
+  {
+   "id": "8bd37dc752f8",
+   "lab": "moonshotai",
+   "data": "2026-11",
+   "motivo": "Detalhe do lançamento de repositórios GitHub"
+  },
+  {
+   "id": "4da02f977bf9",
+   "lab": "moonshotai",
+   "data": "2026-11",
+   "motivo": "Detalhe do lançamento de repositórios GitHub"
+  },
+  {
+   "id": "4a1e2c0ca5a3",
+   "lab": "moonshotai",
+   "data": "2026-11",
+   "motivo": "Detalhe do lançamento de repositórios GitHub"
+  },
+  {
+   "id": "19ec973faec2",
+   "lab": "moonshotai",
+   "data": "2026-11",
+   "motivo": "Detalhe do lançamento de Project Webhooks"
+  },
+  {
+   "id": "1118b986da88",
+   "lab": "moonshotai",
+   "data": "2026-11",
+   "motivo": "Detalhe do lançamento de repositórios GitHub"
+  },
+  {
+   "id": "0c39ac357d6a",
+   "lab": "moonshotai",
+   "data": "2026-11",
+   "motivo": "Detalhe do lançamento de Project Webhooks"
+  }
+ ],
+ "fontes_movimentos": {
+  "anthropic": {
+   "ok": true,
+   "itens": 19
+  },
+  "openai": {
+   "ok": true,
+   "itens": 6
+  },
+  "google_api": {
+   "ok": true,
+   "itens": 0
+  },
+  "google_app": {
+   "ok": true,
+   "itens": 0
+  },
+  "deepseek": {
+   "ok": false,
+   "erro": "RuntimeError: link de noticias nao encontrado"
+  },
+  "z-ai": {
+   "ok": true,
+   "itens": 0
+  },
+  "minimax": {
+   "ok": true,
+   "itens": 1
+  },
+  "moonshotai": {
+   "ok": true,
+   "itens": 13
+  },
+  "qwen": {
+   "ok": true,
+   "itens": 0
+  },
+  "hf": {
+   "ok": true,
+   "itens": 5
+  }
+ }
+}
