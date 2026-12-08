@@ -1,0 +1,630 @@
+{
+ "versao": 1,
+ "dia": "2026-12-08",
+ "gerado_em": "2026-12-08T19:33:41Z",
+ "fontes": {
+  "catalogo": [
+   "2026-11-30",
+   "2026-12-08"
+  ],
+  "trafego": "2026-12-07"
+ },
+ "citacao": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-08",
+ "licenca": "CC BY 4.0",
+ "estado": {
+  "ultimo_dia": "2026-12-07",
+  "lider_7d": "deepseek/deepseek-v4.1-flash-20261017",
+  "top10_7d": [
+   "deepseek/deepseek-v4.1-flash-20261017",
+   "deepseek/deepseek-v4.1-flash-20260910",
+   "z-ai/glm-5.3-flash-20260826",
+   "anthropic/claude-opus-5.5-20260921",
+   "tencent/hy4-flash-20261116",
+   "openai/gpt-6-luna-20260922",
+   "moonshotai/kimi-k3.1-pro-20261023",
+   "minimax/minimax-m3.1-flash-20261019",
+   "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+   "z-ai/glm-5.3-20260816"
+  ]
+ },
+ "principal": "desativacao:openai/gpt-4o-2024-05-13",
+ "eventos": [
+  {
+   "tipo": "desativacao",
+   "slug": "openai/gpt-4o-2024-05-13",
+   "id": "openai/gpt-4o-2024-05-13",
+   "nome": "GPT-4o (2024-05-13)",
+   "lab": "OpenAI",
+   "vendor": "openai",
+   "dados": {
+    "data": "2027-01-13",
+    "anterior": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 7.31,
+     "share_gasto": 16.73,
+     "lider": {
+      "slug": "openai/gpt-6-luna-20260922",
+      "nome": "GPT-6 Luna",
+      "share_7d": 3.27,
+      "preco_misto": 0.2
+     }
+    }
+   },
+   "relevancia": 42
+  },
+  {
+   "tipo": "novo",
+   "slug": "google/gemini-nano-banana-3-20261208",
+   "id": "google/gemini-nano-banana-3",
+   "nome": "Nano Banana 3",
+   "lab": "Google",
+   "vendor": "google",
+   "dados": {
+    "criado": "2026-12-08",
+    "contexto": 131072,
+    "preco_entrada": 1.5,
+    "preco_saida": 7.5,
+    "preco_misto": 3.0,
+    "raciocinio": true,
+    "raciocinio_obrigatorio": false,
+    "modalidade": "text+image->text+image",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 3.91,
+     "share_gasto": 15.44,
+     "lider": {
+      "slug": "google/gemini-4-neon-20261118",
+      "nome": "Gemini 4 Neon",
+      "share_7d": 1.55,
+      "preco_misto": 6.0
+     }
+    }
+   },
+   "relevancia": 42
+  },
+  {
+   "tipo": "preco",
+   "slug": "xiaomi/mimo-v2.6-flash-mopd-20260927",
+   "id": "xiaomi/mimo-v2.6-flash-mopd",
+   "nome": "MiMo-V2.6-Flash-MOPD",
+   "lab": "Xiaomi",
+   "vendor": "xiaomi",
+   "dados": {
+    "de": 0.3125,
+    "para": 0.625,
+    "variacao_pct": 100.0,
+    "entrada_de": 0.25,
+    "entrada_para": 0.5,
+    "saida_de": 0.5,
+    "saida_para": 1.0,
+    "desde": "2026-12-07"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 1.45,
+     "share_gasto": 0.39,
+     "lider": {
+      "slug": "xiaomi/mimo-v2.6-flash-20260921",
+      "nome": "MiMo-V2.6-Flash",
+      "share_7d": 0.98,
+      "preco_misto": 0.175
+     }
+    }
+   },
+   "relevancia": 41
+  },
+  {
+   "tipo": "novo",
+   "slug": "alibaba/happywan-20261207",
+   "id": "alibaba/happywan",
+   "nome": "HappyWan",
+   "lab": "Alibaba",
+   "vendor": "alibaba",
+   "dados": {
+    "criado": "2026-12-07",
+    "contexto": 0,
+    "preco_entrada": 0.0,
+    "preco_saida": 0.0,
+    "preco_misto": 0.0,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text+image+audio+video->video",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "novo",
+   "slug": "alibaba/happywan-prime-20261207",
+   "id": "alibaba/happywan-prime",
+   "nome": "HappyWan Prime",
+   "lab": "Alibaba",
+   "vendor": "alibaba",
+   "dados": {
+    "criado": "2026-12-07",
+    "contexto": 0,
+    "preco_entrada": 0.0,
+    "preco_saida": 0.0,
+    "preco_misto": 0.0,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text+image+audio+video->video",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "novo",
+   "slug": "assemblyai/assemblyai-tts-1-1-20261208",
+   "id": "assemblyai/assemblyai-tts-1-1",
+   "nome": "TTS 1.1",
+   "lab": "Assemblyai",
+   "vendor": "assemblyai",
+   "dados": {
+    "criado": "2026-12-07",
+    "contexto": 0,
+    "preco_entrada": 15.0,
+    "preco_saida": 0.0,
+    "preco_misto": 11.25,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text->speech",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "novo",
+   "slug": "cohere/transcribe-2-20261207",
+   "id": "cohere/transcribe-2",
+   "nome": "Transcribe 2",
+   "lab": "Cohere",
+   "vendor": "cohere",
+   "dados": {
+    "criado": "2026-12-08",
+    "contexto": 0,
+    "preco_entrada": 25.0,
+    "preco_saida": 0.0,
+    "preco_misto": 18.75,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "audio->transcription",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "novo",
+   "slug": "cohere/transcribe-2-nano-20261207",
+   "id": "cohere/transcribe-2-nano",
+   "nome": "Transcribe 2 Nano",
+   "lab": "Cohere",
+   "vendor": "cohere",
+   "dados": {
+    "criado": "2026-12-08",
+    "contexto": 0,
+    "preco_entrada": 8.33,
+    "preco_saida": 0.0,
+    "preco_misto": 6.2475,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "audio->transcription",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "novo",
+   "slug": "qwen/qwen-audio-3.1-asr-flash-filetrans-20261207",
+   "id": "qwen/qwen-audio-3.1-asr-flash-filetrans",
+   "nome": "Qwen-Audio-3.1-ASR Flash Filetrans",
+   "lab": "Qwen",
+   "vendor": "qwen",
+   "dados": {
+    "criado": "2026-12-07",
+    "contexto": 0,
+    "preco_entrada": 0.15,
+    "preco_saida": 0.47,
+    "preco_misto": 0.23,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "audio->transcription",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "lider": {
+      "slug": "qwen/qwen3.8-flash-20260826",
+      "nome": "Qwen3.8 Flash",
+      "share_7d": 0.38,
+      "preco_misto": 0.1802
+     }
+    }
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "novo",
+   "slug": "qwen/qwen-audio-3.1-tts-next-20261207",
+   "id": "qwen/qwen-audio-3.1-tts-next",
+   "nome": "Qwen-Audio-3.1-TTS Next",
+   "lab": "Qwen",
+   "vendor": "qwen",
+   "dados": {
+    "criado": "2026-12-07",
+    "contexto": 0,
+    "preco_entrada": 0.93,
+    "preco_saida": 1.87,
+    "preco_misto": 1.165,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text->speech",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "lider": {
+      "slug": "qwen/qwen3.8-flash-20260826",
+      "nome": "Qwen3.8 Flash",
+      "share_7d": 0.38,
+      "preco_misto": 0.1802
+     }
+    }
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "preco",
+   "slug": "inclusionai/lingsante-3.1-air-vl-20261126",
+   "id": "inclusionai/lingsante-3.1-air-vl",
+   "nome": "LingSante 3.1 Air VL",
+   "lab": "InclusionAI",
+   "vendor": "inclusionai",
+   "dados": {
+    "de": 0.09,
+    "para": 0.18,
+    "variacao_pct": 100.0,
+    "entrada_de": 0.06,
+    "entrada_para": 0.12,
+    "saida_de": 0.18,
+    "saida_para": 0.36,
+    "desde": "2026-12-07"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "desativacao",
+   "slug": "inclusionai/ling-3.0-flash-vl-20260910",
+   "id": "inclusionai/ling-3.0-flash-vl",
+   "nome": "Ling 3.0 Flash VL",
+   "lab": "InclusionAI",
+   "vendor": "inclusionai",
+   "dados": {
+    "data": "2026-12-15",
+    "anterior": null
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.482,
+     "semanas_com_volume": 3
+    },
+    "laboratorio": null
+   },
+   "relevancia": 35
+  },
+  {
+   "tipo": "desativacao",
+   "slug": "mistralai/codestral-2508",
+   "id": "mistralai/codestral-2508",
+   "nome": "Codestral 2508",
+   "lab": "Mistral AI",
+   "vendor": "mistralai",
+   "dados": {
+    "data": "2026-12-31",
+    "anterior": null
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.08,
+     "semanas_com_volume": 4
+    },
+    "laboratorio": null
+   },
+   "relevancia": 35
+  },
+  {
+   "tipo": "desativacao",
+   "slug": "nace-ai/drex-v1.5-20261009",
+   "id": "nace-ai/drex-v1.5",
+   "nome": "Drex v1.5",
+   "lab": "Nace Ai",
+   "vendor": "nace-ai",
+   "dados": {
+    "data": "2026-12-15",
+    "anterior": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 35
+  },
+  {
+   "tipo": "desativacao",
+   "slug": "nace-ai/drex-v2.0-20261009",
+   "id": "nace-ai/drex-v2.0",
+   "nome": "Drex v2.0",
+   "lab": "Nace Ai",
+   "vendor": "nace-ai",
+   "dados": {
+    "data": "2026-12-15",
+    "anterior": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 35
+  },
+  {
+   "tipo": "desativacao",
+   "slug": "tencent/hy4-preview-20260827",
+   "id": "tencent/hy4-preview",
+   "nome": "Hy4 preview",
+   "lab": "Tencent",
+   "vendor": "tencent",
+   "dados": {
+    "data": "2026-12-09",
+    "anterior": null
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 13.266,
+     "semanas_com_volume": 11
+    },
+    "laboratorio": {
+     "share_tokens": 5.59,
+     "share_gasto": 1.39,
+     "lider": {
+      "slug": "tencent/hy4-flash-20261116",
+      "nome": "Hy4 flash",
+      "share_7d": 3.75,
+      "preco_misto": 0.1228
+     }
+    }
+   },
+   "relevancia": 35
+  },
+  {
+   "tipo": "removido",
+   "slug": "stealth/tinsel-alpha",
+   "id": "stealth/tinsel-alpha",
+   "nome": "Tinsel Alpha",
+   "lab": "Anônimo (stealth)",
+   "vendor": "stealth",
+   "dados": {
+    "visto_em": "2026-12-07",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.3,
+     "rank_7d": 44,
+     "pico_share": 0.129,
+     "semanas_com_volume": 1
+    },
+    "laboratorio": null
+   },
+   "relevancia": 32
+  },
+  {
+   "tipo": "preco",
+   "slug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+   "id": "nvidia/nemotron-3-ultra-550b-a55b",
+   "nome": "Nemotron 3 Ultra",
+   "lab": "NVIDIA",
+   "vendor": "nvidia",
+   "dados": {
+    "de": 0.9125,
+    "para": 0.6875,
+    "variacao_pct": -24.7,
+    "entrada_de": 0.5,
+    "entrada_para": 0.25,
+    "saida_de": 2.15,
+    "saida_para": 2.0,
+    "desde": "2026-12-07"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 2.0,
+     "rank_7d": 9,
+     "pico_share": 5.084,
+     "semanas_com_volume": 27
+    },
+    "laboratorio": {
+     "share_tokens": 3.42,
+     "share_gasto": 0.0
+    }
+   },
+   "relevancia": 31
+  },
+  {
+   "tipo": "removido",
+   "slug": "amazon/nova-premier-v1",
+   "id": "amazon/nova-premier-v1",
+   "nome": "Nova Premier 1.0",
+   "lab": "Amazon",
+   "vendor": "amazon",
+   "dados": {
+    "visto_em": "2026-12-07",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 0.94,
+     "share_gasto": 1.43,
+     "lider": {
+      "slug": "amazon/ergo-1.0-20261201",
+      "nome": "Amazon Ergo",
+      "share_7d": 1.09,
+      "preco_misto": 1.5
+     }
+    }
+   },
+   "relevancia": 31
+  },
+  {
+   "tipo": "preco",
+   "slug": "google/gemma-3-27b-it",
+   "id": "google/gemma-3-27b-it",
+   "nome": "Gemma 3 27B",
+   "lab": "Google",
+   "vendor": "google",
+   "dados": {
+    "de": 0.1725,
+    "para": 0.1,
+    "variacao_pct": -42.0,
+    "entrada_de": 0.08,
+    "entrada_para": 0.08,
+    "saida_de": 0.45,
+    "saida_para": 0.16,
+    "desde": "2026-12-07"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.721,
+     "semanas_com_volume": 50
+    },
+    "laboratorio": {
+     "share_tokens": 3.91,
+     "share_gasto": 15.44,
+     "lider": {
+      "slug": "google/gemini-4-neon-20261118",
+      "nome": "Gemini 4 Neon",
+      "share_7d": 1.55,
+      "preco_misto": 6.0
+     }
+    }
+   },
+   "relevancia": 28
+  },
+  {
+   "tipo": "preco",
+   "slug": "tencent/hy4-preview-20260827",
+   "id": "tencent/hy4-preview",
+   "nome": "Hy4 preview",
+   "lab": "Tencent",
+   "vendor": "tencent",
+   "dados": {
+    "de": 1.1257,
+    "para": 1.2507,
+    "variacao_pct": 11.1,
+    "entrada_de": 0.7506,
+    "entrada_para": 0.834,
+    "saida_de": 2.2509,
+    "saida_para": 2.501,
+    "desde": "2026-12-07"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 13.266,
+     "semanas_com_volume": 11
+    },
+    "laboratorio": {
+     "share_tokens": 5.59,
+     "share_gasto": 1.39,
+     "lider": {
+      "slug": "tencent/hy4-flash-20261116",
+      "nome": "Hy4 flash",
+      "share_7d": 3.75,
+      "preco_misto": 0.1228
+     }
+    }
+   },
+   "relevancia": 22
+  },
+  {
+   "tipo": "contexto",
+   "slug": "nvidia/nemotron-3.5-lightning-20260807",
+   "id": "nvidia/nemotron-3.5-lightning",
+   "nome": "Nemotron 3.5 Lightning",
+   "lab": "NVIDIA",
+   "vendor": "nvidia",
+   "dados": {
+    "de": 262144,
+    "para": 1048576
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 1.04,
+     "semanas_com_volume": 16
+    },
+    "laboratorio": {
+     "share_tokens": 3.42,
+     "share_gasto": 0.0,
+     "lider": {
+      "slug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+      "nome": "Nemotron 3 Ultra",
+      "share_7d": 2.0,
+      "preco_misto": 0.6875
+     }
+    }
+   },
+   "relevancia": 15
+  }
+ ]
+}
