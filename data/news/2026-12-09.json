@@ -1,0 +1,302 @@
+{
+ "versao": 1,
+ "dia": "2026-12-09",
+ "gerado_em": "2026-12-09T22:29:33Z",
+ "fontes": {
+  "catalogo": [
+   "2026-12-02",
+   "2026-12-09"
+  ],
+  "trafego": "2026-12-08"
+ },
+ "citacao": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-09",
+ "licenca": "CC BY 4.0",
+ "estado": {
+  "ultimo_dia": "2026-12-08",
+  "lider_7d": "deepseek/deepseek-v4.1-flash-20261017",
+  "top10_7d": [
+   "deepseek/deepseek-v4.1-flash-20261017",
+   "z-ai/glm-5.3-flash-20260826",
+   "deepseek/deepseek-v4.1-flash-20260910",
+   "anthropic/claude-opus-5.5-20260921",
+   "tencent/hy4-flash-20261116",
+   "openai/gpt-6-luna-20260922",
+   "moonshotai/kimi-k3.1-pro-20261023",
+   "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+   "minimax/minimax-m3.1-flash-20261019",
+   "google/gemini-4-neon-20261118"
+  ]
+ },
+ "principal": "novo:black-forest-labs/flux-3-1-video-20261209",
+ "eventos": [
+  {
+   "tipo": "novo",
+   "slug": "black-forest-labs/flux-3-1-video-20261209",
+   "id": "black-forest-labs/flux-3-1-video",
+   "nome": "FLUX 3.1 Video",
+   "lab": "Black Forest Labs",
+   "vendor": "black-forest-labs",
+   "dados": {
+    "criado": "2026-12-09",
+    "contexto": 0,
+    "preco_entrada": 0.0,
+    "preco_saida": 0.0,
+    "preco_misto": 0.0,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text+image+audio+video->video",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "estreia",
+   "slug": "meta/muse-ember-1.1-20261208",
+   "id": null,
+   "nome": "Muse Ember 1.1 (free)",
+   "lab": "Meta",
+   "vendor": "meta",
+   "dados": {
+    "primeiro_dia": "2026-12-08",
+    "share_7d": 0.06,
+    "lancamento": "2026-12-08",
+    "dias_desde_catalogo": 0
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.06,
+     "rank_7d": 57,
+     "pico_share": 0.0,
+     "semanas_com_volume": 0
+    },
+    "laboratorio": {
+     "share_tokens": 2.16,
+     "share_gasto": 0.32,
+     "lider": {
+      "slug": "meta/muse-spark-1.3-contributor-20260902",
+      "nome": "Muse Spark 1.3 Contributor",
+      "share_7d": 1.5,
+      "preco_misto": 0.125
+     }
+    }
+   },
+   "relevancia": 35
+  },
+  {
+   "tipo": "removido",
+   "slug": "tencent/hy4-preview-20260827",
+   "id": "tencent/hy4-preview",
+   "nome": "Hy4 preview",
+   "lab": "Tencent",
+   "vendor": "tencent",
+   "dados": {
+    "visto_em": "2026-12-08",
+    "expira": "2026-12-09"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 13.266,
+     "semanas_com_volume": 11
+    },
+    "laboratorio": {
+     "share_tokens": 5.59,
+     "share_gasto": 1.4,
+     "lider": {
+      "slug": "tencent/hy4-flash-20261116",
+      "nome": "Hy4 flash",
+      "share_7d": 3.57,
+      "preco_misto": 0.1228
+     }
+    }
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "preco",
+   "slug": "qwen/qwen3.7-plus-20260602",
+   "id": "qwen/qwen3.7-plus",
+   "nome": "Qwen3.7 Plus",
+   "lab": "Qwen",
+   "vendor": "qwen",
+   "dados": {
+    "de": 0.56,
+    "para": 0.3858,
+    "variacao_pct": -31.1,
+    "entrada_de": 0.32,
+    "entrada_para": 0.2208,
+    "saida_de": 1.28,
+    "saida_para": 0.8808,
+    "desde": "2026-12-08"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.355,
+     "semanas_com_volume": 8
+    },
+    "laboratorio": {
+     "lider": {
+      "slug": "qwen/qwen3.8-flash-20260826",
+      "nome": "Qwen3.8 Flash",
+      "share_7d": 0.35,
+      "preco_misto": 0.1802
+     }
+    }
+   },
+   "relevancia": 26
+  },
+  {
+   "tipo": "preco",
+   "slug": "cloudflare/clef",
+   "id": "cloudflare/clef",
+   "nome": "Clef",
+   "lab": "Cloudflare",
+   "vendor": "cloudflare",
+   "dados": {
+    "de": 0.144,
+    "para": 0.18,
+    "variacao_pct": 25.0,
+    "entrada_de": 0.192,
+    "entrada_para": 0.24,
+    "saida_de": 0.0,
+    "saida_para": 0.0,
+    "desde": "2026-12-08"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 25
+  },
+  {
+   "tipo": "preco",
+   "slug": "qwen/qwen3.8-flash-20260826",
+   "id": "qwen/qwen3.8-flash",
+   "nome": "Qwen3.8 Flash",
+   "lab": "Qwen",
+   "vendor": "qwen",
+   "dados": {
+    "de": 0.23,
+    "para": 0.1802,
+    "variacao_pct": -21.6,
+    "entrada_de": 0.15,
+    "entrada_para": 0.113,
+    "saida_de": 0.47,
+    "saida_para": 0.382,
+    "desde": "2026-12-08"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.35,
+     "rank_7d": 39,
+     "pico_share": 0.654,
+     "semanas_com_volume": 15
+    },
+    "laboratorio": null
+   },
+   "relevancia": 25
+  },
+  {
+   "tipo": "preco",
+   "slug": "qwen/qwen3.6-27b-20260422",
+   "id": "qwen/qwen3.6-27b",
+   "nome": "Qwen3.6 27B",
+   "lab": "Qwen",
+   "vendor": "qwen",
+   "dados": {
+    "de": 0.6875,
+    "para": 0.7943,
+    "variacao_pct": 15.5,
+    "entrada_de": 0.25,
+    "entrada_para": 0.249,
+    "saida_de": 2.0,
+    "saida_para": 2.43,
+    "desde": "2026-12-08"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.0,
+     "semanas_com_volume": 0
+    },
+    "laboratorio": {
+     "lider": {
+      "slug": "qwen/qwen3.8-flash-20260826",
+      "nome": "Qwen3.8 Flash",
+      "share_7d": 0.35,
+      "preco_misto": 0.1802
+     }
+    }
+   },
+   "relevancia": 23
+  },
+  {
+   "tipo": "preco",
+   "slug": "openai/gpt-5.6-sol-20260709",
+   "id": "openai/gpt-5.6-sol",
+   "nome": "GPT-5.6 Sol",
+   "lab": "OpenAI",
+   "vendor": "openai",
+   "dados": {
+    "de": 11.25,
+    "para": 12.375,
+    "variacao_pct": 10.0,
+    "entrada_de": 5.0,
+    "entrada_para": 5.5,
+    "saida_de": 30.0,
+    "saida_para": 33.0,
+    "desde": "2026-12-08"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 1.63,
+     "semanas_com_volume": 17
+    },
+    "laboratorio": {
+     "share_tokens": 7.31,
+     "share_gasto": 16.76,
+     "lider": {
+      "slug": "openai/gpt-6-luna-20260922",
+      "nome": "GPT-6 Luna",
+      "share_7d": 3.44,
+      "preco_misto": 0.2
+     }
+    }
+   },
+   "relevancia": 22
+  },
+  {
+   "tipo": "contexto",
+   "slug": "inclusionai/ling-3.2-flash-20261113",
+   "id": "inclusionai/ling-3.2-flash",
+   "nome": "Ling 3.2 Flash",
+   "lab": "InclusionAI",
+   "vendor": "inclusionai",
+   "dados": {
+    "de": 262144,
+    "para": 1048576
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.029,
+     "semanas_com_volume": 1
+    },
+    "laboratorio": null
+   },
+   "relevancia": 15
+  }
+ ]
+}
