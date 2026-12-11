@@ -1,0 +1,287 @@
+{
+ "versao": 1,
+ "dia": "2026-12-11",
+ "gerado_em": "2026-12-11T00:14:16Z",
+ "fontes": {
+  "catalogo": [
+   "2026-12-03",
+   "2026-12-11"
+  ],
+  "trafego": null
+ },
+ "citacao": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-11",
+ "licenca": "CC BY 4.0",
+ "estado": null,
+ "principal": "preco:deepseek/deepseek-v4.1-flash-20261017",
+ "eventos": [
+  {
+   "tipo": "preco",
+   "slug": "deepseek/deepseek-v4.1-flash-20261017",
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "nome": "DeepSeek V4.1 Flash 1017",
+   "lab": "DeepSeek",
+   "vendor": "deepseek",
+   "dados": {
+    "de": 0.065,
+    "para": 0.0963,
+    "variacao_pct": 48.1,
+    "entrada_de": 0.02,
+    "entrada_para": 0.045,
+    "saida_de": 0.2,
+    "saida_para": 0.25,
+    "desde": "2026-12-09"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 31.41,
+     "rank_7d": 1,
+     "pico_share": 38.345,
+     "semanas_com_volume": 8
+    },
+    "laboratorio": {
+     "share_tokens": 47.26,
+     "share_gasto": 5.58
+    }
+   },
+   "relevancia": 60
+  },
+  {
+   "tipo": "preco",
+   "slug": "deepseek/deepseek-v4.1-flash-20260910",
+   "id": "deepseek/deepseek-v4.1-flash",
+   "nome": "DeepSeek V4.1 Flash",
+   "lab": "DeepSeek",
+   "vendor": "deepseek",
+   "dados": {
+    "de": 0.1577,
+    "para": 0.21,
+    "variacao_pct": 33.1,
+    "entrada_de": 0.0503,
+    "entrada_para": 0.12,
+    "saida_de": 0.48,
+    "saida_para": 0.48,
+    "desde": "2026-12-09"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 5.52,
+     "rank_7d": 3,
+     "pico_share": 23.843,
+     "semanas_com_volume": 13
+    },
+    "laboratorio": {
+     "share_tokens": 47.26,
+     "share_gasto": 5.58,
+     "lider": {
+      "slug": "deepseek/deepseek-v4.1-flash-20261017",
+      "nome": "DeepSeek V4.1 Flash 1017",
+      "share_7d": 31.41,
+      "preco_misto": 0.0963
+     }
+    }
+   },
+   "relevancia": 43
+  },
+  {
+   "tipo": "preco",
+   "slug": "qwen/qwen3-coder-30b-a3b-instruct",
+   "id": "qwen/qwen3-coder-30b-a3b-instruct",
+   "nome": "Qwen3 Coder 30B A3B Instruct",
+   "lab": "Qwen",
+   "vendor": "qwen",
+   "dados": {
+    "de": 0.1225,
+    "para": 0.2625,
+    "variacao_pct": 114.3,
+    "entrada_de": 0.07,
+    "entrada_para": 0.15,
+    "saida_de": 0.28,
+    "saida_para": 0.6,
+    "desde": "2026-12-09"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 2.628,
+     "semanas_com_volume": 5
+    },
+    "laboratorio": {
+     "lider": {
+      "slug": "qwen/qwen4-35b-a3b-20261203",
+      "nome": "Qwen4 35B A3B",
+      "share_7d": 0.43,
+      "preco_misto": 0.054
+     }
+    }
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "preco",
+   "slug": "qwen/qwen4-35b-a3b-20261203",
+   "id": "qwen/qwen4-35b-a3b",
+   "nome": "Qwen4 35B A3B",
+   "lab": "Qwen",
+   "vendor": "qwen",
+   "dados": {
+    "de": 0.135,
+    "para": 0.054,
+    "variacao_pct": -60.0,
+    "entrada_de": 0.06,
+    "entrada_para": 0.024,
+    "saida_de": 0.36,
+    "saida_para": 0.144,
+    "desde": "2026-12-09"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.43,
+     "rank_7d": 36,
+     "pico_share": 0.118,
+     "semanas_com_volume": 1
+    },
+    "laboratorio": null
+   },
+   "relevancia": 33
+  },
+  {
+   "tipo": "preco",
+   "slug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+   "id": "nvidia/nemotron-3-ultra-550b-a55b",
+   "nome": "Nemotron 3 Ultra",
+   "lab": "NVIDIA",
+   "vendor": "nvidia",
+   "dados": {
+    "de": 0.6875,
+    "para": 0.525,
+    "variacao_pct": -23.6,
+    "entrada_de": 0.25,
+    "entrada_para": 0.3,
+    "saida_de": 2.0,
+    "saida_para": 1.2,
+    "desde": "2026-12-09"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 1.96,
+     "rank_7d": 8,
+     "pico_share": 5.084,
+     "semanas_com_volume": 27
+    },
+    "laboratorio": {
+     "share_tokens": 3.42,
+     "share_gasto": 0.0
+    }
+   },
+   "relevancia": 31
+  },
+  {
+   "tipo": "preco",
+   "slug": "qwen/qwen3-235b-a22b-07-25",
+   "id": "qwen/qwen3-235b-a22b-2507",
+   "nome": "Qwen3 235B A22B Instruct 2507",
+   "lab": "Qwen",
+   "vendor": "qwen",
+   "dados": {
+    "de": 0.305,
+    "para": 0.205,
+    "variacao_pct": -32.8,
+    "entrada_de": 0.14,
+    "entrada_para": 0.09,
+    "saida_de": 0.8,
+    "saida_para": 0.55,
+    "desde": "2026-12-09"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 1.776,
+     "semanas_com_volume": 51
+    },
+    "laboratorio": {
+     "lider": {
+      "slug": "qwen/qwen4-35b-a3b-20261203",
+      "nome": "Qwen4 35B A3B",
+      "share_7d": 0.43,
+      "preco_misto": 0.054
+     }
+    }
+   },
+   "relevancia": 27
+  },
+  {
+   "tipo": "preco",
+   "slug": "z-ai/glm-5.1-20260406",
+   "id": "z-ai/glm-5.1",
+   "nome": "GLM 5.1",
+   "lab": "Z.ai (GLM)",
+   "vendor": "z-ai",
+   "dados": {
+    "de": 2.15,
+    "para": 1.4426,
+    "variacao_pct": -32.9,
+    "entrada_de": 1.4,
+    "entrada_para": 0.9394,
+    "saida_de": 4.4,
+    "saida_para": 2.9524,
+    "desde": "2026-12-09"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 2.348,
+     "semanas_com_volume": 15
+    },
+    "laboratorio": {
+     "share_tokens": 8.09,
+     "share_gasto": 3.12,
+     "lider": {
+      "slug": "z-ai/glm-5.3-flash-20260826",
+      "nome": "GLM 5.3 Flash",
+      "share_7d": 6.29,
+      "preco_misto": 0.1638
+     }
+    }
+   },
+   "relevancia": 27
+  },
+  {
+   "tipo": "preco",
+   "slug": "thinkingmachines/inkling-20260715",
+   "id": "thinkingmachines/inkling",
+   "nome": "Inkling",
+   "lab": "Thinking Machines",
+   "vendor": "thinkingmachines",
+   "dados": {
+    "de": 1.7625,
+    "para": 2.2031,
+    "variacao_pct": 25.0,
+    "entrada_de": 1.0,
+    "entrada_para": 1.25,
+    "saida_de": 4.05,
+    "saida_para": 5.0625,
+    "desde": "2026-12-09"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.282,
+     "semanas_com_volume": 8
+    },
+    "laboratorio": {
+     "lider": {
+      "slug": "thinkingmachines/inkling-2-small-20261107",
+      "nome": "Inkling 2 Small",
+      "share_7d": 0.66,
+      "preco_misto": 0.2375
+     }
+    }
+   },
+   "relevancia": 25
+  }
+ ]
+}
