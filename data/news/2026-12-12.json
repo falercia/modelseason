@@ -1,0 +1,484 @@
+{
+ "versao": 1,
+ "dia": "2026-12-12",
+ "gerado_em": "2026-12-12T00:32:54Z",
+ "fontes": {
+  "catalogo": [
+   "2026-12-04",
+   "2026-12-12"
+  ],
+  "trafego": null
+ },
+ "citacao": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-12",
+ "licenca": "CC BY 4.0",
+ "estado": null,
+ "principal": "novo:openai/gpt-6.3-astra-20261211",
+ "eventos": [
+  {
+   "tipo": "novo",
+   "slug": "openai/gpt-6.3-astra-20261211",
+   "id": "openai/gpt-6.3-astra",
+   "nome": "GPT-6.3 Astra",
+   "lab": "OpenAI",
+   "vendor": "openai",
+   "dados": {
+    "criado": "2026-12-11",
+    "contexto": 1050000,
+    "preco_entrada": 8.0,
+    "preco_saida": 40.0,
+    "preco_misto": 16.0,
+    "raciocinio": true,
+    "raciocinio_obrigatorio": true,
+    "modalidade": "text+image+file+audio->text",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 7.31,
+     "share_gasto": 16.6,
+     "lider": {
+      "slug": "openai/gpt-6-luna-20260922",
+      "nome": "GPT-6 Luna",
+      "share_7d": 3.49,
+      "preco_misto": 0.2
+     }
+    }
+   },
+   "relevancia": 43
+  },
+  {
+   "tipo": "novo",
+   "slug": "nvidia/nemotron-3.5-embed-1b-20261021",
+   "id": "nvidia/nemotron-3.5-embed-1b",
+   "nome": "Nemotron 3.5 Embed 1B",
+   "lab": "NVIDIA",
+   "vendor": "nvidia",
+   "dados": {
+    "criado": "2026-10-21",
+    "contexto": 32768,
+    "preco_entrada": 0.015,
+    "preco_saida": 0.0,
+    "preco_misto": 0.0112,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text+image->embeddings",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 3.42,
+     "share_gasto": 0.0,
+     "lider": {
+      "slug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+      "nome": "Nemotron 3 Ultra",
+      "share_7d": 1.87,
+      "preco_misto": 0.525
+     }
+    }
+   },
+   "relevancia": 41
+  },
+  {
+   "tipo": "novo",
+   "slug": "nvidia/nemotron-3.5-rerank-8b-20261021",
+   "id": "nvidia/nemotron-3.5-rerank-8b",
+   "nome": "Nemotron 3.5 Rerank 8B",
+   "lab": "NVIDIA",
+   "vendor": "nvidia",
+   "dados": {
+    "criado": "2026-10-21",
+    "contexto": 32768,
+    "preco_entrada": 0.05,
+    "preco_saida": 0.0,
+    "preco_misto": 0.0375,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text+image->rerank",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 3.42,
+     "share_gasto": 0.0,
+     "lider": {
+      "slug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+      "nome": "Nemotron 3 Ultra",
+      "share_7d": 1.87,
+      "preco_misto": 0.525
+     }
+    }
+   },
+   "relevancia": 41
+  },
+  {
+   "tipo": "novo",
+   "slug": "cloudflare/clef-2-20261211",
+   "id": "cloudflare/clef-2",
+   "nome": "Clef 2",
+   "lab": "Cloudflare",
+   "vendor": "cloudflare",
+   "dados": {
+    "criado": "2026-12-11",
+    "contexto": 65536,
+    "preco_entrada": 0.24,
+    "preco_saida": 0.0,
+    "preco_misto": 0.18,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text+image->decisions",
+    "pesos_abertos": true,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "removido",
+   "slug": "openai/gpt-5-image",
+   "id": "openai/gpt-5-image",
+   "nome": "GPT-5 Image",
+   "lab": "OpenAI",
+   "vendor": "openai",
+   "dados": {
+    "visto_em": "2026-12-11",
+    "expira": "2026-12-11"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 7.31,
+     "share_gasto": 16.6,
+     "lider": {
+      "slug": "openai/gpt-6-luna-20260922",
+      "nome": "GPT-6 Luna",
+      "share_7d": 3.49,
+      "preco_misto": 0.2
+     }
+    }
+   },
+   "relevancia": 37
+  },
+  {
+   "tipo": "removido",
+   "slug": "openai/gpt-5-pro-2025-10-06",
+   "id": "openai/gpt-5-pro",
+   "nome": "GPT-5 Pro",
+   "lab": "OpenAI",
+   "vendor": "openai",
+   "dados": {
+    "visto_em": "2026-12-11",
+    "expira": "2026-12-11"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 7.31,
+     "share_gasto": 16.6,
+     "lider": {
+      "slug": "openai/gpt-6-luna-20260922",
+      "nome": "GPT-6 Luna",
+      "share_7d": 3.49,
+      "preco_misto": 0.2
+     }
+    }
+   },
+   "relevancia": 37
+  },
+  {
+   "tipo": "removido",
+   "slug": "openai/o3-pro-2025-06-10",
+   "id": "openai/o3-pro",
+   "nome": "o3 Pro",
+   "lab": "OpenAI",
+   "vendor": "openai",
+   "dados": {
+    "visto_em": "2026-12-11",
+    "expira": "2026-12-11"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 7.31,
+     "share_gasto": 16.6,
+     "lider": {
+      "slug": "openai/gpt-6-luna-20260922",
+      "nome": "GPT-6 Luna",
+      "share_7d": 3.49,
+      "preco_misto": 0.2
+     }
+    }
+   },
+   "relevancia": 37
+  },
+  {
+   "tipo": "desativacao",
+   "slug": "inclusionai/lingsante-3.1-air-vl-20261126",
+   "id": "inclusionai/lingsante-3.1-air-vl",
+   "nome": "LingSante 3.1 Air VL",
+   "lab": "InclusionAI",
+   "vendor": "inclusionai",
+   "dados": {
+    "data": "2027-01-10",
+    "anterior": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 35
+  },
+  {
+   "tipo": "preco",
+   "slug": "tencent/hy4-20261104",
+   "id": "tencent/hy4",
+   "nome": "Hy4",
+   "lab": "Tencent",
+   "vendor": "tencent",
+   "dados": {
+    "de": 1.2507,
+    "para": 0.6254,
+    "variacao_pct": -50.0,
+    "entrada_de": 0.834,
+    "entrada_para": 0.417,
+    "saida_de": 2.501,
+    "saida_para": 1.2505,
+    "desde": "2026-12-11"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.7,
+     "rank_7d": 29,
+     "pico_share": 8.577,
+     "semanas_com_volume": 5
+    },
+    "laboratorio": {
+     "share_tokens": 5.59,
+     "share_gasto": 1.0,
+     "lider": {
+      "slug": "tencent/hy4-flash-20261116",
+      "nome": "Hy4 flash",
+      "share_7d": 3.27,
+      "preco_misto": 0.1228
+     }
+    }
+   },
+   "relevancia": 32
+  },
+  {
+   "tipo": "removido",
+   "slug": "liquid/d1.2-ultra-20261116",
+   "id": "liquid/d1.2-ultra",
+   "nome": "d1.2-ultra",
+   "lab": "Liquid AI",
+   "vendor": "liquid",
+   "dados": {
+    "visto_em": "2026-12-11",
+    "expira": "2026-12-11"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "lider": {
+      "slug": "liquid/d1-ultra-20261015",
+      "nome": "d1-ultra",
+      "share_7d": 0.32,
+      "preco_misto": null
+     }
+    }
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "removido",
+   "slug": "openai/o3-2025-04-16",
+   "id": "openai/o3",
+   "nome": "o3",
+   "lab": "OpenAI",
+   "vendor": "openai",
+   "dados": {
+    "visto_em": "2026-12-11",
+    "expira": "2026-12-11"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.036,
+     "semanas_com_volume": 2
+    },
+    "laboratorio": {
+     "share_tokens": 7.31,
+     "share_gasto": 16.6,
+     "lider": {
+      "slug": "openai/gpt-6-luna-20260922",
+      "nome": "GPT-6 Luna",
+      "share_7d": 3.49,
+      "preco_misto": 0.2
+     }
+    }
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "removido",
+   "slug": "tencent/hy3-20260706",
+   "id": "tencent/hy3",
+   "nome": "Hy3",
+   "lab": "Tencent",
+   "vendor": "tencent",
+   "dados": {
+    "visto_em": "2026-12-11",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 18.346,
+     "semanas_com_volume": 19
+    },
+    "laboratorio": {
+     "share_tokens": 5.59,
+     "share_gasto": 1.0,
+     "lider": {
+      "slug": "tencent/hy4-flash-20261116",
+      "nome": "Hy4 flash",
+      "share_7d": 3.27,
+      "preco_misto": 0.1228
+     }
+    }
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "preco",
+   "slug": "deepseek/deepseek-v4-pro-20260813",
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "nome": "DeepSeek V4 Pro 0813",
+   "lab": "DeepSeek",
+   "vendor": "deepseek",
+   "dados": {
+    "de": 1.1944,
+    "para": 0.9125,
+    "variacao_pct": -23.6,
+    "entrada_de": 0.1259,
+    "entrada_para": 0.55,
+    "saida_de": 4.4,
+    "saida_para": 2.0,
+    "desde": "2026-12-11"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.3,
+     "rank_7d": 45,
+     "pico_share": 1.062,
+     "semanas_com_volume": 17
+    },
+    "laboratorio": {
+     "share_tokens": 47.26,
+     "share_gasto": 5.29,
+     "lider": {
+      "slug": "deepseek/deepseek-v4.1-flash-20261017",
+      "nome": "DeepSeek V4.1 Flash 1017",
+      "share_7d": 30.39,
+      "preco_misto": 0.0963
+     }
+    }
+   },
+   "relevancia": 26
+  },
+  {
+   "tipo": "preco",
+   "slug": "qwen/qwen3.5-397b-a17b-20260216",
+   "id": "qwen/qwen3.5-397b-a17b",
+   "nome": "Qwen3.5 397B A17B",
+   "lab": "Qwen",
+   "vendor": "qwen",
+   "dados": {
+    "de": 1.275,
+    "para": 1.0875,
+    "variacao_pct": -14.7,
+    "entrada_de": 0.5,
+    "entrada_para": 0.45,
+    "saida_de": 3.6,
+    "saida_para": 3.0,
+    "desde": "2026-12-11"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.671,
+     "semanas_com_volume": 15
+    },
+    "laboratorio": {
+     "lider": {
+      "slug": "qwen/qwen4-35b-a3b-20261203",
+      "nome": "Qwen4 35B A3B",
+      "share_7d": 0.55,
+      "preco_misto": 0.054
+     }
+    }
+   },
+   "relevancia": 23
+  },
+  {
+   "tipo": "alias",
+   "slug": "~openai/gpt-astra-latest",
+   "id": "~openai/gpt-astra-latest",
+   "nome": "GPT Astra Latest",
+   "lab": "OpenAI",
+   "vendor": "openai",
+   "dados": {
+    "alvo_slug": "openai/gpt-6.3-astra",
+    "alvo_nome": "GPT-6.3 Astra",
+    "anterior": "openai/gpt-6.2-astra"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 7.31,
+     "share_gasto": 16.6,
+     "lider": {
+      "slug": "openai/gpt-6-luna-20260922",
+      "nome": "GPT-6 Luna",
+      "share_7d": 3.49,
+      "preco_misto": 0.2
+     }
+    }
+   },
+   "relevancia": 16
+  },
+  {
+   "tipo": "contexto",
+   "slug": "inclusionai/ling-3.2-flash-20261113",
+   "id": "inclusionai/ling-3.2-flash",
+   "nome": "Ling 3.2 Flash",
+   "lab": "InclusionAI",
+   "vendor": "inclusionai",
+   "dados": {
+    "de": 1048576,
+    "para": 262144
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.029,
+     "semanas_com_volume": 1
+    },
+    "laboratorio": null
+   },
+   "relevancia": 15
+  }
+ ]
+}
