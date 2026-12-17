@@ -1,0 +1,616 @@
+{
+ "versao": 1,
+ "dia": "2026-12-17",
+ "gerado_em": "2026-12-17T14:24:27Z",
+ "fontes": {
+  "catalogo": [
+   "2026-12-08",
+   "2026-12-17"
+  ],
+  "trafego": "2026-12-16"
+ },
+ "citacao": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-17",
+ "licenca": "CC BY 4.0",
+ "estado": {
+  "ultimo_dia": "2026-12-16",
+  "lider_7d": "deepseek/deepseek-v4.1-flash-20261017",
+  "top10_7d": [
+   "deepseek/deepseek-v4.1-flash-20261017",
+   "deepseek/deepseek-v4.1-flash-20261214",
+   "meta/muse-ember-1.1-20261208",
+   "deepseek/deepseek-v4.1-flash-20260910",
+   "z-ai/glm-5.3-flash-20260826",
+   "anthropic/claude-opus-5.5-20260921",
+   "openai/gpt-6-luna-20260922",
+   "moonshotai/kimi-k3.1-pro-20261023",
+   "tencent/hy4-flash-20261116",
+   "typesafe/jev-1.13-20260917"
+  ]
+ },
+ "principal": "preco:deepseek/deepseek-v4.1-flash-20261017",
+ "eventos": [
+  {
+   "tipo": "preco",
+   "slug": "deepseek/deepseek-v4.1-flash-20261017",
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "nome": "DeepSeek V4.1 Flash 1017",
+   "lab": "DeepSeek",
+   "vendor": "deepseek",
+   "dados": {
+    "de": 0.2625,
+    "para": 0.0963,
+    "variacao_pct": -63.3,
+    "entrada_de": 0.15,
+    "entrada_para": 0.045,
+    "saida_de": 0.6,
+    "saida_para": 0.25,
+    "desde": "2026-12-16"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 28.07,
+     "rank_7d": 1,
+     "pico_share": 38.345,
+     "semanas_com_volume": 9
+    },
+    "laboratorio": {
+     "share_tokens": 42.49,
+     "share_gasto": 4.36
+    }
+   },
+   "relevancia": 63
+  },
+  {
+   "tipo": "top10",
+   "slug": "typesafe/jev-1.13-20260917",
+   "id": null,
+   "nome": "jev-1.13",
+   "lab": "Typesafe",
+   "vendor": "typesafe",
+   "dados": {
+    "posicao": 10,
+    "share": 1.54,
+    "lancamento": null
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 1.54,
+     "rank_7d": 10,
+     "pico_share": 1.955,
+     "semanas_com_volume": 13
+    },
+    "laboratorio": {
+     "share_tokens": 2.53,
+     "share_gasto": 0.0
+    }
+   },
+   "relevancia": 53
+  },
+  {
+   "tipo": "preco",
+   "slug": "upstage/solar-mini-4-5-20261125",
+   "id": "upstage/solar-mini-4-5",
+   "nome": "Solar Mini 4.5",
+   "lab": "Upstage",
+   "vendor": "upstage",
+   "dados": {
+    "de": 0.0175,
+    "para": 0.0525,
+    "variacao_pct": 200.0,
+    "entrada_de": 0.01,
+    "entrada_para": 0.03,
+    "saida_de": 0.04,
+    "saida_para": 0.12,
+    "desde": "2026-12-16"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 1.23,
+     "rank_7d": 12,
+     "pico_share": 1.146,
+     "semanas_com_volume": 2
+    },
+    "laboratorio": {
+     "share_tokens": 1.22,
+     "share_gasto": 0.06
+    }
+   },
+   "relevancia": 44
+  },
+  {
+   "tipo": "novo",
+   "slug": "meta/muse-image-2-20261216",
+   "id": "meta/muse-image-2",
+   "nome": "Muse Image 2",
+   "lab": "Meta",
+   "vendor": "meta",
+   "dados": {
+    "criado": "2026-12-16",
+    "contexto": 65536,
+    "preco_entrada": 0.0,
+    "preco_saida": 0.0,
+    "preco_misto": 0.0,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text+image->image",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 8.3,
+     "share_gasto": 0.31,
+     "lider": {
+      "slug": "meta/muse-ember-1.1-20261208",
+      "nome": "Muse Ember 1.1",
+      "share_7d": 8.04,
+      "preco_misto": 0.14
+     }
+    }
+   },
+   "relevancia": 43
+  },
+  {
+   "tipo": "novo",
+   "slug": "meta/muse-video-2-20261216",
+   "id": "meta/muse-video-2",
+   "nome": "Muse Video 2",
+   "lab": "Meta",
+   "vendor": "meta",
+   "dados": {
+    "criado": "2026-12-16",
+    "contexto": 0,
+    "preco_entrada": 0.0,
+    "preco_saida": 0.0,
+    "preco_misto": 0.0,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text+image+audio+video->video",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 8.3,
+     "share_gasto": 0.31,
+     "lider": {
+      "slug": "meta/muse-ember-1.1-20261208",
+      "nome": "Muse Ember 1.1",
+      "share_7d": 8.04,
+      "preco_misto": 0.14
+     }
+    }
+   },
+   "relevancia": 43
+  },
+  {
+   "tipo": "novo",
+   "slug": "typesafe/jev-1.16-20261216",
+   "id": "typesafe/jev-1.16",
+   "nome": "Jev 1.16",
+   "lab": "Typesafe",
+   "vendor": "typesafe",
+   "dados": {
+    "criado": "2026-12-16",
+    "contexto": 262144,
+    "preco_entrada": 0.021,
+    "preco_saida": 0.0,
+    "preco_misto": 0.0158,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text+image->decisions",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 2.53,
+     "share_gasto": 0.0,
+     "lider": {
+      "slug": "typesafe/jev-1.13-20260917",
+      "nome": "jev-1.13",
+      "share_7d": 1.54,
+      "preco_misto": null
+     }
+    }
+   },
+   "relevancia": 41
+  },
+  {
+   "tipo": "novo",
+   "slug": "levanto/sage2-20261209",
+   "id": "levanto/sage2",
+   "nome": "Sage 2",
+   "lab": "Levanto",
+   "vendor": "levanto",
+   "dados": {
+    "criado": "2026-12-17",
+    "contexto": 32768,
+    "preco_entrada": 0.1,
+    "preco_saida": 1.0,
+    "preco_misto": 0.325,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text->decisions",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "novo",
+   "slug": "perplexity/guardian-1-decider-20261216",
+   "id": "perplexity/guardian-1-decider",
+   "nome": "Guardian 1 Decider",
+   "lab": "Perplexity",
+   "vendor": "perplexity",
+   "dados": {
+    "criado": "2026-12-16",
+    "contexto": 262144,
+    "preco_entrada": 0.02,
+    "preco_saida": 0.0,
+    "preco_misto": 0.015,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text+image->decisions",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "lider": {
+      "slug": "perplexity/pplx-decider-v1.3-20261112",
+      "nome": "pplx-decider-v1.3",
+      "share_7d": 0.3,
+      "preco_misto": null
+     }
+    }
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "preco",
+   "slug": "inclusionai/ling-3.1-flash-20261002",
+   "id": "inclusionai/ling-3.1-flash",
+   "nome": "Ling 3.1 Flash",
+   "lab": "InclusionAI",
+   "vendor": "inclusionai",
+   "dados": {
+    "de": 0.45,
+    "para": 0.1125,
+    "variacao_pct": -75.0,
+    "entrada_de": 0.3,
+    "entrada_para": 0.075,
+    "saida_de": 0.9,
+    "saida_para": 0.225,
+    "desde": "2026-12-16"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.366,
+     "semanas_com_volume": 3
+    },
+    "laboratorio": null
+   },
+   "relevancia": 35
+  },
+  {
+   "tipo": "preco",
+   "slug": "qwen/qwen3-vl-235b-a22b-instruct",
+   "id": "qwen/qwen3-vl-235b-a22b-instruct",
+   "nome": "Qwen3 VL 235B A22B Instruct",
+   "lab": "Qwen",
+   "vendor": "qwen",
+   "dados": {
+    "de": 0.37,
+    "para": 0.6325,
+    "variacao_pct": 70.9,
+    "entrada_de": 0.2,
+    "entrada_para": 0.21,
+    "saida_de": 0.88,
+    "saida_para": 1.9,
+    "desde": "2026-12-16"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.828,
+     "semanas_com_volume": 18
+    },
+    "laboratorio": {
+     "share_tokens": 1.36,
+     "share_gasto": 0.29,
+     "lider": {
+      "slug": "qwen/qwen4-35b-a3b-20261203",
+      "nome": "Qwen4 35B A3B",
+      "share_7d": 0.67,
+      "preco_misto": 0.0525
+     }
+    }
+   },
+   "relevancia": 34
+  },
+  {
+   "tipo": "preco",
+   "slug": "thinkingmachines/inkling-2-small-20261107",
+   "id": "thinkingmachines/inkling-2-small",
+   "nome": "Inkling 2 Small",
+   "lab": "Thinking Machines",
+   "vendor": "thinkingmachines",
+   "dados": {
+    "de": 0.475,
+    "para": 0.2375,
+    "variacao_pct": -50.0,
+    "entrada_de": 0.3,
+    "entrada_para": 0.15,
+    "saida_de": 1.0,
+    "saida_para": 0.5,
+    "desde": "2026-12-16"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.45,
+     "rank_7d": 33,
+     "pico_share": 0.542,
+     "semanas_com_volume": 5
+    },
+    "laboratorio": null
+   },
+   "relevancia": 31
+  },
+  {
+   "tipo": "removido",
+   "slug": "qwen/qwen3.8-flash-next-20260826",
+   "id": "qwen/qwen3.8-flash-next",
+   "nome": "Qwen3.8 Flash Next",
+   "lab": "Qwen",
+   "vendor": "qwen",
+   "dados": {
+    "visto_em": "2026-12-16",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 1.36,
+     "share_gasto": 0.29,
+     "lider": {
+      "slug": "qwen/qwen4-35b-a3b-20261203",
+      "nome": "Qwen4 35B A3B",
+      "share_7d": 0.67,
+      "preco_misto": 0.0525
+     }
+    }
+   },
+   "relevancia": 31
+  },
+  {
+   "tipo": "removido",
+   "slug": "langchain/raven-1-20261208",
+   "id": "langchain/raven-1",
+   "nome": "Raven 1",
+   "lab": "Langchain",
+   "vendor": "langchain",
+   "dados": {
+    "visto_em": "2026-12-16",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "preco",
+   "slug": "moonshotai/kimi-k3-20260715",
+   "id": "moonshotai/kimi-k3",
+   "nome": "Kimi K3",
+   "lab": "Moonshot AI",
+   "vendor": "moonshotai",
+   "dados": {
+    "de": 3.0,
+    "para": 4.119,
+    "variacao_pct": 37.3,
+    "entrada_de": 1.5,
+    "entrada_para": 0.192,
+    "saida_de": 7.5,
+    "saida_para": 15.9,
+    "desde": "2026-12-16"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.13,
+     "rank_7d": 51,
+     "pico_share": 2.507,
+     "semanas_com_volume": 22
+    },
+    "laboratorio": {
+     "share_tokens": 3.76,
+     "share_gasto": 8.04,
+     "lider": {
+      "slug": "moonshotai/kimi-k3.1-pro-20261023",
+      "nome": "Kimi K3.1 Pro",
+      "share_7d": 2.34,
+      "preco_misto": 2.1803
+     }
+    }
+   },
+   "relevancia": 28
+  },
+  {
+   "tipo": "preco",
+   "slug": "google/gemma-4-26b-a4b-it-20260403",
+   "id": "google/gemma-4-26b-a4b-it",
+   "nome": "Gemma 4 26B A4B",
+   "lab": "Google",
+   "vendor": "google",
+   "dados": {
+    "de": 0.1013,
+    "para": 0.135,
+    "variacao_pct": 33.3,
+    "entrada_de": 0.0675,
+    "entrada_para": 0.09,
+    "saida_de": 0.2025,
+    "saida_para": 0.27,
+    "desde": "2026-12-16"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.737,
+     "semanas_com_volume": 35
+    },
+    "laboratorio": {
+     "share_tokens": 3.54,
+     "share_gasto": 12.0,
+     "lider": {
+      "slug": "google/gemini-4-neon-20261118",
+      "nome": "Gemini 4 Neon",
+      "share_7d": 1.16,
+      "preco_misto": 6.0
+     }
+    }
+   },
+   "relevancia": 27
+  },
+  {
+   "tipo": "preco",
+   "slug": "qwen/qwen3.5-35b-a3b-20260224",
+   "id": "qwen/qwen3.5-35b-a3b",
+   "nome": "Qwen3.5-35B-A3B",
+   "lab": "Qwen",
+   "vendor": "qwen",
+   "dados": {
+    "de": 0.355,
+    "para": 0.2363,
+    "variacao_pct": -33.5,
+    "entrada_de": 0.14,
+    "entrada_para": 0.065,
+    "saida_de": 1.0,
+    "saida_para": 0.75,
+    "desde": "2026-12-16"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.388,
+     "semanas_com_volume": 6
+    },
+    "laboratorio": {
+     "share_tokens": 1.36,
+     "share_gasto": 0.29,
+     "lider": {
+      "slug": "qwen/qwen4-35b-a3b-20261203",
+      "nome": "Qwen4 35B A3B",
+      "share_7d": 0.67,
+      "preco_misto": 0.0525
+     }
+    }
+   },
+   "relevancia": 27
+  },
+  {
+   "tipo": "preco",
+   "slug": "z-ai/glm-4.7-20251222",
+   "id": "z-ai/glm-4.7",
+   "nome": "GLM 4.7",
+   "lab": "Z.ai (GLM)",
+   "vendor": "z-ai",
+   "dados": {
+    "de": 1.0,
+    "para": 0.7375,
+    "variacao_pct": -26.3,
+    "entrada_de": 0.6,
+    "entrada_para": 0.4,
+    "saida_de": 2.2,
+    "saida_para": 1.75,
+    "desde": "2026-12-16"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 2.63,
+     "semanas_com_volume": 25
+    },
+    "laboratorio": {
+     "share_tokens": 8.6,
+     "share_gasto": 3.38,
+     "lider": {
+      "slug": "z-ai/glm-5.3-flash-20260826",
+      "nome": "GLM 5.3 Flash",
+      "share_7d": 4.31,
+      "preco_misto": 0.1155
+     }
+    }
+   },
+   "relevancia": 25
+  },
+  {
+   "tipo": "alias",
+   "slug": "~typesafe/jev-latest",
+   "id": "~typesafe/jev-latest",
+   "nome": "Jev Latest",
+   "lab": "Typesafe",
+   "vendor": "typesafe",
+   "dados": {
+    "alvo_slug": "typesafe/jev-1.16",
+    "alvo_nome": "Jev 1.16",
+    "anterior": "typesafe/jev-1.14"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 2.53,
+     "share_gasto": 0.0,
+     "lider": {
+      "slug": "typesafe/jev-1.13-20260917",
+      "nome": "jev-1.13",
+      "share_7d": 1.54,
+      "preco_misto": null
+     }
+    }
+   },
+   "relevancia": 16
+  },
+  {
+   "tipo": "alias",
+   "slug": "~perplexity/guardian-decider-latest",
+   "id": "~perplexity/guardian-decider-latest",
+   "nome": "Guardian Decider Latest",
+   "lab": "Perplexity",
+   "vendor": "perplexity",
+   "dados": {
+    "alvo_slug": "perplexity/guardian-1-decider",
+    "alvo_nome": "Guardian 1 Decider",
+    "anterior": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "lider": {
+      "slug": "perplexity/pplx-decider-v1.3-20261112",
+      "nome": "pplx-decider-v1.3",
+      "share_7d": 0.3,
+      "preco_misto": null
+     }
+    }
+   },
+   "relevancia": 15
+  }
+ ]
+}
