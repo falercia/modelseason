@@ -1,0 +1,621 @@
+{
+ "versao": 1,
+ "dia": "2026-12-19",
+ "gerado_em": "2026-12-19T13:16:59Z",
+ "fontes": {
+  "catalogo": [
+   "2026-12-11",
+   "2026-12-19"
+  ],
+  "trafego": "2026-12-18"
+ },
+ "citacao": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-19",
+ "licenca": "CC BY 4.0",
+ "estado": {
+  "ultimo_dia": "2026-12-18",
+  "lider_7d": "deepseek/deepseek-v4.1-flash-20261214",
+  "top10_7d": [
+   "deepseek/deepseek-v4.1-flash-20261214",
+   "deepseek/deepseek-v4.1-flash-20261017",
+   "meta/muse-ember-1.1-20261208",
+   "deepseek/deepseek-v4.1-flash-20260910",
+   "z-ai/glm-5.3-flash-20260826",
+   "anthropic/claude-opus-5.5-20260921",
+   "openai/gpt-6-luna-20260922",
+   "tencent/hy4-flash-20261116",
+   "moonshotai/kimi-k3.1-pro-20261023",
+   "typesafe/jev-1.13-20260917"
+  ]
+ },
+ "principal": "lider:deepseek/deepseek-v4.1-flash-20261214",
+ "eventos": [
+  {
+   "tipo": "lider",
+   "slug": "deepseek/deepseek-v4.1-flash-20261214",
+   "id": null,
+   "nome": "DeepSeek V4.1 Flash 1214",
+   "lab": "DeepSeek",
+   "vendor": "deepseek",
+   "dados": {
+    "share": 27.36,
+    "anterior_slug": "deepseek/deepseek-v4.1-flash-20261017",
+    "anterior_nome": "DeepSeek V4.1 Flash 1017",
+    "anterior_share": 21.4
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 27.36,
+     "rank_7d": 1,
+     "pico_share": 0.0,
+     "semanas_com_volume": 0
+    },
+    "laboratorio": {
+     "share_tokens": 42.49,
+     "share_gasto": 6.83
+    }
+   },
+   "relevancia": 90
+  },
+  {
+   "tipo": "preco",
+   "slug": "deepseek/deepseek-v4.1-flash-20261017",
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "nome": "DeepSeek V4.1 Flash 1017",
+   "lab": "DeepSeek",
+   "vendor": "deepseek",
+   "dados": {
+    "de": 0.0963,
+    "para": 0.175,
+    "variacao_pct": 81.8,
+    "entrada_de": 0.045,
+    "entrada_para": 0.1,
+    "saida_de": 0.25,
+    "saida_para": 0.4,
+    "desde": "2026-12-18"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 21.4,
+     "rank_7d": 2,
+     "pico_share": 38.345,
+     "semanas_com_volume": 9
+    },
+    "laboratorio": {
+     "share_tokens": 42.49,
+     "share_gasto": 6.83,
+     "lider": {
+      "slug": "deepseek/deepseek-v4.1-flash-20261214",
+      "nome": "DeepSeek V4.1 Flash 1214",
+      "share_7d": 27.36,
+      "preco_misto": 0.2625
+     }
+    }
+   },
+   "relevancia": 66
+  },
+  {
+   "tipo": "novo",
+   "slug": "meta/muse-glimmer-1.5-20261218",
+   "id": "meta/muse-glimmer-1.5",
+   "nome": "Muse Glimmer 1.5",
+   "lab": "Meta",
+   "vendor": "meta",
+   "dados": {
+    "criado": "2026-12-18",
+    "contexto": 1048576,
+    "preco_entrada": 0.3,
+    "preco_saida": 1.2,
+    "preco_misto": 0.525,
+    "raciocinio": true,
+    "raciocinio_obrigatorio": true,
+    "modalidade": "text+image+video->text",
+    "pesos_abertos": true,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 8.3,
+     "share_gasto": 0.31,
+     "lider": {
+      "slug": "meta/muse-ember-1.1-20261208",
+      "nome": "Muse Ember 1.1",
+      "share_7d": 5.97,
+      "preco_misto": 0.14
+     }
+    }
+   },
+   "relevancia": 43
+  },
+  {
+   "tipo": "novo",
+   "slug": "google/gemini-helium-20261218",
+   "id": "google/gemini-helium",
+   "nome": "Gemini Helium",
+   "lab": "Google",
+   "vendor": "google",
+   "dados": {
+    "criado": "2026-12-18",
+    "contexto": 1048576,
+    "preco_entrada": 1.5,
+    "preco_saida": 7.5,
+    "preco_misto": 3.0,
+    "raciocinio": true,
+    "raciocinio_obrigatorio": true,
+    "modalidade": "text+image+file+audio+video->text",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 3.54,
+     "share_gasto": 11.77,
+     "lider": {
+      "slug": "google/gemini-4-neon-20261118",
+      "nome": "Gemini 4 Neon",
+      "share_7d": 1.02,
+      "preco_misto": 6.0
+     }
+    }
+   },
+   "relevancia": 41
+  },
+  {
+   "tipo": "novo",
+   "slug": "bytedance/seedance-2.6-20261218",
+   "id": "bytedance/seedance-2.6",
+   "nome": "Seedance 2.6",
+   "lab": "ByteDance",
+   "vendor": "bytedance",
+   "dados": {
+    "criado": "2026-12-18",
+    "contexto": 0,
+    "preco_entrada": 0.0,
+    "preco_saida": 0.0,
+    "preco_misto": 0.0,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text+image+audio+video->video",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "novo",
+   "slug": "celeris/celeris-1.1-decision-20261203",
+   "id": "celeris/celeris-1.1-decision",
+   "nome": "Celeris 1.1 Decision",
+   "lab": "Celeris",
+   "vendor": "celeris",
+   "dados": {
+    "criado": "2026-12-03",
+    "contexto": 131072,
+    "preco_entrada": 0.004,
+    "preco_saida": 0.0,
+    "preco_misto": 0.003,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text->decisions",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "novo",
+   "slug": "nex-agi/nex-ic-20261217",
+   "id": "nex-agi/nex-ic",
+   "nome": "Nex-IC",
+   "lab": "Nex AGI",
+   "vendor": "nex-agi",
+   "dados": {
+    "criado": "2026-12-17",
+    "contexto": 262144,
+    "preco_entrada": 0.6,
+    "preco_saida": 2.4,
+    "preco_misto": 1.05,
+    "raciocinio": true,
+    "raciocinio_obrigatorio": false,
+    "modalidade": "text+image->text",
+    "pesos_abertos": true,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "novo",
+   "slug": "prime-intellect/intellect-4-20261218",
+   "id": "prime-intellect/intellect-4",
+   "nome": "INTELLECT-4",
+   "lab": "Prime Intellect",
+   "vendor": "prime-intellect",
+   "dados": {
+    "criado": "2026-12-19",
+    "contexto": 1048576,
+    "preco_entrada": 0.1,
+    "preco_saida": 0.4,
+    "preco_misto": 0.175,
+    "raciocinio": true,
+    "raciocinio_obrigatorio": true,
+    "modalidade": "text->text",
+    "pesos_abertos": true,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "estreia",
+   "slug": "mistralai/mistral-5-flash-20261217",
+   "id": null,
+   "nome": "Mistral 5 Flash",
+   "lab": "Mistral AI",
+   "vendor": "mistralai",
+   "dados": {
+    "primeiro_dia": "2026-12-18",
+    "share_7d": 0.1,
+    "lancamento": "2026-12-17",
+    "dias_desde_catalogo": 1
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.1,
+     "rank_7d": 54,
+     "pico_share": 0.0,
+     "semanas_com_volume": 0
+    },
+    "laboratorio": null
+   },
+   "relevancia": 36
+  },
+  {
+   "tipo": "estreia",
+   "slug": "mistralai/mistral-5-nano-20261217",
+   "id": null,
+   "nome": "Mistral 5 Nano",
+   "lab": "Mistral AI",
+   "vendor": "mistralai",
+   "dados": {
+    "primeiro_dia": "2026-12-18",
+    "share_7d": 0.1,
+    "lancamento": "2026-12-17",
+    "dias_desde_catalogo": 1
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.1,
+     "rank_7d": 53,
+     "pico_share": 0.0,
+     "semanas_com_volume": 0
+    },
+    "laboratorio": {
+     "lider": {
+      "slug": "mistralai/mistral-5-flash-20261217",
+      "nome": "Mistral 5 Flash",
+      "share_7d": 0.1,
+      "preco_misto": 0.123
+     }
+    }
+   },
+   "relevancia": 36
+  },
+  {
+   "tipo": "preco",
+   "slug": "thinkingmachines/inkling-2-mini-20261120",
+   "id": "thinkingmachines/inkling-2-mini",
+   "nome": "Inkling 2 Mini",
+   "lab": "Thinking Machines",
+   "vendor": "thinkingmachines",
+   "dados": {
+    "de": 0.1312,
+    "para": 0.0433,
+    "variacao_pct": -67.0,
+    "entrada_de": 0.075,
+    "entrada_para": 0.0248,
+    "saida_de": 0.3,
+    "saida_para": 0.099,
+    "desde": "2026-12-18"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.06,
+     "rank_7d": 57,
+     "pico_share": 0.08,
+     "semanas_com_volume": 3
+    },
+    "laboratorio": {
+     "lider": {
+      "slug": "thinkingmachines/inkling-2-small-20261107",
+      "nome": "Inkling 2 Small",
+      "share_7d": 0.37,
+      "preco_misto": 0.2375
+     }
+    }
+   },
+   "relevancia": 34
+  },
+  {
+   "tipo": "removido",
+   "slug": "nace-ai/drex-max-20261016",
+   "id": "nace-ai/drex-max",
+   "nome": "Drex Max",
+   "lab": "Nace Ai",
+   "vendor": "nace-ai",
+   "dados": {
+    "visto_em": "2026-12-18",
+    "expira": "2026-12-19"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "removido",
+   "slug": "nace-ai/drex-max-finance-20261110",
+   "id": "nace-ai/drex-max-finance",
+   "nome": "Drex Max Finance",
+   "lab": "Nace Ai",
+   "vendor": "nace-ai",
+   "dados": {
+    "visto_em": "2026-12-18",
+    "expira": "2026-12-19"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "removido",
+   "slug": "z-ai/glm-4.5",
+   "id": "z-ai/glm-4.5",
+   "nome": "GLM 4.5",
+   "lab": "Z.ai (GLM)",
+   "vendor": "z-ai",
+   "dados": {
+    "visto_em": "2026-12-18",
+    "expira": "2026-12-31"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 1.913,
+     "semanas_com_volume": 17
+    },
+    "laboratorio": {
+     "share_tokens": 8.6,
+     "share_gasto": 3.1,
+     "lider": {
+      "slug": "z-ai/glm-5.3-flash-20260826",
+      "nome": "GLM 5.3 Flash",
+      "share_7d": 3.41,
+      "preco_misto": 0.0775
+     }
+    }
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "removido",
+   "slug": "z-ai/glm-4.5v",
+   "id": "z-ai/glm-4.5v",
+   "nome": "GLM 4.5V",
+   "lab": "Z.ai (GLM)",
+   "vendor": "z-ai",
+   "dados": {
+    "visto_em": "2026-12-18",
+    "expira": "2026-12-31"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.043,
+     "semanas_com_volume": 1
+    },
+    "laboratorio": {
+     "share_tokens": 8.6,
+     "share_gasto": 3.1,
+     "lider": {
+      "slug": "z-ai/glm-5.3-flash-20260826",
+      "nome": "GLM 5.3 Flash",
+      "share_7d": 3.41,
+      "preco_misto": 0.0775
+     }
+    }
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "removido",
+   "slug": "z-ai/glm-5-turbo-20260315",
+   "id": "z-ai/glm-5-turbo",
+   "nome": "GLM 5 Turbo",
+   "lab": "Z.ai (GLM)",
+   "vendor": "z-ai",
+   "dados": {
+    "visto_em": "2026-12-18",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 5.062,
+     "semanas_com_volume": 8
+    },
+    "laboratorio": {
+     "share_tokens": 8.6,
+     "share_gasto": 3.1,
+     "lider": {
+      "slug": "z-ai/glm-5.3-flash-20260826",
+      "nome": "GLM 5.3 Flash",
+      "share_7d": 3.41,
+      "preco_misto": 0.0775
+     }
+    }
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "preco",
+   "slug": "radixark/daisyrose-27b-20261120",
+   "id": "radixark/daisyrose-27b",
+   "nome": "DaisyRose 27B",
+   "lab": "Radixark",
+   "vendor": "radixark",
+   "dados": {
+    "de": 0.5813,
+    "para": 0.775,
+    "variacao_pct": 33.3,
+    "entrada_de": 0.15,
+    "entrada_para": 0.2,
+    "saida_de": 1.875,
+    "saida_para": 2.5,
+    "desde": "2026-12-18"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 27
+  },
+  {
+   "tipo": "preco",
+   "slug": "amazon/ergo-1.0-20261201",
+   "id": "amazon/ergo-1.0",
+   "nome": "Amazon Ergo",
+   "lab": "Amazon",
+   "vendor": "amazon",
+   "dados": {
+    "de": 1.5,
+    "para": 1.17,
+    "variacao_pct": -22.0,
+    "entrada_de": 1.0,
+    "entrada_para": 0.78,
+    "saida_de": 3.0,
+    "saida_para": 2.34,
+    "desde": "2026-12-18"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.36,
+     "rank_7d": 34,
+     "pico_share": 1.526,
+     "semanas_com_volume": 2
+    },
+    "laboratorio": {
+     "share_tokens": 1.63,
+     "share_gasto": 1.74
+    }
+   },
+   "relevancia": 25
+  },
+  {
+   "tipo": "alias",
+   "slug": "~google/gemini-flash-latest",
+   "id": "~google/gemini-flash-latest",
+   "nome": "Gemini Flash Latest",
+   "lab": "Google",
+   "vendor": "google",
+   "dados": {
+    "alvo_slug": "google/gemini-helium",
+    "alvo_nome": "Gemini Helium",
+    "anterior": "google/gemini-4-hydrogen"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 3.54,
+     "share_gasto": 11.77,
+     "lider": {
+      "slug": "google/gemini-4-neon-20261118",
+      "nome": "Gemini 4 Neon",
+      "share_7d": 1.02,
+      "preco_misto": 6.0
+     }
+    }
+   },
+   "relevancia": 16
+  },
+  {
+   "tipo": "alias",
+   "slug": "~google/gemini-helium-latest",
+   "id": "~google/gemini-helium-latest",
+   "nome": "Gemini Helium Latest",
+   "lab": "Google",
+   "vendor": "google",
+   "dados": {
+    "alvo_slug": "google/gemini-helium",
+    "alvo_nome": "Gemini Helium",
+    "anterior": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 3.54,
+     "share_gasto": 11.77,
+     "lider": {
+      "slug": "google/gemini-4-neon-20261118",
+      "nome": "Gemini 4 Neon",
+      "share_7d": 1.02,
+      "preco_misto": 6.0
+     }
+    }
+   },
+   "relevancia": 16
+  },
+  {
+   "tipo": "contexto",
+   "slug": "nvidia/nemotron-3.5-lightning-20260807",
+   "id": "nvidia/nemotron-3.5-lightning",
+   "nome": "Nemotron 3.5 Lightning",
+   "lab": "NVIDIA",
+   "vendor": "nvidia",
+   "dados": {
+    "de": 1048576,
+    "para": 262144
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 1.04,
+     "semanas_com_volume": 16
+    },
+    "laboratorio": {
+     "share_tokens": 2.53,
+     "share_gasto": 0.0,
+     "lider": {
+      "slug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+      "nome": "Nemotron 3 Ultra",
+      "share_7d": 1.11,
+      "preco_misto": 0.525
+     }
+    }
+   },
+   "relevancia": 15
+  }
+ ]
+}
