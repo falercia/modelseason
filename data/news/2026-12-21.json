@@ -1,0 +1,253 @@
+{
+ "versao": 1,
+ "dia": "2026-12-21",
+ "gerado_em": "2026-12-21T16:54:21Z",
+ "fontes": {
+  "catalogo": [
+   "2026-12-13",
+   "2026-12-21"
+  ],
+  "trafego": "2026-12-20"
+ },
+ "citacao": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-21",
+ "licenca": "CC BY 4.0",
+ "estado": {
+  "ultimo_dia": "2026-12-20",
+  "lider_7d": "deepseek/deepseek-v4.1-flash-20261214",
+  "top10_7d": [
+   "deepseek/deepseek-v4.1-flash-20261214",
+   "deepseek/deepseek-v4.1-flash-20261017",
+   "meta/muse-ember-1.1-20261208",
+   "deepseek/deepseek-v4.1-flash-20260910",
+   "z-ai/glm-5.3-flash-20260826",
+   "anthropic/claude-opus-5.5-20260921",
+   "openai/gpt-6-luna-20260922",
+   "tencent/hy4-flash-20261116",
+   "moonshotai/kimi-k3.1-pro-20261023",
+   "upstage/solar-mini-4-5-20261125"
+  ]
+ },
+ "principal": "preco:deepseek/deepseek-v4.1-flash-20261017",
+ "eventos": [
+  {
+   "tipo": "preco",
+   "slug": "deepseek/deepseek-v4.1-flash-20261017",
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "nome": "DeepSeek V4.1 Flash 1017",
+   "lab": "DeepSeek",
+   "vendor": "deepseek",
+   "dados": {
+    "de": 0.175,
+    "para": 0.147,
+    "variacao_pct": -16.0,
+    "entrada_de": 0.1,
+    "entrada_para": 0.098,
+    "saida_de": 0.4,
+    "saida_para": 0.294,
+    "desde": "2026-12-20"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 16.2,
+     "rank_7d": 2,
+     "pico_share": 38.345,
+     "semanas_com_volume": 10
+    },
+    "laboratorio": {
+     "share_tokens": 59.49,
+     "share_gasto": 12.68,
+     "lider": {
+      "slug": "deepseek/deepseek-v4.1-flash-20261214",
+      "nome": "DeepSeek V4.1 Flash 1214",
+      "share_7d": 35.21,
+      "preco_misto": 0.1755
+     }
+    }
+   },
+   "relevancia": 53
+  },
+  {
+   "tipo": "top10",
+   "slug": "upstage/solar-mini-4-5-20261125",
+   "id": null,
+   "nome": "Solar Mini 4.5",
+   "lab": "Upstage",
+   "vendor": "upstage",
+   "dados": {
+    "posicao": 10,
+    "share": 1.43,
+    "lancamento": "2026-11-24"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 1.43,
+     "rank_7d": 10,
+     "pico_share": 1.43,
+     "semanas_com_volume": 3
+    },
+    "laboratorio": {
+     "share_tokens": 1.5,
+     "share_gasto": 0.1
+    }
+   },
+   "relevancia": 53
+  },
+  {
+   "tipo": "novo",
+   "slug": "elevenlabs/scribe-v3-20261110",
+   "id": "elevenlabs/scribe-v3",
+   "nome": "Scribe v3",
+   "lab": "Elevenlabs",
+   "vendor": "elevenlabs",
+   "dados": {
+    "criado": "2026-11-12",
+    "contexto": 0,
+    "preco_entrada": 55.5556,
+    "preco_saida": 0.0,
+    "preco_misto": 41.6667,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "audio->transcription",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "novo",
+   "slug": "tbc/mischief-2-20261221",
+   "id": "tbc/mischief-2",
+   "nome": "mischief 2",
+   "lab": "Tbc",
+   "vendor": "tbc",
+   "dados": {
+    "criado": "2026-12-18",
+    "contexto": 0,
+    "preco_entrada": 0.0,
+    "preco_saida": 0.0,
+    "preco_misto": 0.0,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text+image->video",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "desativacao",
+   "slug": "moonshotai/kimi-k2.5-0127",
+   "id": "moonshotai/kimi-k2.5",
+   "nome": "Kimi K2.5",
+   "lab": "Moonshot AI",
+   "vendor": "moonshotai",
+   "dados": {
+    "data": "2027-01-26",
+    "anterior": null
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 11.819,
+     "semanas_com_volume": 28
+    },
+    "laboratorio": {
+     "share_tokens": 1.7,
+     "share_gasto": 5.24,
+     "lider": {
+      "slug": "moonshotai/kimi-k3.1-pro-20261023",
+      "nome": "Kimi K3.1 Pro",
+      "share_7d": 1.54,
+      "preco_misto": 2.4201
+     }
+    }
+   },
+   "relevancia": 35
+  },
+  {
+   "tipo": "estreia",
+   "slug": "langchain/raven-1-20261208",
+   "id": null,
+   "nome": "raven-1",
+   "lab": "Langchain",
+   "vendor": "langchain",
+   "dados": {
+    "primeiro_dia": "2026-12-20",
+    "share_7d": 0.02,
+    "lancamento": null,
+    "dias_desde_catalogo": null
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.02,
+     "rank_7d": 63,
+     "pico_share": 0.021,
+     "semanas_com_volume": 1
+    },
+    "laboratorio": null
+   },
+   "relevancia": 35
+  },
+  {
+   "tipo": "estreia",
+   "slug": "recursive/flint-v1.1-20261202",
+   "id": null,
+   "nome": "Flint 1.1 (free)",
+   "lab": "Recursive",
+   "vendor": "recursive",
+   "dados": {
+    "primeiro_dia": "2026-12-20",
+    "share_7d": 0.02,
+    "lancamento": "2026-12-02",
+    "dias_desde_catalogo": 18
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.02,
+     "rank_7d": 62,
+     "pico_share": 0.022,
+     "semanas_com_volume": 1
+    },
+    "laboratorio": null
+   },
+   "relevancia": 35
+  },
+  {
+   "tipo": "preco",
+   "slug": "amazon/ergo-1.0-20261201",
+   "id": "amazon/ergo-1.0",
+   "nome": "Amazon Ergo",
+   "lab": "Amazon",
+   "vendor": "amazon",
+   "dados": {
+    "de": 1.17,
+    "para": 1.5,
+    "variacao_pct": 28.2,
+    "entrada_de": 0.78,
+    "entrada_para": 1.0,
+    "saida_de": 2.34,
+    "saida_para": 3.0,
+    "desde": "2026-12-20"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.23,
+     "rank_7d": 38,
+     "pico_share": 1.526,
+     "semanas_com_volume": 3
+    },
+    "laboratorio": null
+   },
+   "relevancia": 26
+  }
+ ]
+}
