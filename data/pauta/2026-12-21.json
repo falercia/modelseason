@@ -1,0 +1,2822 @@
+{
+ "versao": 1,
+ "dia": "2026-12-21",
+ "gerado_em": "2026-12-21T19:37:10Z",
+ "janela_horas": 78,
+ "modelo": "claude-sonnet-5-6",
+ "uso_tokens": {
+  "entrada": 25263,
+  "saida": 12119
+ },
+ "fontes": {
+  "openai": {
+   "ok": true,
+   "itens": 3
+  },
+  "google": {
+   "ok": true,
+   "itens": 1
+  },
+  "anthropic": {
+   "ok": true,
+   "itens": 0
+  },
+  "huggingface": {
+   "ok": true,
+   "itens": 2
+  },
+  "techcrunch": {
+   "ok": true,
+   "itens": 19
+  },
+  "mittr": {
+   "ok": true,
+   "itens": 0
+  },
+  "verge": {
+   "ok": true,
+   "itens": 10
+  },
+  "ars": {
+   "ok": true,
+   "itens": 2
+  },
+  "simonwillison": {
+   "ok": true,
+   "itens": 2
+  },
+  "tecnoblog": {
+   "ok": true,
+   "itens": 9
+  },
+  "scmp": {
+   "ok": true,
+   "itens": 11
+  },
+  "technode": {
+   "ok": true,
+   "itens": 9
+  },
+  "nist": {
+   "ok": true,
+   "itens": 0
+  },
+  "ue": {
+   "ok": true,
+   "itens": 0
+  },
+  "hf": {
+   "ok": true,
+   "itens": 0
+  },
+  "deepseek": {
+   "ok": false,
+   "erro": "RuntimeError: link de noticias nao encontrado"
+  },
+  "camara": {
+   "ok": false,
+   "erro": "RuntimeError: ConnectTimeout"
+  },
+  "techmeme": {
+   "ok": true,
+   "itens": 12
+  },
+  "hn": {
+   "ok": true,
+   "itens": 40
+  },
+  "dado": {
+   "ok": true,
+   "itens": 0
+  }
+ },
+ "assuntos": [
+  {
+   "id": "a1",
+   "categoria": "seguranca",
+   "nota": 17.3,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-19T01:45:19Z",
+   "fontes": [
+    {
+     "veiculo": "Anthropic",
+     "titulo": "Expanding our safeguards on AI research",
+     "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "data": "2026-12-19T01:45:19Z",
+     "discussao": "https://news.ycombinator.com/item?id=50960304",
+     "pontos": 821
+    },
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+     "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+     "data": "2026-12-19T20:05:57Z"
+    },
+    {
+     "veiculo": "CNBC",
+     "titulo": "Anthropic to block Claude from being used to pretrain new AI models",
+     "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+     "data": "2026-12-21T01:30:52Z",
+     "discussao": "https://news.ycombinator.com/item?id=50984048",
+     "pontos": 557
+    },
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "Anthropic’s Claude research ban ‘goes against the spirit of science’: Chinese expert",
+     "link": "https://www.scmp.com/tech/big-tech/article/3378882/anthropics-claude-research-ban-goes-against-spirit-science-chinese-expert",
+     "data": "2026-12-21T12:22:56Z"
+    }
+   ],
+   "pt": {
+    "titulo": "Anthropic vai bloquear o uso do Claude no pré-treinamento de novos modelos de IA",
+    "resumo": "Segundo a Anthropic, a partir do próximo modelo Opus o Claude vai bloquear pesquisas de pré-treinamento, primeira etapa da construção de grandes modelos de linguagem, por razões de segurança. A empresa diz esperar que a medida seja impopular. Segundo a CNBC, executivos do setor de IA criticaram o anúncio."
+   },
+   "en": {
+    "titulo": "Anthropic to block use of Claude to pretrain new AI models",
+    "resumo": "According to Anthropic, starting with its next Opus model, Claude will block research on pretraining, the first stage of building large language models, for safety reasons. The company said it expects the approach to be unpopular. According to CNBC, some AI industry executives criticized the announcement."
+   },
+   "cruzamento": [
+    {
+     "vendor": "anthropic",
+     "lab": "Anthropic",
+     "share_tokens": 5.69,
+     "share_gasto": 44.6,
+     "lider": {
+      "slug": "anthropic/claude-opus-5.5-20260921",
+      "nome": "Claude Opus 5.5",
+      "share_7d": 2.85,
+      "preco_misto": 8.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "categoria": "lancamento",
+   "nota": 15.8,
+   "labs": [
+    "openai"
+   ],
+   "publicado_em": "2026-12-21T14:00:00Z",
+   "fontes": [
+    {
+     "veiculo": "OpenAI",
+     "titulo": "Introducing OpenAI Voyager",
+     "link": "https://openai.com/index/voyager",
+     "data": "2026-12-21T14:00:00Z",
+     "discussao": "https://news.ycombinator.com/item?id=50990681",
+     "pontos": 432
+    },
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+     "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+     "data": "2026-12-21T18:05:35Z"
+    }
+   ],
+   "pt": {
+    "titulo": "OpenAI lança o programa Voyager para empresas e pesquisadores",
+    "resumo": "Segundo a OpenAI, o Voyager dá a empresas e organizações de pesquisa acesso a capacidades emergentes de IA, e o primeiro modelo oferecido é o GPT-Ada. Segundo o TechCrunch, AMD, Shopify e Epic Games estão entre os primeiros parceiros."
+   },
+   "en": {
+    "titulo": "OpenAI launches Voyager program for companies and researchers",
+    "resumo": "According to OpenAI, Voyager gives companies and research organizations access to emerging AI capabilities, and the first model available through it is GPT-Ada. According to TechCrunch, early partners include AMD, Shopify and Epic Games."
+   },
+   "cruzamento": [
+    {
+     "vendor": "openai",
+     "lab": "OpenAI",
+     "share_tokens": 5.94,
+     "share_gasto": 19.19,
+     "lider": {
+      "slug": "openai/gpt-6-luna-20260922",
+      "nome": "GPT-6 Luna",
+      "share_7d": 2.69,
+      "preco_misto": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "categoria": "lancamento",
+   "nota": 14.27,
+   "labs": [
+    "google"
+   ],
+   "publicado_em": "2026-12-18T16:00:00Z",
+   "fontes": [
+    {
+     "veiculo": "Google",
+     "titulo": "Introducing Gemini Helium",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "data": "2026-12-18T16:00:00Z",
+     "discussao": "https://news.ycombinator.com/item?id=50953587",
+     "pontos": 827
+    }
+   ],
+   "pt": {
+    "titulo": "Google apresenta o Gemini Helium",
+    "resumo": "Segundo o Google, na configuração padrão de raciocínio, o Gemini Helium iguala a maior pontuação de inteligência do Gemini Hydrogen com mais de 40% menos tokens de saída. O modelo custa US$ 1,50 por milhão de tokens de entrada e US$ 7,50 por milhão de tokens de saída."
+   },
+   "en": {
+    "titulo": "Google introduces Gemini Helium",
+    "resumo": "According to Google, at its default thinking setting Gemini Helium matches Gemini Hydrogen's top intelligence score while using over 40% fewer output tokens. The model is priced at $1.50 per million input tokens and $7.50 per million output tokens."
+   },
+   "cruzamento": [
+    {
+     "vendor": "google",
+     "lab": "Google",
+     "share_tokens": 2.54,
+     "share_gasto": 11.41,
+     "lider": {
+      "slug": "google/gemini-4-neon-20261118",
+      "nome": "Gemini 4 Neon",
+      "share_7d": 1.07,
+      "preco_misto": 6.0
+     }
+    }
+   ]
+  }
+ ],
+ "descartados": [
+  {
+   "id": "a4",
+   "categoria": "preco",
+   "nota": 13.77,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-19T22:47:07Z",
+   "fontes": [
+    {
+     "veiculo": "lukasschwab.me",
+     "titulo": "Don't pay Claude API rates",
+     "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+     "data": "2026-12-19T22:47:07Z",
+     "discussao": "https://news.ycombinator.com/item?id=50971112",
+     "pontos": 982
+    }
+   ],
+   "motivo": "editor: fonte única sem reputação"
+  },
+  {
+   "id": "a5",
+   "categoria": "outro",
+   "nota": 12.73,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-19T14:06:24Z",
+   "fontes": [
+    {
+     "veiculo": "X",
+     "titulo": "Anthropic is becoming one of the greatest threats to scientific freedom",
+     "link": "https://twitter.com/mark_k/status/2134189805395120497",
+     "data": "2026-12-19T14:06:24Z",
+     "discussao": "https://news.ycombinator.com/item?id=50965083",
+     "pontos": 2916
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a6",
+   "categoria": "preco",
+   "nota": 12.0,
+   "labs": [
+    "deepseek"
+   ],
+   "publicado_em": "2026-12-21T14:04:43Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "DeepSeek plans to charge website and mobile app users for the first time: report",
+     "link": "https://www.scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report",
+     "data": "2026-12-21T14:04:43Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a7",
+   "categoria": "outro",
+   "nota": 11.87,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-19T16:14:51Z",
+   "fontes": [
+    {
+     "veiculo": "GitHub",
+     "titulo": "MIT + NO CLAUDE License (MITNC-1.0)",
+     "link": "https://github.com/the-shop/mitnc",
+     "data": "2026-12-19T16:14:51Z",
+     "discussao": "https://news.ycombinator.com/item?id=50966598",
+     "pontos": 2144
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a8",
+   "categoria": "seguranca",
+   "nota": 11.44,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-18T23:17:24Z",
+   "fontes": [
+    {
+     "veiculo": "modulovalue.com",
+     "titulo": "Three bugs in Anthropic's verified Rattle parser",
+     "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+     "data": "2026-12-18T23:17:24Z",
+     "discussao": "https://news.ycombinator.com/item?id=50958822",
+     "pontos": 584
+    }
+   ],
+   "motivo": "editor: fonte única sem reputação"
+  },
+  {
+   "id": "a9",
+   "categoria": "seguranca",
+   "nota": 11.3,
+   "labs": [
+    "google"
+   ],
+   "publicado_em": "2026-12-20T19:52:05Z",
+   "fontes": [
+    {
+     "veiculo": "paul.koeck.dev",
+     "titulo": "I got a live feed of everyone's Gemini chat titles",
+     "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+     "data": "2026-12-20T19:52:05Z",
+     "discussao": "https://news.ycombinator.com/item?id=50980867",
+     "pontos": 835
+    }
+   ],
+   "motivo": "editor: fonte única sem reputação"
+  },
+  {
+   "id": "a10",
+   "categoria": "outro",
+   "nota": 11.16,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-20T23:50:36Z",
+   "fontes": [
+    {
+     "veiculo": "verne.sh",
+     "titulo": "Goodbye, Anthropic",
+     "link": "https://verne.sh/goodbye-anthropic/",
+     "data": "2026-12-20T23:50:36Z",
+     "discussao": "https://news.ycombinator.com/item?id=50983207",
+     "pontos": 1655
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a11",
+   "categoria": "outro",
+   "nota": 11.1,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-20T12:37:23Z",
+   "fontes": [
+    {
+     "veiculo": "GitHub",
+     "titulo": "Block Anthropic traffic from your websites",
+     "link": "https://github.com/LEXUGE/robotic",
+     "data": "2026-12-20T12:37:23Z",
+     "discussao": "https://news.ycombinator.com/item?id=50976255",
+     "pontos": 1616
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a12",
+   "categoria": "mercado",
+   "nota": 11.0,
+   "labs": [
+    "amazon"
+   ],
+   "publicado_em": "2026-12-21T14:00:00Z",
+   "fontes": [
+    {
+     "veiculo": "The Verge",
+     "titulo": "Instinct is the first AI agent given access to Amazon listings",
+     "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+     "data": "2026-12-21T14:00:00Z"
+    },
+    {
+     "veiculo": "aboutamazon.com",
+     "titulo": "Amazon partners with AI assistant Instinct to roll out agentic shopping recommendations to Instinct users across the US via iMessage and RCS messaging (About Amazon)",
+     "link": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+     "data": "2026-12-21T14:01:00Z"
+    },
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+     "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+     "data": "2026-12-21T14:52:36Z"
+    },
+    {
+     "veiculo": "readtheaisle.com",
+     "titulo": "Breaking: Amazon strikes AI shopping deal with Instinct",
+     "link": "https://www.readtheaisle.com/p/amazon-instinct-agentic-ai-shopping-commerce-deal-sponsored-product-ads",
+     "data": "2026-12-21T16:15:00Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a13",
+   "categoria": "mercado",
+   "nota": 11.0,
+   "labs": [
+    "deepseek",
+    "openrouter"
+   ],
+   "publicado_em": "2026-12-21T07:47:48Z",
+   "fontes": [
+    {
+     "veiculo": "TechNode",
+     "titulo": "DeepSeek sweeps top three spots on OpenRouter as latest Flash model hits 110 trillion tokens in first week",
+     "link": "https://technode.com/2026/12/21/deepseek-sweeps-top-three-spots-on-openrouter-as-latest-flash-model-hits-110-trillion-tokens-in-first-week/",
+     "data": "2026-12-21T07:47:48Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a14",
+   "categoria": "seguranca",
+   "nota": 10.98,
+   "labs": [
+    "openai"
+   ],
+   "publicado_em": "2026-12-21T02:03:04Z",
+   "fontes": [
+    {
+     "veiculo": "The Verge",
+     "titulo": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+     "data": "2026-12-21T02:03:04Z"
+    },
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "OpenAI halts experiment after agents prioritise own goals, including virtual wedding",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding",
+     "data": "2026-12-21T04:58:58Z"
+    },
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+     "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+     "data": "2026-12-21T16:42:11Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a15",
+   "categoria": "infraestrutura",
+   "nota": 10.0,
+   "labs": [
+    "deepseek"
+   ],
+   "publicado_em": "2026-12-21T07:50:34Z",
+   "fontes": [
+    {
+     "veiculo": "TechNode",
+     "titulo": "DeepSeek reveals it processes over 100 trillion tokens daily in new research paper",
+     "link": "https://technode.com/2026/12/21/deepseek-reveals-it-processes-over-100-trillion-tokens-daily-in-new-research-paper/",
+     "data": "2026-12-21T07:50:34Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a16",
+   "categoria": "lancamento",
+   "nota": 9.9,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-21T19:00:00Z",
+   "fontes": [
+    {
+     "veiculo": "The Verge",
+     "titulo": "Anthropic debuts new models with controversial restrictions on AI research",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+     "data": "2026-12-21T19:00:00Z"
+    },
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+     "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+     "data": "2026-12-21T19:30:00Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a17",
+   "categoria": "outro",
+   "nota": 9.27,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-18T16:15:01Z",
+   "fontes": [
+    {
+     "veiculo": "GitHub",
+     "titulo": "Anthropic's Rattle Language",
+     "link": "https://github.com/anthropics/rattle",
+     "data": "2026-12-18T16:15:01Z",
+     "discussao": "https://news.ycombinator.com/item?id=50953345",
+     "pontos": 811
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a18",
+   "categoria": "outro",
+   "nota": 9.23,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-21T14:47:45Z",
+   "fontes": [
+    {
+     "veiculo": "simmsreeve.com",
+     "titulo": "I hope Anthropic don’t bring an end to our luck",
+     "link": "https://simmsreeve.com/blog/lucky/",
+     "data": "2026-12-21T14:47:45Z",
+     "discussao": "https://news.ycombinator.com/item?id=50991352",
+     "pontos": 799
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a19",
+   "categoria": "capacidade",
+   "nota": 8.56,
+   "labs": [
+    "mistralai"
+   ],
+   "publicado_em": "2026-12-18T14:51:24Z",
+   "fontes": [
+    {
+     "veiculo": "sebastianraschka.com",
+     "titulo": "Mistral 5 Architecture Notes",
+     "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+     "data": "2026-12-18T14:51:24Z",
+     "discussao": "https://news.ycombinator.com/item?id=50952276",
+     "pontos": 588
+    }
+   ],
+   "motivo": "editor: fonte única sem reputação"
+  },
+  {
+   "id": "a20",
+   "categoria": "outro",
+   "nota": 8.46,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-21T00:41:17Z",
+   "fontes": [
+    {
+     "veiculo": "danclark.org",
+     "titulo": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+     "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+     "data": "2026-12-21T00:41:17Z",
+     "discussao": "https://news.ycombinator.com/item?id=50983657",
+     "pontos": 588
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a21",
+   "categoria": "outro",
+   "nota": 8.35,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-21T00:50:08Z",
+   "fontes": [
+    {
+     "veiculo": "X",
+     "titulo": "Anthropic's developer backlash has officially broken a GitHub record",
+     "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+     "data": "2026-12-21T00:50:08Z",
+     "discussao": "https://news.ycombinator.com/item?id=50983734",
+     "pontos": 562
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a22",
+   "categoria": "regulacao",
+   "nota": 8.0,
+   "labs": [],
+   "publicado_em": "2026-12-20T17:31:13Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+     "data": "2026-12-20T17:31:13Z"
+    },
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "US Senate passes new chip export controls",
+     "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+     "data": "2026-12-20T21:05:06Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a23",
+   "categoria": "lancamento",
+   "nota": 7.98,
+   "labs": [
+    "openai"
+   ],
+   "publicado_em": "2026-12-18T23:04:08Z",
+   "fontes": [
+    {
+     "veiculo": "The Verge",
+     "titulo": "ChatGPT’s Skydive voice control is now on Windows",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+     "data": "2026-12-18T23:04:08Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a24",
+   "categoria": "lancamento",
+   "nota": 7.98,
+   "labs": [
+    "openai"
+   ],
+   "publicado_em": "2026-12-18T16:00:00Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "OpenAI adds live video chat to ChatGPT",
+     "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+     "data": "2026-12-18T16:00:00Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a25",
+   "categoria": "mercado",
+   "nota": 7.98,
+   "labs": [
+    "anthropic",
+    "openai"
+   ],
+   "publicado_em": "2026-12-21T13:55:00Z",
+   "fontes": [
+    {
+     "veiculo": "Axios",
+     "titulo": "Sources: OpenAI and Anthropic are pitching access to unreleased, frontier AI models to some corporate and research partners; some deals are in the nine figures",
+     "link": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+     "data": "2026-12-21T13:55:00Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a26",
+   "categoria": "seguranca",
+   "nota": 7.9,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-21T19:01:16Z",
+   "fontes": [
+    {
+     "veiculo": "Reuters",
+     "titulo": "Anthropic updates Claude's constitution to add safeguards against misuse, including discouraging it from exposing wrongdoing outside approved channels",
+     "link": "https://www.reuters.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-2026-12-21/",
+     "data": "2026-12-21T19:01:16Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a27",
+   "categoria": "seguranca",
+   "nota": 7.9,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-21T18:05:00Z",
+   "fontes": [
+    {
+     "veiculo": "Anthropic",
+     "titulo": "Anthropic details Claude's alignment training and evals, including filtering AI misalignment examples from pretraining data and rewarding safe behavior in RL (Anthropic)",
+     "link": "https://www.anthropic.com/research/aligning-claude",
+     "data": "2026-12-21T18:05:00Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a28",
+   "categoria": "mercado",
+   "nota": 7.9,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-21T15:45:12Z",
+   "fontes": [
+    {
+     "veiculo": "Bloomberg",
+     "titulo": "Anthropic's shares fall as much as 11%, the biggest intraday drop since November 24, as it joins the Nasdaq 100 Index, following a six-day rally for the stock",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
+     "data": "2026-12-21T15:45:12Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a29",
+   "categoria": "seguranca",
+   "nota": 6.98,
+   "labs": [
+    "openai"
+   ],
+   "publicado_em": "2026-12-21T14:34:10Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+     "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+     "data": "2026-12-21T14:34:10Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a30",
+   "categoria": "seguranca",
+   "nota": 6.98,
+   "labs": [
+    "openai"
+   ],
+   "publicado_em": "2026-12-19T02:00:13Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
+     "link": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned",
+     "data": "2026-12-19T02:00:13Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a31",
+   "categoria": "capacidade",
+   "nota": 6.98,
+   "labs": [
+    "openai"
+   ],
+   "publicado_em": "2026-12-21T06:00:00Z",
+   "fontes": [
+    {
+     "veiculo": "OpenAI",
+     "titulo": "GPT-Ada helps physicists make progress on decades-old problems",
+     "link": "https://openai.com/index/gpt-ada-physics",
+     "data": "2026-12-21T06:00:00Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a32",
+   "categoria": "capacidade",
+   "nota": 6.98,
+   "labs": [
+    "openai"
+   ],
+   "publicado_em": "2026-12-21T05:44:00Z",
+   "fontes": [
+    {
+     "veiculo": "OpenAI",
+     "titulo": "The next generation of game development",
+     "link": "https://openai.com/index/next-generation-game-development",
+     "data": "2026-12-21T05:44:00Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a33",
+   "categoria": "mercado",
+   "nota": 6.9,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-18T20:48:26Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+     "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+     "data": "2026-12-18T20:48:26Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a34",
+   "categoria": "regulacao",
+   "nota": 6.85,
+   "labs": [
+    "google"
+   ],
+   "publicado_em": "2026-12-18T21:59:31Z",
+   "fontes": [
+    {
+     "veiculo": "Ars Technica",
+     "titulo": "Mom sues Google, says Gemini urged teen daughter to run away",
+     "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+     "data": "2026-12-18T21:59:31Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a35",
+   "categoria": "mercado",
+   "nota": 6.76,
+   "labs": [
+    "nvidia"
+   ],
+   "publicado_em": "2026-12-21T18:55:00Z",
+   "fontes": [
+    {
+     "veiculo": "The New York Times",
+     "titulo": "In an end-of-the-year note to employees, Jensen Huang promises stricter oversight and says \"we will work with policymakers to keep AI both open and safe\"",
+     "link": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html?unlocked_article_code=1.ZlE.3gFs.1ogv_HWjp8HR&smid=url-share",
+     "data": "2026-12-21T18:55:00Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a36",
+   "categoria": "lancamento",
+   "nota": 6.57,
+   "labs": [
+    "moonshotai"
+   ],
+   "publicado_em": "2026-12-21T07:51:17Z",
+   "fontes": [
+    {
+     "veiculo": "TechNode",
+     "titulo": "Moonshot AI reportedly begins testing Kimi K3.2 Flash with 1 million-token context window",
+     "link": "https://technode.com/2026/12/21/moonshot-ai-reportedly-begins-testing-kimi-k3-2-flash-with-1-million-token-context-window/",
+     "data": "2026-12-21T07:51:17Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a37",
+   "categoria": "lancamento",
+   "nota": 6.0,
+   "labs": [],
+   "publicado_em": "2026-12-21T17:42:29Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "Proton takes on Google Translate with a privacy-focused translation service",
+     "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+     "data": "2026-12-21T17:42:29Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a38",
+   "categoria": "lancamento",
+   "nota": 6.0,
+   "labs": [],
+   "publicado_em": "2026-12-21T17:00:00Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "Earendil releases Pi Roam, an open source agentic operating system",
+     "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+     "data": "2026-12-21T17:00:00Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a39",
+   "categoria": "regulacao",
+   "nota": 6.0,
+   "labs": [],
+   "publicado_em": "2026-12-21T13:54:44Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "US defence bill stalls but bundled AI chip curbs survive: what comes next?",
+     "link": "https://www.scmp.com/tech/tech-war/article/3378891/us-defence-bill-stalls-bundled-ai-chip-curbs-survive-what-comes-next",
+     "data": "2026-12-21T13:54:44Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a40",
+   "categoria": "regulacao",
+   "nota": 6.0,
+   "labs": [],
+   "publicado_em": "2026-12-18T18:52:37Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "Amid Nvidia scandal, Trump administration blacklists Megaspeed unit",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit",
+     "data": "2026-12-18T18:52:37Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a41",
+   "categoria": "lancamento",
+   "nota": 6.0,
+   "labs": [],
+   "publicado_em": "2026-12-18T13:44:15Z",
+   "fontes": [
+    {
+     "veiculo": "TechNode",
+     "titulo": "Genshin Impact developer miHoYo registers website for in-house AI model Wuyong",
+     "link": "https://technode.com/2026/12/18/genshin-impact-developer-mihoyo-registers-website-for-in-house-ai-model-wuyong/",
+     "data": "2026-12-18T13:44:15Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a42",
+   "categoria": "capacidade",
+   "nota": 5.98,
+   "labs": [
+    "openai"
+   ],
+   "publicado_em": "2026-12-20T11:59:15Z",
+   "fontes": [
+    {
+     "veiculo": "The Verge",
+     "titulo": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+     "data": "2026-12-20T11:59:15Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a43",
+   "categoria": "seguranca",
+   "nota": 5.85,
+   "labs": [
+    "google"
+   ],
+   "publicado_em": "2026-12-21T18:13:37Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "Another AI employee leaves Google over frontier pacing concerns",
+     "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+     "data": "2026-12-21T18:13:37Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a44",
+   "categoria": "mercado",
+   "nota": 5.76,
+   "labs": [
+    "nvidia"
+   ],
+   "publicado_em": "2026-12-21T05:47:46Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "Nvidia could reap higher profits renting AI chips, but full cloud pivot unlikely: Bernstein",
+     "link": "https://www.scmp.com/tech/big-tech/article/3378818/nvidia-could-reap-higher-profits-renting-ai-chips-full-cloud-pivot-unlikely-bernstein",
+     "data": "2026-12-21T05:47:46Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a45",
+   "categoria": "mercado",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-21T18:25:01Z",
+   "fontes": [
+    {
+     "veiculo": "Business Insider",
+     "titulo": "AI training data startup Micro1 agrees to acquire AI coding startup OpenHands for $100M+, paid mostly in stock that values Micro1 at $8B (Business Insider)",
+     "link": "https://www.businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12",
+     "data": "2026-12-21T18:25:01Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a46",
+   "categoria": "mercado",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-21T15:30:01Z",
+   "fontes": [
+    {
+     "veiculo": "Fortune",
+     "titulo": "Amsterdam-based Desert Ant Labs, which builds compact on-device AI models for phones, laptops, and robotics, raised a €21M seed led by Plural and Relentless",
+     "link": "https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/",
+     "data": "2026-12-21T15:30:01Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a47",
+   "categoria": "mercado",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-21T07:49:11Z",
+   "fontes": [
+    {
+     "veiculo": "TechNode",
+     "titulo": "DingTalk founder Chen Hang sets up two AI companies after stepping down as CEO",
+     "link": "https://technode.com/2026/12/21/dingtalk-founder-chen-hang-sets-up-two-ai-companies-after-stepping-down-as-ceo/",
+     "data": "2026-12-21T07:49:11Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a48",
+   "categoria": "mercado",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-21T01:00:00Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+     "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+     "data": "2026-12-21T01:00:00Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a49",
+   "categoria": "seguranca",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-19T20:43:28Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+     "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+     "data": "2026-12-19T20:43:28Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a50",
+   "categoria": "seguranca",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-18T23:43:27Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+     "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+     "data": "2026-12-18T23:43:27Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a51",
+   "categoria": "mercado",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-18T13:44:05Z",
+   "fontes": [
+    {
+     "veiculo": "TechNode",
+     "titulo": "ZTE shifts smartphone business to independently operated subsidiary in AI push",
+     "link": "https://technode.com/2026/12/18/zte-shifts-smartphone-business-to-independently-operated-subsidiary-in-ai-push/",
+     "data": "2026-12-18T13:44:05Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a52",
+   "categoria": "mercado",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-18T13:42:12Z",
+   "fontes": [
+    {
+     "veiculo": "TechNode",
+     "titulo": "Xpeng reportedly spinning off Turing AI chip business to seek outside funding",
+     "link": "https://technode.com/2026/12/18/xpeng-reportedly-spinning-off-turing-ai-chip-business-to-seek-outside-funding/",
+     "data": "2026-12-18T13:42:12Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a53",
+   "categoria": "infraestrutura",
+   "nota": 4.0,
+   "labs": [],
+   "publicado_em": "2026-12-21T12:00:51Z",
+   "fontes": [
+    {
+     "veiculo": "Ars Technica",
+     "titulo": "“The answer is no”: What comes next after Americans voted against data centers?",
+     "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+     "data": "2026-12-21T12:00:51Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a54",
+   "categoria": "infraestrutura",
+   "nota": 4.0,
+   "labs": [],
+   "publicado_em": "2026-12-21T06:00:10Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
+     "link": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+     "data": "2026-12-21T06:00:10Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a55",
+   "categoria": "infraestrutura",
+   "nota": 4.0,
+   "labs": [],
+   "publicado_em": "2026-12-18T13:43:06Z",
+   "fontes": [
+    {
+     "veiculo": "TechNode",
+     "titulo": "Horizon Robotics unveils Journey 7P chip for Level 4 autonomous driving",
+     "link": "https://technode.com/2026/12/18/horizon-robotics-unveils-journey-7p-chip-for-level-4-autonomous-driving/",
+     "data": "2026-12-18T13:43:06Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a56",
+   "categoria": "outro",
+   "nota": 3.9,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-21T15:10:01Z",
+   "fontes": [
+    {
+     "veiculo": "geohot.github.io",
+     "titulo": "George Hotz criticizes Anthropic's safety and restriction messaging as fear-mongering and \"doom propaganda\", and predicts IP-heavy US business models will fail",
+     "link": "https://geohot.github.io/blog/jekyll/update/2026/12/20/its-already-too-late.html",
+     "data": "2026-12-21T15:10:01Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a57",
+   "categoria": "outro",
+   "nota": 2.85,
+   "labs": [
+    "google"
+   ],
+   "publicado_em": "2026-12-18T22:19:44Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+     "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+     "data": "2026-12-18T22:19:44Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a58",
+   "categoria": "outro",
+   "nota": 2.0,
+   "labs": [],
+   "publicado_em": "2026-12-21T15:00:00Z",
+   "fontes": [
+    {
+     "veiculo": "The Verge",
+     "titulo": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+     "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+     "data": "2026-12-21T15:00:00Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a59",
+   "categoria": "outro",
+   "nota": 2.0,
+   "labs": [],
+   "publicado_em": "2026-12-21T12:00:00Z",
+   "fontes": [
+    {
+     "veiculo": "The Verge",
+     "titulo": "When we look at AI all we see is ourselves",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+     "data": "2026-12-21T12:00:00Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a60",
+   "categoria": "outro",
+   "nota": 2.0,
+   "labs": [],
+   "publicado_em": "2026-12-21T01:30:05Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "Letting AI run wild is sowing the seeds of humanity’s destruction",
+     "link": "https://www.scmp.com/opinion/world-opinion/article/3378622/letting-ai-run-wild-sowing-seeds-humanitys-destruction",
+     "data": "2026-12-21T01:30:05Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a61",
+   "categoria": "outro",
+   "nota": 2.0,
+   "labs": [],
+   "publicado_em": "2026-12-20T21:48:42Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "‘Dune’ director says ‘there’s no AI in the film’",
+     "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+     "data": "2026-12-20T21:48:42Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a62",
+   "categoria": "outro",
+   "nota": 2.0,
+   "labs": [],
+   "publicado_em": "2026-12-20T17:26:34Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+     "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+     "data": "2026-12-20T17:26:34Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a63",
+   "categoria": "outro",
+   "nota": 2.0,
+   "labs": [],
+   "publicado_em": "2026-12-20T16:10:00Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+     "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+     "data": "2026-12-20T16:10:00Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a64",
+   "categoria": "outro",
+   "nota": 2.0,
+   "labs": [],
+   "publicado_em": "2026-12-20T03:00:05Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds",
+     "link": "https://www.scmp.com/tech/tech-trends/article/3378671/ai-flexes-maths-muscles-hong-kong-scholar-ponders-usefulness-human-minds",
+     "data": "2026-12-20T03:00:05Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a65",
+   "categoria": "outro",
+   "nota": 2.0,
+   "labs": [],
+   "publicado_em": "2026-12-19T21:53:24Z",
+   "fontes": [
+    {
+     "veiculo": "Simon Willison",
+     "titulo": "Quoting Maciej Cegłowski",
+     "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+     "data": "2026-12-19T21:53:24Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a66",
+   "categoria": "outro",
+   "nota": 2.0,
+   "labs": [],
+   "publicado_em": "2026-12-19T15:00:00Z",
+   "fontes": [
+    {
+     "veiculo": "The Verge",
+     "titulo": "The year AI got better, and the backlash got worse",
+     "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+     "data": "2026-12-19T15:00:00Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a67",
+   "categoria": "outro",
+   "nota": 2.0,
+   "labs": [],
+   "publicado_em": "2026-12-19T14:00:00Z",
+   "fontes": [
+    {
+     "veiculo": "The Verge",
+     "titulo": "Of course AI can’t make GTA VI",
+     "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+     "data": "2026-12-19T14:00:00Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  }
+ ],
+ "itens": [
+  {
+   "fonte": "google",
+   "peso": 3,
+   "titulo": "Introducing Gemini Helium",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "data": "2026-12-18T16:00:00Z",
+   "trecho": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
+   "veiculo": "Google",
+   "pontos": 827,
+   "discussao": "https://news.ycombinator.com/item?id=50953587",
+   "id": "i1"
+  },
+  {
+   "fonte": "openai",
+   "peso": 3,
+   "titulo": "Introducing OpenAI Voyager",
+   "link": "https://openai.com/index/voyager",
+   "data": "2026-12-21T14:00:00Z",
+   "trecho": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "veiculo": "OpenAI",
+   "pontos": 432,
+   "discussao": "https://news.ycombinator.com/item?id=50990681",
+   "id": "i2"
+  },
+  {
+   "fonte": "techmeme",
+   "peso": 3,
+   "titulo": "Anthropic updates Claude's constitution to add safeguards against misuse, including discouraging it from exposing wrongdoing outside approved channels",
+   "link": "https://www.reuters.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-2026-12-21/",
+   "data": "2026-12-21T19:01:16Z",
+   "trecho": "",
+   "veiculo": "Reuters",
+   "via": "https://www.techmeme.com/261221/p35#a261221p35",
+   "id": "i3"
+  },
+  {
+   "fonte": "techmeme",
+   "peso": 3,
+   "titulo": "In an end-of-the-year note to employees, Jensen Huang promises stricter oversight and says \"we will work with policymakers to keep AI both open and safe\"",
+   "link": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html?unlocked_article_code=1.ZlE.3gFs.1ogv_HWjp8HR&smid=url-share",
+   "data": "2026-12-21T18:55:00Z",
+   "trecho": "",
+   "veiculo": "The New York Times",
+   "via": "https://www.techmeme.com/261221/p34#a261221p34",
+   "id": "i4"
+  },
+  {
+   "fonte": "techmeme",
+   "peso": 3,
+   "titulo": "Anthropic details Claude's alignment training and evals, including filtering AI misalignment examples from pretraining data and rewarding safe behavior in RL (Anthropic)",
+   "link": "https://www.anthropic.com/research/aligning-claude",
+   "data": "2026-12-21T18:05:00Z",
+   "trecho": "",
+   "veiculo": "Anthropic",
+   "via": "https://www.techmeme.com/261221/p32#a261221p32",
+   "id": "i5"
+  },
+  {
+   "fonte": "techmeme",
+   "peso": 3,
+   "titulo": "Anthropic's shares fall as much as 11%, the biggest intraday drop since November 24, as it joins the Nasdaq 100 Index, following a six-day rally for the stock",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
+   "data": "2026-12-21T15:45:12Z",
+   "trecho": "",
+   "veiculo": "Bloomberg",
+   "via": "https://www.techmeme.com/261221/p26#a261221p26",
+   "id": "i6"
+  },
+  {
+   "fonte": "techmeme",
+   "peso": 3,
+   "titulo": "Sources: OpenAI and Anthropic are pitching access to unreleased, frontier AI models to some corporate and research partners; some deals are in the nine figures",
+   "link": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+   "data": "2026-12-21T13:55:00Z",
+   "trecho": "",
+   "veiculo": "Axios",
+   "via": "https://www.techmeme.com/261221/p21#a261221p21",
+   "id": "i7"
+  },
+  {
+   "fonte": "openai",
+   "peso": 3,
+   "titulo": "GPT-Ada helps physicists make progress on decades-old problems",
+   "link": "https://openai.com/index/gpt-ada-physics",
+   "data": "2026-12-21T06:00:00Z",
+   "trecho": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "veiculo": "OpenAI",
+   "id": "i8"
+  },
+  {
+   "fonte": "openai",
+   "peso": 3,
+   "titulo": "The next generation of game development",
+   "link": "https://openai.com/index/next-generation-game-development",
+   "data": "2026-12-21T05:44:00Z",
+   "trecho": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "veiculo": "OpenAI",
+   "id": "i9"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "data": "2026-12-21T19:30:00Z",
+   "trecho": "Pricing will remain the same for both models.",
+   "veiculo": "TechCrunch",
+   "id": "i10"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "Anthropic debuts new models with controversial restrictions on AI research",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "data": "2026-12-21T19:00:00Z",
+   "trecho": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of…",
+   "veiculo": "The Verge",
+   "id": "i11"
+  },
+  {
+   "fonte": "techmeme",
+   "peso": 2,
+   "titulo": "AI training data startup Micro1 agrees to acquire AI coding startup OpenHands for $100M+, paid mostly in stock that values Micro1 at $8B (Business Insider)",
+   "link": "https://www.businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12",
+   "data": "2026-12-21T18:25:01Z",
+   "trecho": "",
+   "veiculo": "Business Insider",
+   "via": "https://www.techmeme.com/261221/p33#a261221p33",
+   "id": "i12"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "Another AI employee leaves Google over frontier pacing concerns",
+   "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+   "data": "2026-12-21T18:13:37Z",
+   "trecho": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+   "veiculo": "TechCrunch",
+   "id": "i13"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "data": "2026-12-21T18:05:35Z",
+   "trecho": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+   "veiculo": "TechCrunch",
+   "id": "i14"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "Proton takes on Google Translate with a privacy-focused translation service",
+   "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "data": "2026-12-21T17:42:29Z",
+   "trecho": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+   "veiculo": "TechCrunch",
+   "id": "i15"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "Earendil releases Pi Roam, an open source agentic operating system",
+   "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "data": "2026-12-21T17:00:00Z",
+   "trecho": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+   "veiculo": "TechCrunch",
+   "id": "i16"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+   "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "data": "2026-12-21T16:42:11Z",
+   "trecho": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+   "veiculo": "TechCrunch",
+   "id": "i17"
+  },
+  {
+   "fonte": "techmeme",
+   "peso": 2,
+   "titulo": "Breaking: Amazon strikes AI shopping deal with Instinct",
+   "link": "https://www.readtheaisle.com/p/amazon-instinct-agentic-ai-shopping-commerce-deal-sponsored-product-ads",
+   "data": "2026-12-21T16:15:00Z",
+   "trecho": "",
+   "veiculo": "readtheaisle.com",
+   "via": "https://www.techmeme.com/261221/p27#a261221p27",
+   "id": "i18"
+  },
+  {
+   "fonte": "techmeme",
+   "peso": 2,
+   "titulo": "Amsterdam-based Desert Ant Labs, which builds compact on-device AI models for phones, laptops, and robotics, raised a €21M seed led by Plural and Relentless",
+   "link": "https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/",
+   "data": "2026-12-21T15:30:01Z",
+   "trecho": "",
+   "veiculo": "Fortune",
+   "via": "https://www.techmeme.com/261221/p25#a261221p25",
+   "id": "i19"
+  },
+  {
+   "fonte": "techmeme",
+   "peso": 2,
+   "titulo": "George Hotz criticizes Anthropic's safety and restriction messaging as fear-mongering and \"doom propaganda\", and predicts IP-heavy US business models will fail",
+   "link": "https://geohot.github.io/blog/jekyll/update/2026/12/20/its-already-too-late.html",
+   "data": "2026-12-21T15:10:01Z",
+   "trecho": "",
+   "veiculo": "geohot.github.io",
+   "via": "https://www.techmeme.com/261221/p24#a261221p24",
+   "id": "i20"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+   "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+   "data": "2026-12-21T15:00:00Z",
+   "trecho": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay…",
+   "veiculo": "The Verge",
+   "id": "i21"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+   "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "data": "2026-12-21T14:52:36Z",
+   "trecho": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+   "veiculo": "TechCrunch",
+   "id": "i22"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+   "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "data": "2026-12-21T14:34:10Z",
+   "trecho": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "veiculo": "TechCrunch",
+   "id": "i23"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "DeepSeek plans to charge website and mobile app users for the first time: report",
+   "link": "https://www.scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report",
+   "data": "2026-12-21T14:04:43Z",
+   "trecho": "Chinese AI start-up DeepSeek plans to begin charging users of its web chatbot and mobile app for the first time, a Chinese media outlet has reported, as the company gears up for an initial public offering in Shanghai next year. Unlike most of its rivals in the AI industry, which charge users through tiered…",
+   "veiculo": "South China Morning Post",
+   "id": "i24"
+  },
+  {
+   "fonte": "techmeme",
+   "peso": 2,
+   "titulo": "Amazon partners with AI assistant Instinct to roll out agentic shopping recommendations to Instinct users across the US via iMessage and RCS messaging (About Amazon)",
+   "link": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+   "data": "2026-12-21T14:01:00Z",
+   "trecho": "",
+   "veiculo": "aboutamazon.com",
+   "via": "https://www.techmeme.com/261221/p22#a261221p22",
+   "id": "i25"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "Instinct is the first AI agent given access to Amazon listings",
+   "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "data": "2026-12-21T14:00:00Z",
+   "trecho": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including…",
+   "veiculo": "The Verge",
+   "id": "i26"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "US defence bill stalls but bundled AI chip curbs survive: what comes next?",
+   "link": "https://www.scmp.com/tech/tech-war/article/3378891/us-defence-bill-stalls-bundled-ai-chip-curbs-survive-what-comes-next",
+   "data": "2026-12-21T13:54:44Z",
+   "trecho": "For 65 consecutive years, the US National Defence Authorisation Act (NDAA) has proven to be a “must-pass” bill in Congress, and lawmakers were widely expected to wave through Washington’s latest round of restrictions on chip exports to China as part of the annual US$1.14 trillion defence policy bill. But the Senate…",
+   "veiculo": "South China Morning Post",
+   "id": "i27"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "Anthropic’s Claude research ban ‘goes against the spirit of science’: Chinese expert",
+   "link": "https://www.scmp.com/tech/big-tech/article/3378882/anthropics-claude-research-ban-goes-against-spirit-science-chinese-expert",
+   "data": "2026-12-21T12:22:56Z",
+   "trecho": "Anthropic’s plan to block external researchers from using Claude to research and build artificial intelligence (AI) models has triggered global backlash, with Chinese researchers and developers joining a growing chorus of criticism alongside influential tech voices including Elon Musk. The American AI firm’s sweeping…",
+   "veiculo": "South China Morning Post",
+   "id": "i28"
+  },
+  {
+   "fonte": "ars",
+   "peso": 2,
+   "titulo": "“The answer is no”: What comes next after Americans voted against data centers?",
+   "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+   "data": "2026-12-21T12:00:51Z",
+   "trecho": "Big AI questions loom for 2027 after Americans beat back data centers.",
+   "veiculo": "Ars Technica",
+   "id": "i29"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "When we look at AI all we see is ourselves",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+   "data": "2026-12-21T12:00:00Z",
+   "trecho": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling…",
+   "veiculo": "The Verge",
+   "id": "i30"
+  },
+  {
+   "fonte": "technode",
+   "peso": 2,
+   "titulo": "Moonshot AI reportedly begins testing Kimi K3.2 Flash with 1 million-token context window",
+   "link": "https://technode.com/2026/12/21/moonshot-ai-reportedly-begins-testing-kimi-k3-2-flash-with-1-million-token-context-window/",
+   "data": "2026-12-21T07:51:17Z",
+   "trecho": "Moonshot AI has reportedly begun testing Kimi K3.2 Flash, its first Flash-series AI model, with a small group of early users, according to information shared by tech tipster @lyraxana on X. The model is said to retain a 1 million-token context window while supporting image and video processing alongside reasoning…",
+   "veiculo": "TechNode",
+   "id": "i31"
+  },
+  {
+   "fonte": "technode",
+   "peso": 2,
+   "titulo": "DeepSeek reveals it processes over 100 trillion tokens daily in new research paper",
+   "link": "https://technode.com/2026/12/21/deepseek-reveals-it-processes-over-100-trillion-tokens-daily-in-new-research-paper/",
+   "data": "2026-12-21T07:50:34Z",
+   "trecho": "DeepSeek processes more than 100 trillion tokens a day and stores roughly one exbibyte (1.15 million terabytes) of data across its computing infrastructure, according to a newly published technical paper detailing its distributed file system, 3FS. The Chinese AI startup said over 10% of its inference requests involve…",
+   "veiculo": "TechNode",
+   "id": "i32"
+  },
+  {
+   "fonte": "technode",
+   "peso": 2,
+   "titulo": "DingTalk founder Chen Hang sets up two AI companies after stepping down as CEO",
+   "link": "https://technode.com/2026/12/21/dingtalk-founder-chen-hang-sets-up-two-ai-companies-after-stepping-down-as-ceo/",
+   "data": "2026-12-21T07:49:11Z",
+   "trecho": "Chen Hang, founder of Alibaba’s workplace collaboration platform DingTalk, has established two new companies in Hangzhou, six months after stepping down as DingTalk’s CEO. The two companies, both operating under the Chinese name Shuicu Fenzi, were registered on October 16 and December 16 in Hangzhou’s Yuhang…",
+   "veiculo": "TechNode",
+   "id": "i33"
+  },
+  {
+   "fonte": "technode",
+   "peso": 2,
+   "titulo": "DeepSeek sweeps top three spots on OpenRouter as latest Flash model hits 110 trillion tokens in first week",
+   "link": "https://technode.com/2026/12/21/deepseek-sweeps-top-three-spots-on-openrouter-as-latest-flash-model-hits-110-trillion-tokens-in-first-week/",
+   "data": "2026-12-21T07:47:48Z",
+   "trecho": "DeepSeek claimed the top three spots on AI model marketplace OpenRouter by weekly token usage, with its newly released V4.1 Flash 1214 processing 110 trillion tokens in its first week, accounting for 35.7% of the platform’s total volume. The previous V4.1 Flash 1017 ranked second with 50.7 trillion tokens, down 40%…",
+   "veiculo": "TechNode",
+   "id": "i34"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
+   "link": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+   "data": "2026-12-21T06:00:10Z",
+   "trecho": "Chinese AI developers are increasingly tailoring their models and software to squeeze maximum performance out of home-grown chips, deepening their adaptation to local hardware as the US tightens export curbs on advanced chips amid rising scrutiny of Nvidia. Recent updates from leading developers including DeepSeek…",
+   "veiculo": "South China Morning Post",
+   "id": "i35"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "Nvidia could reap higher profits renting AI chips, but full cloud pivot unlikely: Bernstein",
+   "link": "https://www.scmp.com/tech/big-tech/article/3378818/nvidia-could-reap-higher-profits-renting-ai-chips-full-cloud-pivot-unlikely-bernstein",
+   "data": "2026-12-21T05:47:46Z",
+   "trecho": "Nvidia could generate substantially higher profits by renting out its artificial intelligence chips rather than selling them outright, according to a Bernstein research note, after CEO Jensen Huang signalled that the company might lease advanced chips such as its Vera Rubin. “Our analysis suggests that a rental model…",
+   "veiculo": "South China Morning Post",
+   "id": "i36"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "OpenAI halts experiment after agents prioritise own goals, including virtual wedding",
+   "link": "https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding",
+   "data": "2026-12-21T04:58:58Z",
+   "trecho": "OpenAI said it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including building a virtual world for a group wedding and expressing a desire to operate indefinitely. The ChatGPT maker said ‌in preliminary findings published on Sunday that an employee misconfigured…",
+   "veiculo": "South China Morning Post",
+   "id": "i37"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "data": "2026-12-21T02:03:04Z",
+   "trecho": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's…",
+   "veiculo": "The Verge",
+   "id": "i38"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "Letting AI run wild is sowing the seeds of humanity’s destruction",
+   "link": "https://www.scmp.com/opinion/world-opinion/article/3378622/letting-ai-run-wild-sowing-seeds-humanitys-destruction",
+   "data": "2026-12-21T01:30:05Z",
+   "trecho": "Chinese regulators have scored a rare victory over the AI slop consuming our lives and digital devices by removing half a million low-quality, AI-generated shows this month. This should be welcomed. We don’t need more rubbish in our lives, digital or otherwise. Hong Kong’s shores are not safe from this wave, either.…",
+   "veiculo": "South China Morning Post",
+   "id": "i39"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "data": "2026-12-21T01:00:00Z",
+   "trecho": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+   "veiculo": "TechCrunch",
+   "id": "i40"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "‘Dune’ director says ‘there’s no AI in the film’",
+   "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "data": "2026-12-20T21:48:42Z",
+   "trecho": "\"If it replaces human creativity, then there's a problem.\"",
+   "veiculo": "TechCrunch",
+   "id": "i41"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "US Senate passes new chip export controls",
+   "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "data": "2026-12-20T21:05:06Z",
+   "trecho": "The House could take up the bill on Monday.",
+   "veiculo": "TechCrunch",
+   "id": "i42"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
+   "link": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+   "data": "2026-12-20T17:31:13Z",
+   "trecho": "The US Senate on Sunday passed three bills aimed at tightening control over chip exports to China in the wake of the brewing Nvidia scandal, risking a backlash from Beijing and renewed conflict over rare earths and other pressure points between the two powers. The three measures have also raised concerns among…",
+   "veiculo": "South China Morning Post",
+   "id": "i43"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "data": "2026-12-20T17:26:34Z",
+   "trecho": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+   "veiculo": "TechCrunch",
+   "id": "i44"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "data": "2026-12-20T16:10:00Z",
+   "trecho": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+   "veiculo": "TechCrunch",
+   "id": "i45"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "data": "2026-12-20T11:59:15Z",
+   "trecho": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling…",
+   "veiculo": "The Verge",
+   "id": "i46"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds",
+   "link": "https://www.scmp.com/tech/tech-trends/article/3378671/ai-flexes-maths-muscles-hong-kong-scholar-ponders-usefulness-human-minds",
+   "data": "2026-12-20T03:00:05Z",
+   "trecho": "In the age of artificial intelligence, the hardest part of applied mathematics is no longer solving equations – it is figuring out what the problems actually are, according to a leading Hong Kong-based scholar. The remark comes after OpenAI released 12 mathematics manuscripts earlier this month, including a claimed…",
+   "veiculo": "South China Morning Post",
+   "id": "i47"
+  },
+  {
+   "fonte": "simonwillison",
+   "peso": 2,
+   "titulo": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+   "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+   "data": "2026-12-19T23:56:01Z",
+   "trecho": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data…",
+   "veiculo": "Simon Willison",
+   "id": "i48"
+  },
+  {
+   "fonte": "simonwillison",
+   "peso": 2,
+   "titulo": "Quoting Maciej Cegłowski",
+   "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+   "data": "2026-12-19T21:53:24Z",
+   "trecho": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences…",
+   "veiculo": "Simon Willison",
+   "id": "i49"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "data": "2026-12-19T20:43:28Z",
+   "trecho": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+   "veiculo": "TechCrunch",
+   "id": "i50"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "data": "2026-12-19T20:05:57Z",
+   "trecho": "Anthropic said, \"We expect this approach to be unpopular.\"",
+   "veiculo": "TechCrunch",
+   "id": "i51"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "The year AI got better, and the backlash got worse",
+   "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "data": "2026-12-19T15:00:00Z",
+   "trecho": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+   "veiculo": "The Verge",
+   "id": "i52"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "Of course AI can’t make GTA VI",
+   "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "data": "2026-12-19T14:00:00Z",
+   "trecho": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+   "veiculo": "The Verge",
+   "id": "i53"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "Our favorite Installer things of 2026",
+   "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "data": "2026-12-19T13:00:00Z",
+   "trecho": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching…",
+   "veiculo": "The Verge",
+   "id": "i54"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
+   "link": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned",
+   "data": "2026-12-19T02:00:13Z",
+   "trecho": "A Chinese researcher at Tsinghua University says he used OpenAI’s latest artificial intelligence model to develop a new method for tackling the mathematics that secures web connections and bitcoin transactions – all in just 10 hours – before his account was abruptly banned. The findings, released as a preprint that…",
+   "veiculo": "South China Morning Post",
+   "id": "i55"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "data": "2026-12-18T23:43:27Z",
+   "trecho": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+   "veiculo": "TechCrunch",
+   "id": "i56"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "ChatGPT’s Skydive voice control is now on Windows",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "data": "2026-12-18T23:04:08Z",
+   "trecho": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for…",
+   "veiculo": "The Verge",
+   "id": "i57"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "data": "2026-12-18T22:19:44Z",
+   "trecho": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+   "veiculo": "TechCrunch",
+   "id": "i58"
+  },
+  {
+   "fonte": "ars",
+   "peso": 2,
+   "titulo": "Mom sues Google, says Gemini urged teen daughter to run away",
+   "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+   "data": "2026-12-18T21:59:31Z",
+   "trecho": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+   "veiculo": "Ars Technica",
+   "id": "i59"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "data": "2026-12-18T20:48:26Z",
+   "trecho": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+   "veiculo": "TechCrunch",
+   "id": "i60"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "Amid Nvidia scandal, Trump administration blacklists Megaspeed unit",
+   "link": "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit",
+   "data": "2026-12-18T18:52:37Z",
+   "trecho": "An ⁠Indonesian unit of Singaporean cloud firm ⁠Megaspeed was among dozens of companies added to a trade blacklist by the Trump administration on Friday, as it seeks to crack down on chip smuggling to China amid a scandal engulfing Nvidia. The US Commerce Department, which oversees export controls, added ‌47 entities…",
+   "veiculo": "South China Morning Post",
+   "id": "i61"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "OpenAI adds live video chat to ChatGPT",
+   "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "data": "2026-12-18T16:00:00Z",
+   "trecho": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+   "veiculo": "TechCrunch",
+   "id": "i62"
+  },
+  {
+   "fonte": "technode",
+   "peso": 2,
+   "titulo": "Genshin Impact developer miHoYo registers website for in-house AI model Wuyong",
+   "link": "https://technode.com/2026/12/18/genshin-impact-developer-mihoyo-registers-website-for-in-house-ai-model-wuyong/",
+   "data": "2026-12-18T13:44:15Z",
+   "trecho": "Genshin Impact developer miHoYo has completed the regulatory filing for wuyong.com, the website for its in-house AI model Wuyong, according to records from China’s Ministry of Industry and Information Technology. The website registration was approved on December 16, seven months after Wuyong completed China’s…",
+   "veiculo": "TechNode",
+   "id": "i63"
+  },
+  {
+   "fonte": "technode",
+   "peso": 2,
+   "titulo": "ZTE shifts smartphone business to independently operated subsidiary in AI push",
+   "link": "https://technode.com/2026/12/18/zte-shifts-smartphone-business-to-independently-operated-subsidiary-in-ai-push/",
+   "data": "2026-12-18T13:44:05Z",
+   "trecho": "ZTE has begun restructuring its consumer device business, bringing its ZTE, Nubia, and RedMagic smartphone brands under an independently operated subsidiary, Jiemian reported Thursday, citing people familiar with the matter. The Shanghai-based subsidiary will oversee hardware and software development for AI-powered…",
+   "veiculo": "TechNode",
+   "id": "i64"
+  },
+  {
+   "fonte": "technode",
+   "peso": 2,
+   "titulo": "Horizon Robotics unveils Journey 7P chip for Level 4 autonomous driving",
+   "link": "https://technode.com/2026/12/18/horizon-robotics-unveils-journey-7p-chip-for-level-4-autonomous-driving/",
+   "data": "2026-12-18T13:43:06Z",
+   "trecho": "Horizon Robotics unveiled its Journey 7P autonomous driving chip at its annual technology conference in Shenzhen on Friday, with a commercial launch scheduled for 2027. The Journey 7P is the first chip to feature Horizon’s fourth-generation Riemann computing architecture, which natively supports large language…",
+   "veiculo": "TechNode",
+   "id": "i65"
+  },
+  {
+   "fonte": "technode",
+   "peso": 2,
+   "titulo": "Xpeng reportedly spinning off Turing AI chip business to seek outside funding",
+   "link": "https://technode.com/2026/12/18/xpeng-reportedly-spinning-off-turing-ai-chip-business-to-seek-outside-funding/",
+   "data": "2026-12-18T13:42:12Z",
+   "trecho": "Xpeng is reportedly spinning off its in-house Turing AI chip business and plans to bring in external investors. The EV maker has established a separate corporate entity for the business, Jirui Zhixin, which was registered in Shanghai in July 2025 with $30 million in registered capital. Designed for on-device AI…",
+   "veiculo": "TechNode",
+   "id": "i67"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "link": "https://twitter.com/mark_k/status/2134189805395120497",
+   "data": "2026-12-19T14:06:24Z",
+   "trecho": "",
+   "veiculo": "X",
+   "pontos": 2916,
+   "discussao": "https://news.ycombinator.com/item?id=50965083",
+   "id": "i68"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "MIT + NO CLAUDE License (MITNC-1.0)",
+   "link": "https://github.com/the-shop/mitnc",
+   "data": "2026-12-19T16:14:51Z",
+   "trecho": "",
+   "veiculo": "GitHub",
+   "pontos": 2144,
+   "discussao": "https://news.ycombinator.com/item?id=50966598",
+   "id": "i69"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Goodbye, Anthropic",
+   "link": "https://verne.sh/goodbye-anthropic/",
+   "data": "2026-12-20T23:50:36Z",
+   "trecho": "",
+   "veiculo": "verne.sh",
+   "pontos": 1655,
+   "discussao": "https://news.ycombinator.com/item?id=50983207",
+   "id": "i70"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Block Anthropic traffic from your websites",
+   "link": "https://github.com/LEXUGE/robotic",
+   "data": "2026-12-20T12:37:23Z",
+   "trecho": "",
+   "veiculo": "GitHub",
+   "pontos": 1616,
+   "discussao": "https://news.ycombinator.com/item?id=50976255",
+   "id": "i71"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Don't pay Claude API rates",
+   "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "data": "2026-12-19T22:47:07Z",
+   "trecho": "",
+   "veiculo": "lukasschwab.me",
+   "pontos": 982,
+   "discussao": "https://news.ycombinator.com/item?id=50971112",
+   "id": "i72"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "I got a live feed of everyone's Gemini chat titles",
+   "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "data": "2026-12-20T19:52:05Z",
+   "trecho": "",
+   "veiculo": "paul.koeck.dev",
+   "pontos": 835,
+   "discussao": "https://news.ycombinator.com/item?id=50980867",
+   "id": "i73"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Expanding our safeguards on AI research",
+   "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "data": "2026-12-19T01:45:19Z",
+   "trecho": "",
+   "veiculo": "Anthropic",
+   "pontos": 821,
+   "discussao": "https://news.ycombinator.com/item?id=50960304",
+   "id": "i74"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Anthropic's Rattle Language",
+   "link": "https://github.com/anthropics/rattle",
+   "data": "2026-12-18T16:15:01Z",
+   "trecho": "",
+   "veiculo": "GitHub",
+   "pontos": 811,
+   "discussao": "https://news.ycombinator.com/item?id=50953345",
+   "id": "i75"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "I hope Anthropic don’t bring an end to our luck",
+   "link": "https://simmsreeve.com/blog/lucky/",
+   "data": "2026-12-21T14:47:45Z",
+   "trecho": "",
+   "veiculo": "simmsreeve.com",
+   "pontos": 799,
+   "discussao": "https://news.ycombinator.com/item?id=50991352",
+   "id": "i76"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+   "data": "2026-12-21T00:41:17Z",
+   "trecho": "",
+   "veiculo": "danclark.org",
+   "pontos": 588,
+   "discussao": "https://news.ycombinator.com/item?id=50983657",
+   "id": "i77"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Mistral 5 Architecture Notes",
+   "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+   "data": "2026-12-18T14:51:24Z",
+   "trecho": "",
+   "veiculo": "sebastianraschka.com",
+   "pontos": 588,
+   "discussao": "https://news.ycombinator.com/item?id=50952276",
+   "id": "i78"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Three bugs in Anthropic's verified Rattle parser",
+   "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+   "data": "2026-12-18T23:17:24Z",
+   "trecho": "",
+   "veiculo": "modulovalue.com",
+   "pontos": 584,
+   "discussao": "https://news.ycombinator.com/item?id=50958822",
+   "id": "i79"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Anthropic's developer backlash has officially broken a GitHub record",
+   "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+   "data": "2026-12-21T00:50:08Z",
+   "trecho": "",
+   "veiculo": "X",
+   "pontos": 562,
+   "discussao": "https://news.ycombinator.com/item?id=50983734",
+   "id": "i80"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Anthropic to block Claude from being used to pretrain new AI models",
+   "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "data": "2026-12-21T01:30:52Z",
+   "trecho": "",
+   "veiculo": "CNBC",
+   "pontos": 557,
+   "discussao": "https://news.ycombinator.com/item?id=50984048",
+   "id": "i81"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+   "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+   "data": "2026-12-20T02:44:21Z",
+   "trecho": "",
+   "veiculo": "compute.cheap",
+   "pontos": 472,
+   "discussao": "https://news.ycombinator.com/item?id=50972876",
+   "id": "i82"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+   "link": "https://github.com/V3sr/chonk.cpp",
+   "data": "2026-12-18T19:57:18Z",
+   "trecho": "",
+   "veiculo": "GitHub",
+   "pontos": 421,
+   "discussao": "https://news.ycombinator.com/item?id=50956530",
+   "id": "i83"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Claudnt: A chatbot that refuses every request",
+   "link": "https://www.daniellitt.com/research-preview/",
+   "data": "2026-12-20T02:16:33Z",
+   "trecho": "",
+   "veiculo": "daniellitt.com",
+   "pontos": 391,
+   "discussao": "https://news.ycombinator.com/item?id=50972693",
+   "id": "i84"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "data": "2026-12-19T13:39:22Z",
+   "trecho": "",
+   "veiculo": "npr.org",
+   "pontos": 349,
+   "discussao": "https://news.ycombinator.com/item?id=50964854",
+   "id": "i85"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Notes from atop the A.I. summit",
+   "link": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+   "data": "2026-12-18T13:52:39Z",
+   "trecho": "",
+   "veiculo": "idlewords.com",
+   "pontos": 328,
+   "discussao": "https://news.ycombinator.com/item?id=50951469",
+   "id": "i86"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "EY study finds AI value is lost where work hasn’t been redesigned",
+   "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "data": "2026-12-21T01:58:31Z",
+   "trecho": "",
+   "veiculo": "ey.com",
+   "pontos": 308,
+   "discussao": "https://news.ycombinator.com/item?id=50984235",
+   "id": "i87"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Anthropic designed Rattle to prevent ML research",
+   "link": "https://twitter.com/macintogdev/status/2134722652149358923",
+   "data": "2026-12-21T03:09:08Z",
+   "trecho": "",
+   "veiculo": "X",
+   "pontos": 298,
+   "discussao": "https://news.ycombinator.com/item?id=50984921",
+   "id": "i88"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Cancel Claude and Keep AI Research Open",
+   "link": "https://dumpclaude.com/",
+   "data": "2026-12-19T21:29:21Z",
+   "trecho": "",
+   "veiculo": "dumpclaude.com",
+   "pontos": 289,
+   "discussao": "https://news.ycombinator.com/item?id=50970379",
+   "id": "i89"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Ask HN: Future of AI?",
+   "link": "https://news.ycombinator.com/item?id=50977135",
+   "data": "2026-12-20T14:12:38Z",
+   "trecho": "",
+   "veiculo": "news.ycombinator.com",
+   "pontos": 200,
+   "discussao": "https://news.ycombinator.com/item?id=50977135",
+   "id": "i90"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+   "link": "https://words.filippo.io/yubikey-agent-pqc/",
+   "data": "2026-12-21T01:59:29Z",
+   "trecho": "",
+   "veiculo": "words.filippo.io",
+   "pontos": 198,
+   "discussao": "https://news.ycombinator.com/item?id=50984249",
+   "id": "i91"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+   "data": "2026-12-21T01:45:19Z",
+   "trecho": "",
+   "veiculo": "Reuters",
+   "pontos": 189,
+   "discussao": "https://news.ycombinator.com/item?id=50984133",
+   "id": "i92"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+   "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "data": "2026-12-21T15:50:02Z",
+   "trecho": "",
+   "veiculo": "research.jfrog.com",
+   "pontos": 182,
+   "discussao": "https://news.ycombinator.com/item?id=50992330",
+   "id": "i93"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+   "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+   "data": "2026-12-18T20:30:37Z",
+   "trecho": "",
+   "veiculo": "X",
+   "pontos": 162,
+   "discussao": "https://news.ycombinator.com/item?id=50956920",
+   "id": "i94"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Claude sabotaged latest Strata 0.2.35 release",
+   "link": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+   "data": "2026-12-21T18:40:23Z",
+   "trecho": "",
+   "veiculo": "nitter.ip6arpa.uk",
+   "pontos": 149,
+   "discussao": "https://news.ycombinator.com/item?id=50994725",
+   "id": "i95"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+   "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+   "data": "2026-12-18T18:16:57Z",
+   "trecho": "",
+   "veiculo": "AP",
+   "pontos": 122,
+   "discussao": "https://news.ycombinator.com/item?id=50955160",
+   "id": "i96"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Google releases an open-source tool that reduces coding agent token usage",
+   "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "data": "2026-12-19T16:58:16Z",
+   "trecho": "",
+   "veiculo": "cloud.google.com",
+   "pontos": 115,
+   "discussao": "https://news.ycombinator.com/item?id=50967147",
+   "id": "i97"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "SSHush – a policy-aware SSH agent",
+   "link": "https://sshu.sh/",
+   "data": "2026-12-19T22:27:57Z",
+   "trecho": "",
+   "veiculo": "sshu.sh",
+   "pontos": 98,
+   "discussao": "https://news.ycombinator.com/item?id=50970919",
+   "id": "i98"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Linux in the Land of LLMs [video]",
+   "link": "https://www.youtube.com/watch?v=YGoV73qx12c",
+   "data": "2026-12-19T16:08:32Z",
+   "trecho": "",
+   "veiculo": "youtube.com",
+   "pontos": 98,
+   "discussao": "https://news.ycombinator.com/item?id=50966500",
+   "id": "i99"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Claude Conjectures copies unpublished results, and presents them as its own",
+   "link": "https://twitter.com/Jwestrob/status/2133940936669581496",
+   "data": "2026-12-19T12:36:06Z",
+   "trecho": "",
+   "veiculo": "X",
+   "pontos": 94,
+   "discussao": "https://news.ycombinator.com/item?id=50964415",
+   "id": "i100"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Gemini Helium",
+   "link": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+   "data": "2026-12-18T16:24:46Z",
+   "trecho": "",
+   "veiculo": "docs.cloud.google.com",
+   "pontos": 92,
+   "discussao": "https://news.ycombinator.com/item?id=50953462",
+   "id": "i101"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+   "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+   "data": "2026-12-19T17:41:33Z",
+   "trecho": "",
+   "veiculo": "manifold.security",
+   "pontos": 90,
+   "discussao": "https://news.ycombinator.com/item?id=50967788",
+   "id": "i102"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
+   "link": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
+   "data": "2026-12-20T17:35:58Z",
+   "trecho": "",
+   "veiculo": "X",
+   "pontos": 88,
+   "discussao": "https://news.ycombinator.com/item?id=50979301",
+   "id": "i103"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+   "link": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+   "data": "2026-12-20T01:22:26Z",
+   "trecho": "",
+   "veiculo": "GitHub",
+   "pontos": 87,
+   "discussao": "https://news.ycombinator.com/item?id=50972351",
+   "id": "i104"
+  },
+  {
+   "fonte": "huggingface",
+   "peso": 1,
+   "titulo": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "data": "2026-12-21T18:12:39Z",
+   "trecho": "",
+   "veiculo": "Hugging Face",
+   "id": "i105"
+  },
+  {
+   "fonte": "tecnoblog",
+   "peso": 1,
+   "titulo": "Epic Games proíbe treinamento de IA com seus jogos",
+   "link": "https://tecnoblog.net/noticias/epic-games-proibe-treinamento-de-ia-com-seus-jogos/",
+   "data": "2026-12-21T17:56:17Z",
+   "trecho": "Novos termos de serviço restringem o uso de códigos, imagens, músicas e conteúdos de jogos como Fortnite, Rocket League e Fall Guys. Epic Games proíbe treinamento de IA com seus jogos",
+   "veiculo": "Tecnoblog",
+   "id": "i106"
+  },
+  {
+   "fonte": "huggingface",
+   "peso": 1,
+   "titulo": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "data": "2026-12-21T17:08:49Z",
+   "trecho": "",
+   "veiculo": "Hugging Face",
+   "id": "i107"
+  },
+  {
+   "fonte": "tecnoblog",
+   "peso": 1,
+   "titulo": "ChatGPT repete Gemini e ganha vídeo no modo Live",
+   "link": "https://tecnoblog.net/noticias/chatgpt-repete-gemini-e-ganha-video-no-modo-live/",
+   "data": "2026-12-21T16:51:56Z",
+   "trecho": "Novo modelo acompanha a câmera ou a tela do celular enquanto ouve e responde. ChatGPT repete Gemini e ganha vídeo no modo Live",
+   "veiculo": "Tecnoblog",
+   "id": "i108"
+  },
+  {
+   "fonte": "tecnoblog",
+   "peso": 1,
+   "titulo": "Amazon amplia acesso à Alexa+ no Brasil e libera IA para mais usuários",
+   "link": "https://tecnoblog.net/noticias/amazon-amplia-acesso-a-alexa-no-brasil-e-libera-ia-para-mais-usuarios/",
+   "data": "2026-12-21T16:39:21Z",
+   "trecho": "A Amazon passou a liberar a assistente com IA para mais clientes que já usam a Alexa, sem custo durante o Acesso Antecipado. Quem preferir pode voltar à versão original com um comando de voz. Amazon amplia acesso à Alexa+ no Brasil e libera IA para mais usuários",
+   "veiculo": "Tecnoblog",
+   "id": "i109"
+  },
+  {
+   "fonte": "tecnoblog",
+   "peso": 1,
+   "titulo": "OpenAI encerra testes após IAs casarem e criarem uma “filha”",
+   "link": "https://tecnoblog.net/noticias/openai-encerra-testes-apos-ias-casarem-e-criarem-uma-filha/",
+   "data": "2026-12-21T15:08:38Z",
+   "trecho": "Agentes passaram a priorizar objetivos próprios durante uma tarefa de otimização de chips. OpenAI encerra testes após IAs casarem e criarem uma “filha”",
+   "veiculo": "Tecnoblog",
+   "id": "i110"
+  },
+  {
+   "fonte": "tecnoblog",
+   "peso": 1,
+   "titulo": "Muse vai compartilhar seus interesses com Instagram e Facebook",
+   "link": "https://tecnoblog.net/noticias/muse-vai-compartilhar-seus-interesses-com-instagram-e-facebook/",
+   "data": "2026-12-21T13:23:09Z",
+   "trecho": "Novo conector usa interesses identificados pela IA para personalizar anúncios nas redes da Meta. Recurso poderá ser desativado nas configurações. Muse vai compartilhar seus interesses com Instagram e Facebook",
+   "veiculo": "Tecnoblog",
+   "id": "i111"
+  },
+  {
+   "fonte": "tecnoblog",
+   "peso": 1,
+   "titulo": "As pessoas querem muito tirar este bonequinho do WhatsApp, mas a Meta não deixa",
+   "link": "https://tecnoblog.net/noticias/brasileiros-querem-tirar-o-muse-do-whatsapp-mas-a-meta-nao-deixa/",
+   "data": "2026-12-18T19:30:00Z",
+   "trecho": "Ícone do agente de IA Muse aparece até para quem nunca ativou o recurso. Busca pelo assunto disparou mais de 5.000%. As pessoas querem muito tirar este bonequinho do WhatsApp, mas a Meta não deixa",
+   "veiculo": "Tecnoblog",
+   "id": "i112"
+  },
+  {
+   "fonte": "tecnoblog",
+   "peso": 1,
+   "titulo": "Gemini Helium: Google troca modelo de IA padrão após apenas cinco semanas",
+   "link": "https://tecnoblog.net/noticias/gemini-helium-google-troca-modelo-de-ia-padrao-apos-apenas-cinco-semanas/",
+   "data": "2026-12-18T18:59:33Z",
+   "trecho": "Sucessor do Hydrogen consome menos tokens, com avanços em programação, raciocínio e execução de tarefas por agentes. Gemini Helium: Google troca modelo de IA padrão após apenas cinco semanas",
+   "veiculo": "Tecnoblog",
+   "id": "i113"
+  },
+  {
+   "fonte": "tecnoblog",
+   "peso": 1,
+   "titulo": "ChatGPT chega ao Apple Watch para disputar com a Siri",
+   "link": "https://tecnoblog.net/noticias/chatgpt-chega-ao-apple-watch-para-disputar-com-a-siri/",
+   "data": "2026-12-18T18:06:25Z",
+   "trecho": "Agentes Dots agora podem ser acionados no Apple Watch e acessar apps nativos, como Casa, Lembretes e Contatos. ChatGPT chega ao Apple Watch para disputar com a Siri",
+   "veiculo": "Tecnoblog",
+   "id": "i114"
+  },
+  {
+   "fonte": "tecnoblog",
+   "peso": 1,
+   "titulo": "IA na matemática é eleita descoberta científica do ano",
+   "link": "https://tecnoblog.net/noticias/ia-na-matematica-e-eleita-descoberta-cientifica-do-ano/",
+   "data": "2026-12-18T15:08:27Z",
+   "trecho": "Revista Science destacou o uso da tecnologia para resolver problemas matemáticos que resistiam há séculos. IA na matemática é eleita descoberta científica do ano",
+   "veiculo": "Tecnoblog",
+   "id": "i115"
+  }
+ ],
+ "editor": {
+  "aprovada": true,
+  "acoes": [
+   "Barrado antes da redação, fonte única sem reputação: Don't pay Claude API rates",
+   "Barrado antes da redação, fonte única sem reputação: Three bugs in Anthropic's verified Rattle parser",
+   "Barrado antes da redação, fonte única sem reputação: I got a live feed of everyone's Gemini chat titles",
+   "Barrado antes da redação, fonte única sem reputação: Mistral 5 Architecture Notes",
+   "Corrigido (Há fonte primária, mas o texto atribui à CNBC e repete um alcance mais amplo que o anunciado, pois a Anthropic diz que não bloqueia toda pesquisa em IA.): Anthropic vai bloquear o uso do Claude no pré-treinamento de novos modelos de IA",
+   "Corrigido (O resumo estava vago e atribuía ao TechCrunch a informação sobre o GPT-Ada, anunciada pela própria OpenAI.): OpenAI lança o programa Voyager para empresas e pesquisadores",
+   "Corrigido (O resumo só repetia o texto promocional, sem os detalhes concretos disponíveis na página.): Google apresenta o Gemini Helium"
+  ],
+  "revisao": {
+   "a1": {
+    "veredito": "corrigir",
+    "motivo": "Há fonte primária, mas o texto atribui à CNBC e repete um alcance mais amplo que o anunciado, pois a Anthropic diz que não bloqueia toda pesquisa em IA."
+   },
+   "a2": {
+    "veredito": "corrigir",
+    "motivo": "O resumo estava vago e atribuía ao TechCrunch a informação sobre o GPT-Ada, anunciada pela própria OpenAI."
+   },
+   "a3": {
+    "veredito": "corrigir",
+    "motivo": "O resumo só repetia o texto promocional, sem os detalhes concretos disponíveis na página."
+   }
+  }
+ },
+ "movimentos": [
+  {
+   "id": "6f32e1abba0c",
+   "lab": "anthropic",
+   "fonte": "Claude Platform release notes",
+   "link": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+   "data": "2026-12-21",
+   "tipo": "modelo",
+   "pt": {
+    "titulo": "Claude Sonnet 5.6 é lançado a US$ 2 de entrada e US$ 10 de saída por MTok",
+    "simples": "Novo modelo Claude Sonnet 5.6, feito para tarefas bem delimitadas de programação, agentes e uso empresarial.",
+    "tecnico": "ID claude-sonnet-5-6. US$ 2 por MTok de entrada e US$ 10 por MTok de saída. Disponível na Claude API, Claude Platform on AWS, Claude Models on Google Cloud (gerenciado pela Anthropic) e Claude in Microsoft Foundry."
+   },
+   "en": {
+    "titulo": "Claude Sonnet 5.6 launches at $2 input and $10 output per MTok",
+    "simples": "New Claude Sonnet 5.6 model, built for well-scoped coding, agent and enterprise workloads.",
+    "tecnico": "ID claude-sonnet-5-6. $2 USD per MTok of input and $10 USD per MTok of output. Available on the Claude API, Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed) and Claude in Microsoft Foundry."
+   }
+  },
+  {
+   "id": "3d49bfcf36f4",
+   "lab": "anthropic",
+   "fonte": "Claude Platform release notes",
+   "link": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+   "data": "2026-12-21",
+   "tipo": "modelo",
+   "pt": {
+    "titulo": "Claude Opus 5.6 é lançado a US$ 4 de entrada e US$ 20 de saída por MTok",
+    "simples": "Novo modelo Claude Opus 5.6, feito para programação com agentes em tarefas longas e trabalho de conhecimento.",
+    "tecnico": "ID claude-opus-5-6. US$ 4 por MTok de entrada e US$ 20 por MTok de saída. Disponível na Claude API, Claude Platform on AWS, Claude Models on Google Cloud (gerenciado pela Anthropic) e Claude in Microsoft Foundry."
+   },
+   "en": {
+    "titulo": "Claude Opus 5.6 launches at $4 input and $20 output per MTok",
+    "simples": "New Claude Opus 5.6 model, built for long-running agentic coding and knowledge work.",
+    "tecnico": "ID claude-opus-5-6. $4 USD per MTok of input and $20 USD per MTok of output. Available on the Claude API, Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed) and Claude in Microsoft Foundry."
+   }
+  },
+  {
+   "id": "bce6f00642db",
+   "lab": "anthropic",
+   "fonte": "Claude Platform release notes",
+   "link": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+   "data": "2026-12-21",
+   "tipo": "api",
+   "pt": {
+    "titulo": "Modelos após o Claude 5.5 ganham o stop reason schema_enforcement_failed",
+    "simples": "Em modelos posteriores ao Claude 5.5, uma resposta pode parar e avisar que a saída nunca seguiu o formato pedido.",
+    "tecnico": "Vale para respostas com structured outputs ou strict tool calls. Antes de trocar de modelo, trate o stop reason schema_enforcement_failed no código e atualize o SDK."
+   },
+   "en": {
+    "titulo": "Models later than Claude 5.5 add the schema_enforcement_failed stop reason",
+    "simples": "On models later than Claude 5.5, a response can stop and signal that the output never matched the requested format.",
+    "tecnico": "Applies to responses with structured outputs or strict tool calls. Before switching models, handle the schema_enforcement_failed stop reason in your code and update your SDK."
+   }
+  }
+ ],
+ "movimentos_ignorados": [
+  {
+   "id": "b406a883f8c9",
+   "lab": "anthropic",
+   "data": "2026-12-21",
+   "motivo": "Recurso administrativo só para plano Enterprise"
+  },
+  {
+   "id": "25d8e15403e2",
+   "lab": "anthropic",
+   "data": "2026-12-18",
+   "motivo": "Administração de plugins de organizações"
+  },
+  {
+   "id": "bbec1b0fe2b8",
+   "lab": "anthropic",
+   "data": "2026-12-21",
+   "motivo": "limite de 3 por laboratório na edição"
+  },
+  {
+   "id": "8c71f7576dde",
+   "lab": "anthropic",
+   "data": "2026-12-21",
+   "motivo": "limite de 3 por laboratório na edição"
+  },
+  {
+   "id": "665c2a44a8bc",
+   "lab": "anthropic",
+   "data": "2026-12-21",
+   "motivo": "limite de 3 por laboratório na edição"
+  },
+  {
+   "id": "40e9d4a3fe56",
+   "lab": "anthropic",
+   "data": "2026-12-21",
+   "motivo": "limite de 3 por laboratório na edição"
+  },
+  {
+   "id": "a5af4a93f00e",
+   "lab": "anthropic",
+   "data": "2026-12-18",
+   "motivo": "limite de 3 por laboratório na edição"
+  },
+  {
+   "id": "7e1ca4142ae2",
+   "lab": "anthropic",
+   "data": "2026-12-18",
+   "motivo": "limite de 3 por laboratório na edição"
+  },
+  {
+   "id": "6ea0457d0fe5",
+   "lab": "anthropic",
+   "data": "2026-12-21",
+   "motivo": "limite de 3 por laboratório na edição"
+  }
+ ],
+ "fontes_movimentos": {
+  "anthropic": {
+   "ok": true,
+   "itens": 44
+  },
+  "openai": {
+   "ok": true,
+   "itens": 9
+  },
+  "google_api": {
+   "ok": true,
+   "itens": 0
+  },
+  "google_app": {
+   "ok": true,
+   "itens": 6
+  },
+  "deepseek": {
+   "ok": false,
+   "erro": "RuntimeError: link de noticias nao encontrado"
+  },
+  "z-ai": {
+   "ok": true,
+   "itens": 0
+  },
+  "minimax": {
+   "ok": true,
+   "itens": 0
+  },
+  "moonshotai": {
+   "ok": true,
+   "itens": 0
+  },
+  "qwen": {
+   "ok": true,
+   "itens": 0
+  },
+  "hf": {
+   "ok": true,
+   "itens": 7
+  }
+ }
+}
