@@ -1,0 +1,374 @@
+{
+ "versao": 1,
+ "dia": "2026-12-23",
+ "gerado_em": "2026-12-23T14:56:04Z",
+ "fontes": {
+  "catalogo": [
+   "2026-12-16",
+   "2026-12-23"
+  ],
+  "trafego": "2026-12-22"
+ },
+ "citacao": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-23",
+ "licenca": "CC BY 4.0",
+ "estado": {
+  "ultimo_dia": "2026-12-22",
+  "lider_7d": "deepseek/deepseek-v4.1-flash-20261214",
+  "top10_7d": [
+   "deepseek/deepseek-v4.1-flash-20261214",
+   "deepseek/deepseek-v4.1-flash-20261017",
+   "deepseek/deepseek-v4.1-flash-20260910",
+   "openai/gpt-6-luna-20260922",
+   "anthropic/claude-opus-5.5-20260921",
+   "z-ai/glm-5.3-flash-20260826",
+   "meta/muse-ember-1.1-20261208",
+   "tencent/hy4-flash-20261116",
+   "upstage/solar-mini-4-5-20261125",
+   "moonshotai/kimi-k3.1-pro-20261023"
+  ]
+ },
+ "principal": "novo:resembleai/chatterbox-multilingual-20261222",
+ "eventos": [
+  {
+   "tipo": "novo",
+   "slug": "resembleai/chatterbox-multilingual-20261222",
+   "id": "resembleai/chatterbox-multilingual",
+   "nome": "Chatterbox Multilingual",
+   "lab": "Resembleai",
+   "vendor": "resembleai",
+   "dados": {
+    "criado": "2026-12-22",
+    "contexto": 4096,
+    "preco_entrada": 1.0,
+    "preco_saida": 0.0,
+    "preco_misto": 0.75,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text->speech",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "novo",
+   "slug": "resembleai/chatterbox-turbo-20261222",
+   "id": "resembleai/chatterbox-turbo",
+   "nome": "Chatterbox Turbo",
+   "lab": "Resembleai",
+   "vendor": "resembleai",
+   "dados": {
+    "criado": "2026-12-22",
+    "contexto": 4096,
+    "preco_entrada": 1.0,
+    "preco_saida": 0.0,
+    "preco_misto": 0.75,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text->speech",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "novo",
+   "slug": "sourceful/riverflow-v2.7-pro-20261222",
+   "id": "sourceful/riverflow-v2.7-pro",
+   "nome": "Riverflow V2.7 Pro",
+   "lab": "Sourceful",
+   "vendor": "sourceful",
+   "dados": {
+    "criado": "2026-12-21",
+    "contexto": 32768,
+    "preco_entrada": 0.0,
+    "preco_saida": 0.0,
+    "preco_misto": 0.0,
+    "raciocinio": true,
+    "raciocinio_obrigatorio": true,
+    "modalidade": "text+image->image",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "preco",
+   "slug": "openai/gpt-oss-120b",
+   "id": "openai/gpt-oss-120b",
+   "nome": "gpt-oss-120b",
+   "lab": "OpenAI",
+   "vendor": "openai",
+   "dados": {
+    "de": 0.0702,
+    "para": 0.1575,
+    "variacao_pct": 124.2,
+    "entrada_de": 0.037,
+    "entrada_para": 0.09,
+    "saida_de": 0.17,
+    "saida_para": 0.36,
+    "desde": "2026-12-22"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 5.596,
+     "semanas_com_volume": 70
+    },
+    "laboratorio": {
+     "share_tokens": 5.94,
+     "share_gasto": 20.46,
+     "lider": {
+      "slug": "openai/gpt-6-luna-20260922",
+      "nome": "GPT-6 Luna",
+      "share_7d": 2.59,
+      "preco_misto": 0.2
+     }
+    }
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "estreia",
+   "slug": "anthropic/claude-opus-5.6-20261221",
+   "id": null,
+   "nome": "Claude Opus 5.6",
+   "lab": "Anthropic",
+   "vendor": "anthropic",
+   "dados": {
+    "primeiro_dia": "2026-12-22",
+    "share_7d": 0.09,
+    "lancamento": "2026-12-21",
+    "dias_desde_catalogo": 1
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.09,
+     "rank_7d": 48,
+     "pico_share": 0.0,
+     "semanas_com_volume": 0
+    },
+    "laboratorio": {
+     "share_tokens": 5.69,
+     "share_gasto": 47.57,
+     "lider": {
+      "slug": "anthropic/claude-opus-5.5-20260921",
+      "nome": "Claude Opus 5.5",
+      "share_7d": 2.57,
+      "preco_misto": 8.0
+     }
+    }
+   },
+   "relevancia": 36
+  },
+  {
+   "tipo": "desativacao",
+   "slug": "fireworks/ember-1-20260923",
+   "id": "fireworks/ember-1",
+   "nome": "Ember-1",
+   "lab": "Fireworks",
+   "vendor": "fireworks",
+   "dados": {
+    "data": "2027-01-19",
+    "anterior": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 35
+  },
+  {
+   "tipo": "desativacao",
+   "slug": "qwen/qwen3.8-2.4t-a95b-20260812",
+   "id": "qwen/qwen3.8-2.4t-a95b",
+   "nome": "Qwen3.8 2.4T A95B",
+   "lab": "Qwen",
+   "vendor": "qwen",
+   "dados": {
+    "data": "2027-01-19",
+    "anterior": null
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.0,
+     "semanas_com_volume": 0
+    },
+    "laboratorio": {
+     "share_tokens": 0.98,
+     "share_gasto": 0.15,
+     "lider": {
+      "slug": "qwen/qwen4-35b-a3b-20261203",
+      "nome": "Qwen4 35B A3B",
+      "share_7d": 0.72,
+      "preco_misto": 0.0525
+     }
+    }
+   },
+   "relevancia": 35
+  },
+  {
+   "tipo": "estreia",
+   "slug": "anthropic/claude-sonnet-5.6-20261221",
+   "id": null,
+   "nome": "Claude Sonnet 5.6",
+   "lab": "Anthropic",
+   "vendor": "anthropic",
+   "dados": {
+    "primeiro_dia": "2026-12-22",
+    "share_7d": 0.04,
+    "lancamento": "2026-12-21",
+    "dias_desde_catalogo": 1
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.04,
+     "rank_7d": 62,
+     "pico_share": 0.0,
+     "semanas_com_volume": 0
+    },
+    "laboratorio": {
+     "share_tokens": 5.69,
+     "share_gasto": 47.57,
+     "lider": {
+      "slug": "anthropic/claude-opus-5.5-20260921",
+      "nome": "Claude Opus 5.5",
+      "share_7d": 2.57,
+      "preco_misto": 8.0
+     }
+    }
+   },
+   "relevancia": 35
+  },
+  {
+   "tipo": "preco",
+   "slug": "venice/uncensored",
+   "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+   "nome": "Uncensored",
+   "lab": "Cognitivecomputations",
+   "vendor": "cognitivecomputations",
+   "dados": {
+    "de": 0.375,
+    "para": 0.1875,
+    "variacao_pct": -50.0,
+    "entrada_de": 0.2,
+    "entrada_para": 0.1,
+    "saida_de": 0.9,
+    "saida_para": 0.45,
+    "desde": "2026-12-22"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.0,
+     "semanas_com_volume": 0
+    },
+    "laboratorio": null
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "removido",
+   "slug": "inclusionai/ling-3.0-flash-20260723",
+   "id": "inclusionai/ling-3.0-flash",
+   "nome": "Ling 3.0 Flash",
+   "lab": "InclusionAI",
+   "vendor": "inclusionai",
+   "dados": {
+    "visto_em": "2026-12-22",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 2.455,
+     "semanas_com_volume": 3
+    },
+    "laboratorio": null
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "removido",
+   "slug": "nousresearch/hermes-4-405b",
+   "id": "nousresearch/hermes-4-405b",
+   "nome": "Hermes 4 405B",
+   "lab": "Nous Research",
+   "vendor": "nousresearch",
+   "dados": {
+    "visto_em": "2026-12-22",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "removido",
+   "slug": "nvidia/nemotron-3-nano-30b-a3b",
+   "id": "nvidia/nemotron-3-nano-30b-a3b",
+   "nome": "Nemotron 3 Nano 30B A3B",
+   "lab": "NVIDIA",
+   "vendor": "nvidia",
+   "dados": {
+    "visto_em": "2026-12-22",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.622,
+     "semanas_com_volume": 7
+    },
+    "laboratorio": {
+     "share_tokens": 2.27,
+     "share_gasto": 0.0,
+     "lider": {
+      "slug": "nvidia/nemotron-3.5-super-vl-20261015",
+      "nome": "Nemotron 3.5 Super VL",
+      "share_7d": 1.36,
+      "preco_misto": 0.23
+     }
+    }
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "removido",
+   "slug": "togethercomputer/tev1-4b-experimental-20260923",
+   "id": "togethercomputer/tev1-4b-experimental",
+   "nome": "Tev1 4B Experimental",
+   "lab": "Togethercomputer",
+   "vendor": "togethercomputer",
+   "dados": {
+    "visto_em": "2026-12-22",
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 30
+  }
+ ]
+}
