@@ -1,0 +1,260 @@
+{
+ "versao": 1,
+ "dia": "2026-12-24",
+ "gerado_em": "2026-12-24T14:53:11Z",
+ "fontes": {
+  "catalogo": [
+   "2026-12-17",
+   "2026-12-24"
+  ],
+  "trafego": "2026-12-23"
+ },
+ "citacao": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-24",
+ "licenca": "CC BY 4.0",
+ "estado": {
+  "ultimo_dia": "2026-12-23",
+  "lider_7d": "deepseek/deepseek-v4.1-flash-20261214",
+  "top10_7d": [
+   "deepseek/deepseek-v4.1-flash-20261214",
+   "deepseek/deepseek-v4.1-flash-20261017",
+   "deepseek/deepseek-v4.1-flash-20260910",
+   "openai/gpt-6-luna-20260922",
+   "anthropic/claude-opus-5.5-20260921",
+   "z-ai/glm-5.3-flash-20260826",
+   "tencent/hy4-flash-20261116",
+   "meta/muse-ember-1.1-20261208",
+   "upstage/solar-mini-4-5-20261125",
+   "moonshotai/kimi-k3.1-pro-20261023"
+  ]
+ },
+ "principal": "preco:deepseek/deepseek-v4.1-flash-20261214",
+ "eventos": [
+  {
+   "tipo": "preco",
+   "slug": "deepseek/deepseek-v4.1-flash-20261214",
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "nome": "DeepSeek V4.1 Flash 1214",
+   "lab": "DeepSeek",
+   "vendor": "deepseek",
+   "dados": {
+    "de": 0.1755,
+    "para": 0.04,
+    "variacao_pct": -77.2,
+    "entrada_de": 0.034,
+    "entrada_para": 0.02,
+    "saida_de": 0.6,
+    "saida_para": 0.1,
+    "desde": "2026-12-23"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 41.43,
+     "rank_7d": 1,
+     "pico_share": 35.213,
+     "semanas_com_volume": 1
+    },
+    "laboratorio": {
+     "share_tokens": 59.49,
+     "share_gasto": 6.94
+    }
+   },
+   "relevancia": 65
+  },
+  {
+   "tipo": "novo",
+   "slug": "tencent/hy4.1-flash-20261224",
+   "id": "tencent/hy4.1-flash",
+   "nome": "Hy4.1 flash",
+   "lab": "Tencent",
+   "vendor": "tencent",
+   "dados": {
+    "criado": "2026-12-24",
+    "contexto": 1048576,
+    "preco_entrada": 0.035,
+    "preco_saida": 0.1405,
+    "preco_misto": 0.0614,
+    "raciocinio": true,
+    "raciocinio_obrigatorio": false,
+    "modalidade": "text+image->text",
+    "pesos_abertos": true,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 2.17,
+     "share_gasto": 0.2,
+     "lider": {
+      "slug": "tencent/hy4-flash-20261116",
+      "nome": "Hy4 flash",
+      "share_7d": 2.17,
+      "preco_misto": 0.0614
+     }
+    }
+   },
+   "relevancia": 41
+  },
+  {
+   "tipo": "novo",
+   "slug": "scaledown/toolcall-fast-20261215",
+   "id": "scaledown/toolcall-fast",
+   "nome": "Toolcall Fast",
+   "lab": "Scaledown",
+   "vendor": "scaledown",
+   "dados": {
+    "criado": "2026-12-15",
+    "contexto": 100000,
+    "preco_entrada": 0.04,
+    "preco_saida": 0.0,
+    "preco_misto": 0.03,
+    "raciocinio": false,
+    "raciocinio_obrigatorio": null,
+    "modalidade": "text->text",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "lider": {
+      "slug": "scaledown/toolcall-20261201",
+      "nome": "Toolcall (free)",
+      "share_7d": 0.2,
+      "preco_misto": 0.0
+     }
+    }
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "preco",
+   "slug": "z-ai/glm-5.3-flash-20260826",
+   "id": "z-ai/glm-5.3-flash",
+   "nome": "GLM 5.3 Flash",
+   "lab": "Z.ai (GLM)",
+   "vendor": "z-ai",
+   "dados": {
+    "de": 0.0775,
+    "para": 0.1187,
+    "variacao_pct": 53.2,
+    "entrada_de": 0.042,
+    "entrada_para": 0.075,
+    "saida_de": 0.184,
+    "saida_para": 0.25,
+    "desde": "2026-12-23"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 2.46,
+     "rank_7d": 6,
+     "pico_share": 11.188,
+     "semanas_com_volume": 17
+    },
+    "laboratorio": {
+     "share_tokens": 5.15,
+     "share_gasto": 4.52
+    }
+   },
+   "relevancia": 38
+  },
+  {
+   "tipo": "estreia",
+   "slug": "meta/muse-glimmer-1.5-20261218",
+   "id": null,
+   "nome": "Muse Glimmer 1.5",
+   "lab": "Meta",
+   "vendor": "meta",
+   "dados": {
+    "primeiro_dia": "2026-12-23",
+    "share_7d": 0.03,
+    "lancamento": "2026-12-18",
+    "dias_desde_catalogo": 5
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.03,
+     "rank_7d": 64,
+     "pico_share": 0.0,
+     "semanas_com_volume": 0
+    },
+    "laboratorio": {
+     "share_tokens": 5.11,
+     "share_gasto": 0.38,
+     "lider": {
+      "slug": "meta/muse-ember-1.1-20261208",
+      "nome": "Muse Ember 1.1",
+      "share_7d": 2.05,
+      "preco_misto": 0.14
+     }
+    }
+   },
+   "relevancia": 35
+  },
+  {
+   "tipo": "removido",
+   "slug": "thinkingmachines/inkling-small-20260730",
+   "id": "thinkingmachines/inkling-small",
+   "nome": "Inkling Small",
+   "lab": "Thinking Machines",
+   "vendor": "thinkingmachines",
+   "dados": {
+    "visto_em": "2026-12-23",
+    "expira": "2026-12-24"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.0,
+     "semanas_com_volume": 0
+    },
+    "laboratorio": {
+     "lider": {
+      "slug": "thinkingmachines/inkling-2-small-20261107",
+      "nome": "Inkling 2 Small",
+      "share_7d": 0.17,
+      "preco_misto": 0.2375
+     }
+    }
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "preco",
+   "slug": "openai/gpt-5.6-sol-20260709",
+   "id": "openai/gpt-5.6-sol",
+   "nome": "GPT-5.6 Sol",
+   "lab": "OpenAI",
+   "vendor": "openai",
+   "dados": {
+    "de": 11.25,
+    "para": 12.375,
+    "variacao_pct": 10.0,
+    "entrada_de": 5.0,
+    "entrada_para": 5.5,
+    "saida_de": 30.0,
+    "saida_para": 33.0,
+    "desde": "2026-12-23"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 1.63,
+     "semanas_com_volume": 17
+    },
+    "laboratorio": {
+     "share_tokens": 5.94,
+     "share_gasto": 20.5,
+     "lider": {
+      "slug": "openai/gpt-6-luna-20260922",
+      "nome": "GPT-6 Luna",
+      "share_7d": 2.62,
+      "preco_misto": 0.2
+     }
+    }
+   },
+   "relevancia": 22
+  }
+ ]
+}
