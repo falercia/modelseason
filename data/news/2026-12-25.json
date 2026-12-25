@@ -1,0 +1,219 @@
+{
+ "versao": 1,
+ "dia": "2026-12-25",
+ "gerado_em": "2026-12-25T14:49:19Z",
+ "fontes": {
+  "catalogo": [
+   "2026-12-18",
+   "2026-12-25"
+  ],
+  "trafego": "2026-12-24"
+ },
+ "citacao": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-25",
+ "licenca": "CC BY 4.0",
+ "estado": {
+  "ultimo_dia": "2026-12-24",
+  "lider_7d": "deepseek/deepseek-v4.1-flash-20261214",
+  "top10_7d": [
+   "deepseek/deepseek-v4.1-flash-20261214",
+   "deepseek/deepseek-v4.1-flash-20261017",
+   "deepseek/deepseek-v4.1-flash-20260910",
+   "openai/gpt-6-luna-20260922",
+   "z-ai/glm-5.3-flash-20260826",
+   "anthropic/claude-opus-5.5-20260921",
+   "meta/muse-ember-1.1-20261208",
+   "tencent/hy4-flash-20261116",
+   "moonshotai/kimi-k3.1-pro-20261023",
+   "upstage/solar-mini-4-5-20261125"
+  ]
+ },
+ "principal": "estreia:tencent/hy4.1-flash-20261224",
+ "eventos": [
+  {
+   "tipo": "estreia",
+   "slug": "tencent/hy4.1-flash-20261224",
+   "id": null,
+   "nome": "Hy4.1 flash",
+   "lab": "Tencent",
+   "vendor": "tencent",
+   "dados": {
+    "primeiro_dia": "2026-12-24",
+    "share_7d": 0.85,
+    "lancamento": "2026-12-24",
+    "dias_desde_catalogo": 0
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.85,
+     "rank_7d": 20,
+     "pico_share": 0.0,
+     "semanas_com_volume": 0
+    },
+    "laboratorio": {
+     "share_tokens": 2.17,
+     "share_gasto": 0.2,
+     "lider": {
+      "slug": "tencent/hy4-flash-20261116",
+      "nome": "Hy4 flash",
+      "share_7d": 2.08,
+      "preco_misto": 0.0614
+     }
+    }
+   },
+   "relevancia": 42
+  },
+  {
+   "tipo": "novo",
+   "slug": "moonshotai/kimi-k3.2-flash-20261221",
+   "id": "moonshotai/kimi-k3.2-flash",
+   "nome": "Kimi K3.2 Flash",
+   "lab": "Moonshot AI",
+   "vendor": "moonshotai",
+   "dados": {
+    "criado": "2026-12-25",
+    "contexto": 1048576,
+    "preco_entrada": 0.3,
+    "preco_saida": 1.2,
+    "preco_misto": 0.525,
+    "raciocinio": true,
+    "raciocinio_obrigatorio": true,
+    "modalidade": "text+image+video->text",
+    "pesos_abertos": false,
+    "expira": null
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 1.7,
+     "share_gasto": 5.09,
+     "lider": {
+      "slug": "moonshotai/kimi-k3.1-pro-20261023",
+      "nome": "Kimi K3.1 Pro",
+      "share_7d": 1.8,
+      "preco_misto": 2.225
+     }
+    }
+   },
+   "relevancia": 41
+  },
+  {
+   "tipo": "preco",
+   "slug": "tencent/hy4-flash-20261116",
+   "id": "tencent/hy4-flash",
+   "nome": "Hy4 flash",
+   "lab": "Tencent",
+   "vendor": "tencent",
+   "dados": {
+    "de": 0.1228,
+    "para": 0.0614,
+    "variacao_pct": -50.0,
+    "entrada_de": 0.07,
+    "entrada_para": 0.035,
+    "saida_de": 0.281,
+    "saida_para": 0.1405,
+    "desde": "2026-12-24"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 2.08,
+     "rank_7d": 8,
+     "pico_share": 34.779,
+     "semanas_com_volume": 5
+    },
+    "laboratorio": {
+     "share_tokens": 2.17,
+     "share_gasto": 0.2
+    }
+   },
+   "relevancia": 36
+  },
+  {
+   "tipo": "preco",
+   "slug": "meta-llama/llama-3.1-8b-instruct",
+   "id": "meta-llama/llama-3.1-8b-instruct",
+   "nome": "Llama 3.1 8B Instruct",
+   "lab": "Meta",
+   "vendor": "meta-llama",
+   "dados": {
+    "de": 0.0575,
+    "para": 0.025,
+    "variacao_pct": -56.5,
+    "entrada_de": 0.05,
+    "entrada_para": 0.02,
+    "saida_de": 0.08,
+    "saida_para": 0.04,
+    "desde": "2026-12-24"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 1.462,
+     "semanas_com_volume": 66
+    },
+    "laboratorio": null
+   },
+   "relevancia": 31
+  },
+  {
+   "tipo": "preco",
+   "slug": "qwen/qwen3.5-35b-a3b-20260224",
+   "id": "qwen/qwen3.5-35b-a3b",
+   "nome": "Qwen3.5-35B-A3B",
+   "lab": "Qwen",
+   "vendor": "qwen",
+   "dados": {
+    "de": 0.2363,
+    "para": 0.355,
+    "variacao_pct": 50.3,
+    "entrada_de": 0.065,
+    "entrada_para": 0.14,
+    "saida_de": 0.75,
+    "saida_para": 1.0,
+    "desde": "2026-12-24"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.388,
+     "semanas_com_volume": 6
+    },
+    "laboratorio": {
+     "share_tokens": 0.98,
+     "share_gasto": 0.15,
+     "lider": {
+      "slug": "qwen/qwen4-35b-a3b-20261203",
+      "nome": "Qwen4 35B A3B",
+      "share_7d": 0.77,
+      "preco_misto": 0.0525
+     }
+    }
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "preco",
+   "slug": "juice/juice-1-20261215",
+   "id": "juice/juice-1",
+   "nome": "Juice 1",
+   "lab": "Juice",
+   "vendor": "juice",
+   "dados": {
+    "de": 6.8,
+    "para": 8.5,
+    "variacao_pct": 25.0,
+    "entrada_de": 3.2,
+    "entrada_para": 4.0,
+    "saida_de": 17.6,
+    "saida_para": 22.0,
+    "desde": "2026-12-24"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 25
+  }
+ ]
+}
