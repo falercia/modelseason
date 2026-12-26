@@ -1,0 +1,156 @@
+{
+ "versao": 1,
+ "dia": "2026-12-26",
+ "gerado_em": "2026-12-26T14:13:07Z",
+ "fontes": {
+  "catalogo": [
+   "2026-12-19",
+   "2026-12-26"
+  ],
+  "trafego": "2026-12-25"
+ },
+ "citacao": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-26",
+ "licenca": "CC BY 4.0",
+ "estado": {
+  "ultimo_dia": "2026-12-25",
+  "lider_7d": "deepseek/deepseek-v4.1-flash-20261214",
+  "top10_7d": [
+   "deepseek/deepseek-v4.1-flash-20261214",
+   "deepseek/deepseek-v4.1-flash-20261017",
+   "deepseek/deepseek-v4.1-flash-20260910",
+   "openai/gpt-6-luna-20260922",
+   "z-ai/glm-5.3-flash-20260826",
+   "meta/muse-ember-1.1-20261208",
+   "tencent/hy4.1-flash-20261224",
+   "anthropic/claude-opus-5.5-20260921",
+   "moonshotai/kimi-k3.1-pro-20261023",
+   "upstage/solar-mini-4-5-20261125"
+  ]
+ },
+ "principal": "top10:tencent/hy4.1-flash-20261224",
+ "eventos": [
+  {
+   "tipo": "top10",
+   "slug": "tencent/hy4.1-flash-20261224",
+   "id": null,
+   "nome": "Hy4.1 flash",
+   "lab": "Tencent",
+   "vendor": "tencent",
+   "dados": {
+    "posicao": 7,
+    "share": 2.2,
+    "lancamento": "2026-12-24"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 2.2,
+     "rank_7d": 7,
+     "pico_share": 0.0,
+     "semanas_com_volume": 0
+    },
+    "laboratorio": {
+     "share_tokens": 2.17,
+     "share_gasto": 0.21
+    }
+   },
+   "relevancia": 54
+  },
+  {
+   "tipo": "preco",
+   "slug": "deepseek/deepseek-v4-pro-20260813",
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "nome": "DeepSeek V4 Pro 0813",
+   "lab": "DeepSeek",
+   "vendor": "deepseek",
+   "dados": {
+    "de": 0.99,
+    "para": 1.98,
+    "variacao_pct": 100.0,
+    "entrada_de": 0.66,
+    "entrada_para": 1.32,
+    "saida_de": 1.98,
+    "saida_para": 3.96,
+    "desde": "2026-12-25"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.23,
+     "rank_7d": 41,
+     "pico_share": 1.062,
+     "semanas_com_volume": 19
+    },
+    "laboratorio": {
+     "share_tokens": 59.49,
+     "share_gasto": 5.39,
+     "lider": {
+      "slug": "deepseek/deepseek-v4.1-flash-20261214",
+      "nome": "DeepSeek V4.1 Flash 1214",
+      "share_7d": 39.14,
+      "preco_misto": 0.04
+     }
+    }
+   },
+   "relevancia": 41
+  },
+  {
+   "tipo": "preco",
+   "slug": "z-ai/glm-5.3-20260816",
+   "id": "z-ai/glm-5.3",
+   "nome": "GLM 5.3",
+   "lab": "Z.ai (GLM)",
+   "vendor": "z-ai",
+   "dados": {
+    "de": 0.4466,
+    "para": 0.8375,
+    "variacao_pct": 87.5,
+    "entrada_de": 0.0774,
+    "entrada_para": 0.45,
+    "saida_de": 1.554,
+    "saida_para": 2.0,
+    "desde": "2026-12-25"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.89,
+     "rank_7d": 19,
+     "pico_share": 3.165,
+     "semanas_com_volume": 18
+    },
+    "laboratorio": {
+     "share_tokens": 5.15,
+     "share_gasto": 4.98,
+     "lider": {
+      "slug": "z-ai/glm-5.3-flash-20260826",
+      "nome": "GLM 5.3 Flash",
+      "share_7d": 2.42,
+      "preco_misto": 0.1187
+     }
+    }
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "preco",
+   "slug": "cloudflare/clef",
+   "id": "cloudflare/clef",
+   "nome": "Clef",
+   "lab": "Cloudflare",
+   "vendor": "cloudflare",
+   "dados": {
+    "de": 0.144,
+    "para": 0.18,
+    "variacao_pct": 25.0,
+    "entrada_de": 0.192,
+    "entrada_para": 0.24,
+    "saida_de": 0.0,
+    "saida_para": 0.0,
+    "desde": "2026-12-25"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 25
+  }
+ ]
+}
