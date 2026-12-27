@@ -1,0 +1,214 @@
+{
+ "versao": 1,
+ "dia": "2026-12-27",
+ "gerado_em": "2026-12-27T14:37:18Z",
+ "fontes": {
+  "catalogo": [
+   "2026-12-20",
+   "2026-12-27"
+  ],
+  "trafego": "2026-12-26"
+ },
+ "citacao": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-27",
+ "licenca": "CC BY 4.0",
+ "estado": {
+  "ultimo_dia": "2026-12-26",
+  "lider_7d": "deepseek/deepseek-v4.1-flash-20261214",
+  "top10_7d": [
+   "deepseek/deepseek-v4.1-flash-20261214",
+   "deepseek/deepseek-v4.1-flash-20261017",
+   "deepseek/deepseek-v4.1-flash-20260910",
+   "tencent/hy4.1-flash-20261224",
+   "openai/gpt-6-luna-20260922",
+   "z-ai/glm-5.3-flash-20260826",
+   "meta/muse-ember-1.1-20261208",
+   "anthropic/claude-opus-5.5-20260921",
+   "moonshotai/kimi-k3.1-pro-20261023",
+   "upstage/solar-mini-4-5-20261125"
+  ]
+ },
+ "principal": "preco:deepseek/deepseek-v4.1-flash-20260910",
+ "eventos": [
+  {
+   "tipo": "preco",
+   "slug": "deepseek/deepseek-v4.1-flash-20260910",
+   "id": "deepseek/deepseek-v4.1-flash",
+   "nome": "DeepSeek V4.1 Flash",
+   "lab": "DeepSeek",
+   "vendor": "deepseek",
+   "dados": {
+    "de": 0.245,
+    "para": 0.0975,
+    "variacao_pct": -60.2,
+    "entrada_de": 0.13,
+    "entrada_para": 0.05,
+    "saida_de": 0.59,
+    "saida_para": 0.24,
+    "desde": "2026-12-26"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 3.88,
+     "rank_7d": 3,
+     "pico_share": 23.843,
+     "semanas_com_volume": 15
+    },
+    "laboratorio": {
+     "share_tokens": 59.49,
+     "share_gasto": 5.58,
+     "lider": {
+      "slug": "deepseek/deepseek-v4.1-flash-20261214",
+      "nome": "DeepSeek V4.1 Flash 1214",
+      "share_7d": 39.94,
+      "preco_misto": 0.04
+     }
+    }
+   },
+   "relevancia": 44
+  },
+  {
+   "tipo": "estreia",
+   "slug": "moonshotai/kimi-k3.2-flash-20261221",
+   "id": null,
+   "nome": "Kimi K3.2 Flash",
+   "lab": "Moonshot AI",
+   "vendor": "moonshotai",
+   "dados": {
+    "primeiro_dia": "2026-12-26",
+    "share_7d": 0.15,
+    "lancamento": "2026-12-25",
+    "dias_desde_catalogo": 1
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.15,
+     "rank_7d": 48,
+     "pico_share": 0.0,
+     "semanas_com_volume": 0
+    },
+    "laboratorio": {
+     "share_tokens": 1.7,
+     "share_gasto": 5.23,
+     "lider": {
+      "slug": "moonshotai/kimi-k3.1-pro-20261023",
+      "nome": "Kimi K3.1 Pro",
+      "share_7d": 1.87,
+      "preco_misto": 2.225
+     }
+    }
+   },
+   "relevancia": 36
+  },
+  {
+   "tipo": "preco",
+   "slug": "google/gemma-4-31b-it-20260402",
+   "id": "google/gemma-4-31b-it",
+   "nome": "Gemma 4 31B",
+   "lab": "Google",
+   "vendor": "google",
+   "dados": {
+    "de": 0.25,
+    "para": 0.0808,
+    "variacao_pct": -67.7,
+    "entrada_de": 0.2,
+    "entrada_para": 0.069,
+    "saida_de": 0.4,
+    "saida_para": 0.116,
+    "desde": "2026-12-26"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.25,
+     "rank_7d": 38,
+     "pico_share": 0.945,
+     "semanas_com_volume": 36
+    },
+    "laboratorio": {
+     "share_tokens": 2.54,
+     "share_gasto": 12.27,
+     "lider": {
+      "slug": "google/gemini-4-neon-20261118",
+      "nome": "Gemini 4 Neon",
+      "share_7d": 0.98,
+      "preco_misto": 6.0
+     }
+    }
+   },
+   "relevancia": 34
+  },
+  {
+   "tipo": "preco",
+   "slug": "google/gemma-4-26b-a4b-it-20260403",
+   "id": "google/gemma-4-26b-a4b-it",
+   "nome": "Gemma 4 26B A4B",
+   "lab": "Google",
+   "vendor": "google",
+   "dados": {
+    "de": 0.1125,
+    "para": 0.0844,
+    "variacao_pct": -25.0,
+    "entrada_de": 0.075,
+    "entrada_para": 0.0562,
+    "saida_de": 0.225,
+    "saida_para": 0.1688,
+    "desde": "2026-12-26"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.13,
+     "rank_7d": 50,
+     "pico_share": 0.737,
+     "semanas_com_volume": 36
+    },
+    "laboratorio": {
+     "share_tokens": 2.54,
+     "share_gasto": 12.27,
+     "lider": {
+      "slug": "google/gemini-4-neon-20261118",
+      "nome": "Gemini 4 Neon",
+      "share_7d": 0.98,
+      "preco_misto": 6.0
+     }
+    }
+   },
+   "relevancia": 25
+  },
+  {
+   "tipo": "preco",
+   "slug": "qwen/qwen3.5-397b-a17b-20260216",
+   "id": "qwen/qwen3.5-397b-a17b",
+   "nome": "Qwen3.5 397B A17B",
+   "lab": "Qwen",
+   "vendor": "qwen",
+   "dados": {
+    "de": 1.0875,
+    "para": 1.275,
+    "variacao_pct": 17.2,
+    "entrada_de": 0.45,
+    "entrada_para": 0.5,
+    "saida_de": 3.0,
+    "saida_para": 3.6,
+    "desde": "2026-12-26"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.671,
+     "semanas_com_volume": 15
+    },
+    "laboratorio": {
+     "share_tokens": 0.98,
+     "share_gasto": 0.16,
+     "lider": {
+      "slug": "qwen/qwen4-35b-a3b-20261203",
+      "nome": "Qwen4 35B A3B",
+      "share_7d": 0.78,
+      "preco_misto": 0.0525
+     }
+    }
+   },
+   "relevancia": 23
+  }
+ ]
+}
