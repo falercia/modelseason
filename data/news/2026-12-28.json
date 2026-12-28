@@ -1,0 +1,339 @@
+{
+ "versao": 1,
+ "dia": "2026-12-28",
+ "gerado_em": "2026-12-28T17:52:25Z",
+ "fontes": {
+  "catalogo": [
+   "2026-12-21",
+   "2026-12-28"
+  ],
+  "trafego": "2026-12-27"
+ },
+ "citacao": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-28",
+ "licenca": "CC BY 4.0",
+ "estado": {
+  "ultimo_dia": "2026-12-27",
+  "lider_7d": "deepseek/deepseek-v4.1-flash-20261214",
+  "top10_7d": [
+   "deepseek/deepseek-v4.1-flash-20261214",
+   "deepseek/deepseek-v4.1-flash-20261017",
+   "tencent/hy4.1-flash-20261224",
+   "deepseek/deepseek-v4.1-flash-20260910",
+   "openai/gpt-6-luna-20260922",
+   "z-ai/glm-5.3-flash-20260826",
+   "meta/muse-ember-1.1-20261208",
+   "moonshotai/kimi-k3.1-pro-20261023",
+   "upstage/solar-mini-4-5-20261125",
+   "anthropic/claude-opus-5.5-20260921"
+  ]
+ },
+ "principal": "preco:deepseek/deepseek-v4.1-flash-20261017",
+ "eventos": [
+  {
+   "tipo": "preco",
+   "slug": "deepseek/deepseek-v4.1-flash-20261017",
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "nome": "DeepSeek V4.1 Flash 1017",
+   "lab": "DeepSeek",
+   "vendor": "deepseek",
+   "dados": {
+    "de": 0.147,
+    "para": 0.105,
+    "variacao_pct": -28.6,
+    "entrada_de": 0.098,
+    "entrada_para": 0.04,
+    "saida_de": 0.294,
+    "saida_para": 0.3,
+    "desde": "2026-12-27"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 10.19,
+     "rank_7d": 2,
+     "pico_share": 38.345,
+     "semanas_com_volume": 11
+    },
+    "laboratorio": {
+     "share_tokens": 59.72,
+     "share_gasto": 6.21,
+     "lider": {
+      "slug": "deepseek/deepseek-v4.1-flash-20261214",
+      "nome": "DeepSeek V4.1 Flash 1214",
+      "share_7d": 41.16,
+      "preco_misto": 0.04
+     }
+    }
+   },
+   "relevancia": 56
+  },
+  {
+   "tipo": "preco",
+   "slug": "z-ai/glm-5.1-20260406",
+   "id": "z-ai/glm-5.1",
+   "nome": "GLM 5.1",
+   "lab": "Z.ai (GLM)",
+   "vendor": "z-ai",
+   "dados": {
+    "de": 1.4835,
+    "para": 3.0125,
+    "variacao_pct": 103.1,
+    "entrada_de": 0.966,
+    "entrada_para": 1.95,
+    "saida_de": 3.036,
+    "saida_para": 6.2,
+    "desde": "2026-12-27"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 2.348,
+     "semanas_com_volume": 15
+    },
+    "laboratorio": {
+     "share_tokens": 3.84,
+     "share_gasto": 3.11,
+     "lider": {
+      "slug": "z-ai/glm-5.3-flash-20260826",
+      "nome": "GLM 5.3 Flash",
+      "share_7d": 2.28,
+      "preco_misto": 0.1187
+     }
+    }
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "desativacao",
+   "slug": "inclusionai/ling-3.2-flash-20261113",
+   "id": "inclusionai/ling-3.2-flash",
+   "nome": "Ling 3.2 Flash",
+   "lab": "InclusionAI",
+   "vendor": "inclusionai",
+   "dados": {
+    "data": "2027-01-04",
+    "anterior": null
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.029,
+     "semanas_com_volume": 1
+    },
+    "laboratorio": null
+   },
+   "relevancia": 35
+  },
+  {
+   "tipo": "estreia",
+   "slug": "perplexity/pplx-decider-flash-v1.3-20261112",
+   "id": null,
+   "nome": "pplx-decider-flash-v1.3",
+   "lab": "Perplexity",
+   "vendor": "perplexity",
+   "dados": {
+    "primeiro_dia": "2026-12-27",
+    "share_7d": 0.03,
+    "lancamento": null,
+    "dias_desde_catalogo": null
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.03,
+     "rank_7d": 60,
+     "pico_share": 0.029,
+     "semanas_com_volume": 1
+    },
+    "laboratorio": {
+     "share_tokens": 0.91,
+     "share_gasto": 0.0,
+     "lider": {
+      "slug": "perplexity/pplx-decider-v1.3-20261112",
+      "nome": "pplx-decider-v1.3",
+      "share_7d": 0.8,
+      "preco_misto": null
+     }
+    }
+   },
+   "relevancia": 35
+  },
+  {
+   "tipo": "preco",
+   "slug": "google/gemma-3-27b-it",
+   "id": "google/gemma-3-27b-it",
+   "nome": "Gemma 3 27B",
+   "lab": "Google",
+   "vendor": "google",
+   "dados": {
+    "de": 0.1,
+    "para": 0.1725,
+    "variacao_pct": 72.5,
+    "entrada_de": 0.08,
+    "entrada_para": 0.08,
+    "saida_de": 0.16,
+    "saida_para": 0.45,
+    "desde": "2026-12-27"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.721,
+     "semanas_com_volume": 50
+    },
+    "laboratorio": {
+     "share_tokens": 2.58,
+     "share_gasto": 14.92,
+     "lider": {
+      "slug": "google/gemini-4-neon-20261118",
+      "nome": "Gemini 4 Neon",
+      "share_7d": 0.95,
+      "preco_misto": 6.0
+     }
+    }
+   },
+   "relevancia": 34
+  },
+  {
+   "tipo": "removido",
+   "slug": "google/gemini-3-pro-image-preview-20251120",
+   "id": "google/gemini-3-pro-image-preview",
+   "nome": "Nano Banana Pro (Gemini 3 Pro Image Preview)",
+   "lab": "Google",
+   "vendor": "google",
+   "dados": {
+    "visto_em": "2026-12-27",
+    "expira": "2026-12-28"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 2.58,
+     "share_gasto": 14.92,
+     "lider": {
+      "slug": "google/gemini-4-neon-20261118",
+      "nome": "Gemini 4 Neon",
+      "share_7d": 0.95,
+      "preco_misto": 6.0
+     }
+    }
+   },
+   "relevancia": 33
+  },
+  {
+   "tipo": "removido",
+   "slug": "google/gemini-3.1-flash-image-preview-20260226",
+   "id": "google/gemini-3.1-flash-image-preview",
+   "nome": "Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
+   "lab": "Google",
+   "vendor": "google",
+   "dados": {
+    "visto_em": "2026-12-27",
+    "expira": "2026-12-28"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 2.58,
+     "share_gasto": 14.92,
+     "lider": {
+      "slug": "google/gemini-4-neon-20261118",
+      "nome": "Gemini 4 Neon",
+      "share_7d": 0.95,
+      "preco_misto": 6.0
+     }
+    }
+   },
+   "relevancia": 33
+  },
+  {
+   "tipo": "removido",
+   "slug": "perplexity/pplx-decider-flash-v1.2-20261016",
+   "id": "perplexity/pplx-decider-flash-v1.2",
+   "nome": "Decider Flash V1.2",
+   "lab": "Perplexity",
+   "vendor": "perplexity",
+   "dados": {
+    "visto_em": "2026-12-27",
+    "expira": "2026-12-28"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": {
+     "share_tokens": 0.91,
+     "share_gasto": 0.0,
+     "lider": {
+      "slug": "perplexity/pplx-decider-v1.3-20261112",
+      "nome": "pplx-decider-v1.3",
+      "share_7d": 0.8,
+      "preco_misto": null
+     }
+    }
+   },
+   "relevancia": 31
+  },
+  {
+   "tipo": "removido",
+   "slug": "google/gemini-2.5-pro-preview-06-05",
+   "id": "google/gemini-2.5-pro-preview",
+   "nome": "Gemini 2.5 Pro Preview 06-05",
+   "lab": "Google",
+   "vendor": "google",
+   "dados": {
+    "visto_em": "2026-12-27",
+    "expira": "2026-12-28"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 2.955,
+     "semanas_com_volume": 3
+    },
+    "laboratorio": {
+     "share_tokens": 2.58,
+     "share_gasto": 14.92,
+     "lider": {
+      "slug": "google/gemini-4-neon-20261118",
+      "nome": "Gemini 4 Neon",
+      "share_7d": 0.95,
+      "preco_misto": 6.0
+     }
+    }
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "removido",
+   "slug": "google/gemini-3.1-flash-lite-preview-20260303",
+   "id": "google/gemini-3.1-flash-lite-preview",
+   "nome": "Gemini 3.1 Flash Lite Preview",
+   "lab": "Google",
+   "vendor": "google",
+   "dados": {
+    "visto_em": "2026-12-27",
+    "expira": "2026-12-28"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 1.729,
+     "semanas_com_volume": 21
+    },
+    "laboratorio": {
+     "share_tokens": 2.58,
+     "share_gasto": 14.92,
+     "lider": {
+      "slug": "google/gemini-4-neon-20261118",
+      "nome": "Gemini 4 Neon",
+      "share_7d": 0.95,
+      "preco_misto": 6.0
+     }
+    }
+   },
+   "relevancia": 30
+  }
+ ]
+}
