@@ -1,0 +1,207 @@
+{
+ "versao": 1,
+ "dia": "2026-12-29",
+ "gerado_em": "2026-12-29T15:49:31Z",
+ "fontes": {
+  "catalogo": [
+   "2026-12-22",
+   "2026-12-29"
+  ],
+  "trafego": "2026-12-28"
+ },
+ "citacao": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-29",
+ "licenca": "CC BY 4.0",
+ "estado": {
+  "ultimo_dia": "2026-12-28",
+  "lider_7d": "deepseek/deepseek-v4.1-flash-20261214",
+  "top10_7d": [
+   "deepseek/deepseek-v4.1-flash-20261214",
+   "deepseek/deepseek-v4.1-flash-20261017",
+   "tencent/hy4.1-flash-20261224",
+   "deepseek/deepseek-v4.1-flash-20260910",
+   "openai/gpt-6-luna-20260922",
+   "z-ai/glm-5.3-flash-20260826",
+   "meta/muse-ember-1.1-20261208",
+   "moonshotai/kimi-k3.1-pro-20261023",
+   "upstage/solar-mini-4-5-20261125",
+   "anthropic/claude-opus-5.5-20260921"
+  ]
+ },
+ "principal": "preco:inclusionai/ling-3.1-flash-20261002",
+ "eventos": [
+  {
+   "tipo": "preco",
+   "slug": "inclusionai/ling-3.1-flash-20261002",
+   "id": "inclusionai/ling-3.1-flash",
+   "nome": "Ling 3.1 Flash",
+   "lab": "InclusionAI",
+   "vendor": "inclusionai",
+   "dados": {
+    "de": 0.1125,
+    "para": 0.6,
+    "variacao_pct": 433.3,
+    "entrada_de": 0.075,
+    "entrada_para": 0.4,
+    "saida_de": 0.225,
+    "saida_para": 1.2,
+    "desde": "2026-12-28"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.366,
+     "semanas_com_volume": 3
+    },
+    "laboratorio": null
+   },
+   "relevancia": 40
+  },
+  {
+   "tipo": "preco",
+   "slug": "nvidia/nemotron-3.5-lightning-20260807",
+   "id": "nvidia/nemotron-3.5-lightning",
+   "nome": "Nemotron 3.5 Lightning",
+   "lab": "NVIDIA",
+   "vendor": "nvidia",
+   "dados": {
+    "de": 0.0437,
+    "para": 0.0775,
+    "variacao_pct": 77.1,
+    "entrada_de": 0.025,
+    "entrada_para": 0.05,
+    "saida_de": 0.1,
+    "saida_para": 0.16,
+    "desde": "2026-12-28"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.14,
+     "rank_7d": 50,
+     "pico_share": 1.04,
+     "semanas_com_volume": 18
+    },
+    "laboratorio": {
+     "share_tokens": 1.72,
+     "share_gasto": 0.0,
+     "lider": {
+      "slug": "nvidia/nemotron-3.5-super-vl-20261015",
+      "nome": "Nemotron 3.5 Super VL",
+      "share_7d": 1.16,
+      "preco_misto": 0.23
+     }
+    }
+   },
+   "relevancia": 36
+  },
+  {
+   "tipo": "preco",
+   "slug": "minimax/minimax-m3.1-flash-20261019",
+   "id": "minimax/minimax-m3.1-flash",
+   "nome": "MiniMax M3.1 Flash",
+   "lab": "MiniMax",
+   "vendor": "minimax",
+   "dados": {
+    "de": 0.2625,
+    "para": 0.1312,
+    "variacao_pct": -50.0,
+    "entrada_de": 0.15,
+    "entrada_para": 0.075,
+    "saida_de": 0.6,
+    "saida_para": 0.3,
+    "desde": "2026-12-28"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.83,
+     "rank_7d": 19,
+     "pico_share": 7.666,
+     "semanas_com_volume": 10
+    },
+    "laboratorio": {
+     "share_tokens": 2.02,
+     "share_gasto": 2.33,
+     "lider": {
+      "slug": "minimax/minimax-m4-20261203",
+      "nome": "MiniMax M4",
+      "share_7d": 0.85,
+      "preco_misto": 1.375
+     }
+    }
+   },
+   "relevancia": 32
+  },
+  {
+   "tipo": "preco",
+   "slug": "qwen/qwen3-coder-30b-a3b-instruct",
+   "id": "qwen/qwen3-coder-30b-a3b-instruct",
+   "nome": "Qwen3 Coder 30B A3B Instruct",
+   "lab": "Qwen",
+   "vendor": "qwen",
+   "dados": {
+    "de": 0.2625,
+    "para": 0.1225,
+    "variacao_pct": -53.3,
+    "entrada_de": 0.15,
+    "entrada_para": 0.07,
+    "saida_de": 0.6,
+    "saida_para": 0.28,
+    "desde": "2026-12-28"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 2.628,
+     "semanas_com_volume": 5
+    },
+    "laboratorio": {
+     "lider": {
+      "slug": "qwen/qwen4-35b-a3b-20261203",
+      "nome": "Qwen4 35B A3B",
+      "share_7d": 0.73,
+      "preco_misto": 0.0525
+     }
+    }
+   },
+   "relevancia": 31
+  },
+  {
+   "tipo": "preco",
+   "slug": "google/gemma-4-26b-a4b-it-20260403",
+   "id": "google/gemma-4-26b-a4b-it",
+   "nome": "Gemma 4 26B A4B",
+   "lab": "Google",
+   "vendor": "google",
+   "dados": {
+    "de": 0.0844,
+    "para": 0.1125,
+    "variacao_pct": 33.3,
+    "entrada_de": 0.0562,
+    "entrada_para": 0.075,
+    "saida_de": 0.1688,
+    "saida_para": 0.225,
+    "desde": "2026-12-28"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.16,
+     "rank_7d": 47,
+     "pico_share": 0.737,
+     "semanas_com_volume": 37
+    },
+    "laboratorio": {
+     "share_tokens": 2.58,
+     "share_gasto": 15.06,
+     "lider": {
+      "slug": "google/gemini-4-neon-20261118",
+      "nome": "Gemini 4 Neon",
+      "share_7d": 0.94,
+      "preco_misto": 6.0
+     }
+    }
+   },
+   "relevancia": 27
+  }
+ ]
+}
