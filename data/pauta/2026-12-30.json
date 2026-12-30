@@ -1,0 +1,2565 @@
+{
+ "versao": 1,
+ "dia": "2026-12-30",
+ "gerado_em": "2026-12-30T17:22:52Z",
+ "janela_horas": 54,
+ "modelo": "claude-sonnet-5-6",
+ "uso_tokens": {
+  "entrada": 22676,
+  "saida": 7355
+ },
+ "fontes": {
+  "openai": {
+   "ok": true,
+   "itens": 0
+  },
+  "google": {
+   "ok": true,
+   "itens": 3
+  },
+  "anthropic": {
+   "ok": true,
+   "itens": 0
+  },
+  "huggingface": {
+   "ok": true,
+   "itens": 0
+  },
+  "techcrunch": {
+   "ok": true,
+   "itens": 9
+  },
+  "mittr": {
+   "ok": true,
+   "itens": 0
+  },
+  "verge": {
+   "ok": true,
+   "itens": 10
+  },
+  "ars": {
+   "ok": true,
+   "itens": 1
+  },
+  "simonwillison": {
+   "ok": true,
+   "itens": 4
+  },
+  "tecnoblog": {
+   "ok": true,
+   "itens": 11
+  },
+  "scmp": {
+   "ok": true,
+   "itens": 14
+  },
+  "technode": {
+   "ok": true,
+   "itens": 15
+  },
+  "nist": {
+   "ok": true,
+   "itens": 0
+  },
+  "ue": {
+   "ok": true,
+   "itens": 0
+  },
+  "hf": {
+   "ok": true,
+   "itens": 0
+  },
+  "deepseek": {
+   "ok": false,
+   "erro": "RuntimeError: link de noticias nao encontrado"
+  },
+  "camara": {
+   "ok": true,
+   "itens": 0
+  },
+  "techmeme": {
+   "ok": true,
+   "itens": 7
+  },
+  "hn": {
+   "ok": true,
+   "itens": 30
+  },
+  "dado": {
+   "ok": true,
+   "itens": 0
+  }
+ },
+ "assuntos": [
+  {
+   "id": "a1",
+   "categoria": "seguranca",
+   "nota": 15.84,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-28T20:36:56Z",
+   "fontes": [
+    {
+     "veiculo": "GitHub",
+     "titulo": "Check if Claude Desktop's hidden device check ran on your computer",
+     "link": "https://github.com/LayoutXML/Umber-Finch-check",
+     "data": "2026-12-28T20:36:56Z",
+     "discussao": "https://news.ycombinator.com/item?id=51093851",
+     "pontos": 1145
+    },
+    {
+     "veiculo": "support.claude.com",
+     "titulo": "Removing a fraud prevention test from Claude",
+     "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+     "data": "2026-12-29T01:18:53Z",
+     "discussao": "https://news.ycombinator.com/item?id=51097445",
+     "pontos": 1109
+    },
+    {
+     "veiculo": "The Verge",
+     "titulo": "Anthropic removes Claude feature that silently scanned your devices",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+     "data": "2026-12-29T11:11:29Z",
+     "discussao": "https://news.ycombinator.com/item?id=51101985",
+     "pontos": 657
+    }
+   ],
+   "pt": {
+    "titulo": "Anthropic remove do Claude módulo que coletava dados de dispositivos sem avisar",
+    "resumo": "A Anthropic informou que retirou do Claude Desktop um teste contra fraudes que coletava dados de dispositivos, como identificadores, hardware e configurações de segurança, em menos de 10% das contas Free, Pro, Max e Ultra. A empresa diz que está apagando os dados e que o teste não leu conversas nem documentos."
+   },
+   "en": {
+    "titulo": "Anthropic removes Claude module that gathered device data without notice",
+    "resumo": "Anthropic said it removed a fraud prevention test from Claude Desktop that collected device data, including identifiers, hardware and security settings, from fewer than 10% of Free, Pro, Max and Ultra accounts. The company says it is deleting the data and that the test did not read chats or documents."
+   },
+   "cruzamento": [
+    {
+     "vendor": "anthropic",
+     "lab": "Anthropic",
+     "share_tokens": 4.69,
+     "share_gasto": 37.64,
+     "lider": {
+      "slug": "anthropic/claude-opus-5.5-20260921",
+      "nome": "Claude Opus 5.5",
+      "share_7d": 1.44,
+      "preco_misto": 8.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "a6",
+   "categoria": "mercado",
+   "nota": 11.0,
+   "labs": [
+    "deepseek",
+    "openrouter"
+   ],
+   "publicado_em": "2026-12-29T06:17:54Z",
+   "fontes": [
+    {
+     "veiculo": "TechNode",
+     "titulo": "DeepSeek accounts for more than half of all AI token usage on OpenRouter",
+     "link": "https://technode.com/2026/12/29/deepseek-accounts-for-more-than-half-of-all-ai-token-usage-on-openrouter/",
+     "data": "2026-12-29T06:17:54Z"
+    }
+   ],
+   "pt": {
+    "titulo": "DeepSeek responde por mais da metade dos tokens consumidos no OpenRouter",
+    "resumo": "Segundo o TechNode, a DeepSeek teve 56,3% do consumo de tokens no OpenRouter em uma semana, com três versões do V4.1 Flash somando 157,5 trilhões de tokens. O consumo semanal total na plataforma caiu de 308 trilhões para 280 trilhões."
+   },
+   "en": {
+    "titulo": "DeepSeek accounts for more than half of token usage on OpenRouter",
+    "resumo": "According to TechNode, DeepSeek accounted for 56.3% of token consumption on OpenRouter in one week, with three versions of V4.1 Flash processing 157.5 trillion tokens. Total weekly consumption on the platform fell from 308 trillion to 280 trillion."
+   },
+   "cruzamento": [
+    {
+     "vendor": "deepseek",
+     "lab": "DeepSeek",
+     "share_tokens": 59.72,
+     "share_gasto": 18.94,
+     "lider": {
+      "slug": "deepseek/deepseek-v4.1-flash-20261214",
+      "nome": "DeepSeek V4.1 Flash 1214",
+      "share_7d": 41.38,
+      "preco_misto": 0.2625
+     }
+    }
+   ]
+  },
+  {
+   "id": "a8",
+   "categoria": "seguranca",
+   "nota": 9.86,
+   "labs": [
+    "google"
+   ],
+   "publicado_em": "2026-12-29T20:56:01Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "Google says hacker stole code from 2 Gemini AI models in data breach",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
+     "data": "2026-12-29T20:56:01Z"
+    },
+    {
+     "veiculo": "Simon Willison",
+     "titulo": "Quoting Helen Toner",
+     "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+     "data": "2026-12-30T12:44:22Z"
+    },
+    {
+     "veiculo": "The Verge",
+     "titulo": "Google’s Gemini AI code breach is being investigated by the FBI",
+     "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+     "data": "2026-12-30T14:28:47Z"
+    }
+   ],
+   "pt": {
+    "titulo": "Google diz que hacker roubou código de dois modelos Gemini",
+    "resumo": "O Google informou que um invasor explorou uma falha envolvendo credenciais de funcionários, entrou em um ambiente de testes em nuvem e copiou código do Gemini 4 Hydrogen e do Gemini 4 Carbon. A empresa diz não haver sinais de acesso a dados de clientes. Segundo o Financial Times, o FBI investiga o ataque."
+   },
+   "en": {
+    "titulo": "Google says hacker stole code from two Gemini models",
+    "resumo": "Google said an intruder exploited a vulnerability using employee credentials, entered a cloud testing environment and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company says there are no signs of unauthorized access to customer data. According to the Financial Times, the FBI is investigating the attack."
+   },
+   "cruzamento": [
+    {
+     "vendor": "google",
+     "lab": "Google",
+     "share_tokens": 2.58,
+     "share_gasto": 12.9,
+     "lider": {
+      "slug": "google/gemini-4-neon-20261118",
+      "nome": "Gemini 4 Neon",
+      "share_7d": 0.94,
+      "preco_misto": 6.0
+     }
+    }
+   ]
+  }
+ ],
+ "descartados": [
+  {
+   "id": "a2",
+   "categoria": "outro",
+   "nota": 13.63,
+   "labs": [
+    "deepseek"
+   ],
+   "publicado_em": "2026-12-28T19:51:59Z",
+   "fontes": [
+    {
+     "veiculo": "fredgao.com",
+     "titulo": "The Mind of a DeepSeek Engineer",
+     "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+     "data": "2026-12-28T19:51:59Z",
+     "discussao": "https://news.ycombinator.com/item?id=51093131",
+     "pontos": 894
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a3",
+   "categoria": "seguranca",
+   "nota": 12.8,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-30T04:39:27Z",
+   "fontes": [
+    {
+     "veiculo": "X",
+     "titulo": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+     "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+     "data": "2026-12-30T04:39:27Z",
+     "discussao": "https://news.ycombinator.com/item?id=51114459",
+     "pontos": 1129
+    }
+   ],
+   "motivo": "editor: fonte única sem reputação"
+  },
+  {
+   "id": "a4",
+   "categoria": "outro",
+   "nota": 11.43,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-28T12:36:17Z",
+   "fontes": [
+    {
+     "veiculo": "X",
+     "titulo": "Anthropic is stealing researchers' work and banning their accounts?",
+     "link": "https://twitter.com/centendwiz/status/2137249654743941211",
+     "data": "2026-12-28T12:36:17Z",
+     "discussao": "https://news.ycombinator.com/item?id=51086611",
+     "pontos": 2062
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a5",
+   "categoria": "lancamento",
+   "nota": 11.06,
+   "labs": [],
+   "publicado_em": "2026-12-29T01:30:04Z",
+   "fontes": [
+    {
+     "veiculo": "openuncensored.com",
+     "titulo": "OpenRouter for Uncensored Models",
+     "link": "https://openuncensored.com",
+     "data": "2026-12-29T01:30:04Z",
+     "discussao": "https://news.ycombinator.com/item?id=51097527",
+     "pontos": 718
+    }
+   ],
+   "motivo": "editor: fonte única sem reputação"
+  },
+  {
+   "id": "a7",
+   "categoria": "lancamento",
+   "nota": 10.53,
+   "labs": [],
+   "publicado_em": "2026-12-29T15:45:09Z",
+   "fontes": [
+    {
+     "veiculo": "GitHub",
+     "titulo": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+     "link": "https://github.com/simeronAI/marlin",
+     "data": "2026-12-29T15:45:09Z",
+     "discussao": "https://news.ycombinator.com/item?id=51105330",
+     "pontos": 580
+    }
+   ],
+   "motivo": "editor: fonte única sem reputação"
+  },
+  {
+   "id": "a9",
+   "categoria": "mercado",
+   "nota": 9.83,
+   "labs": [
+    "meta"
+   ],
+   "publicado_em": "2026-12-29T22:44:41Z",
+   "fontes": [
+    {
+     "veiculo": "The Verge",
+     "titulo": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+     "data": "2026-12-29T22:44:41Z"
+    },
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+     "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+     "data": "2026-12-30T00:02:26Z"
+    },
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "Meta AI chief Wang apologises for language after ‘humans are so stupid’ leak",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3379757/meta-ai-chief-wang-apologises-language-after-humans-are-so-stupid-leak",
+     "data": "2026-12-30T03:36:22Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a10",
+   "categoria": "outro",
+   "nota": 9.47,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-29T14:26:54Z",
+   "fontes": [
+    {
+     "veiculo": "X",
+     "titulo": "I'm starting to feel like I need a lawyer present when talking to Claude",
+     "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
+     "data": "2026-12-29T14:26:54Z",
+     "discussao": "https://news.ycombinator.com/item?id=51104148",
+     "pontos": 996
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a11",
+   "categoria": "outro",
+   "nota": 9.06,
+   "labs": [],
+   "publicado_em": "2026-12-29T11:37:46Z",
+   "fontes": [
+    {
+     "veiculo": "notebookcheck.net",
+     "titulo": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+     "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+     "data": "2026-12-29T11:37:46Z",
+     "discussao": "https://news.ycombinator.com/item?id=51102198",
+     "pontos": 716
+    },
+    {
+     "veiculo": "The Verge",
+     "titulo": "PlayStation has been training AI on your personal data for months",
+     "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+     "data": "2026-12-29T13:57:14Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a12",
+   "categoria": "seguranca",
+   "nota": 9.02,
+   "labs": [],
+   "publicado_em": "2026-12-29T04:13:21Z",
+   "fontes": [
+    {
+     "veiculo": "emeraldbook.org",
+     "titulo": "Every \"rogue AI\" incident was prompted to go rogue",
+     "link": "https://emeraldbook.org/news/dec-2526-2/",
+     "data": "2026-12-29T04:13:21Z",
+     "discussao": "https://news.ycombinator.com/item?id=51098769",
+     "pontos": 470
+    }
+   ],
+   "motivo": "editor: fonte única sem reputação"
+  },
+  {
+   "id": "a13",
+   "categoria": "seguranca",
+   "nota": 8.92,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-29T15:18:47Z",
+   "fontes": [
+    {
+     "veiculo": "reddit.com",
+     "titulo": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+     "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+     "data": "2026-12-29T15:18:47Z",
+     "discussao": "https://news.ycombinator.com/item?id=51104907",
+     "pontos": 220
+    }
+   ],
+   "motivo": "editor: fonte única sem reputação"
+  },
+  {
+   "id": "a14",
+   "categoria": "outro",
+   "nota": 8.76,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-29T18:35:08Z",
+   "fontes": [
+    {
+     "veiculo": "osano.ai",
+     "titulo": "Why Anthropic is a bad company",
+     "link": "https://osano.ai/words/anthropic-is-evil",
+     "data": "2026-12-29T18:35:08Z",
+     "discussao": "https://news.ycombinator.com/item?id=51107845",
+     "pontos": 756
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a15",
+   "categoria": "outro",
+   "nota": 8.0,
+   "labs": [
+    "deepseek"
+   ],
+   "publicado_em": "2026-12-30T06:17:30Z",
+   "fontes": [
+    {
+     "veiculo": "TechNode",
+     "titulo": "DeepSeek suffers three service disruptions in a single day",
+     "link": "https://technode.com/2026/12/30/deepseek-suffers-three-service-disruptions-in-a-single-day/",
+     "data": "2026-12-30T06:17:30Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a16",
+   "categoria": "regulacao",
+   "nota": 8.0,
+   "labs": [],
+   "publicado_em": "2026-12-28T15:13:10Z",
+   "fontes": [
+    {
+     "veiculo": "The Verge",
+     "titulo": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+     "data": "2026-12-28T15:13:10Z"
+    },
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?",
+     "link": "https://www.scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise",
+     "data": "2026-12-29T12:30:11Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a17",
+   "categoria": "outro",
+   "nota": 7.89,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-28T20:39:57Z",
+   "fontes": [
+    {
+     "veiculo": "edison-land.github.io",
+     "titulo": "Fraude – Anthropic Wall of Shame",
+     "link": "https://edison-land.github.io/fraude/?lang=en",
+     "data": "2026-12-28T20:39:57Z",
+     "discussao": "https://news.ycombinator.com/item?id=51093899",
+     "pontos": 533
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a18",
+   "categoria": "lancamento",
+   "nota": 7.66,
+   "labs": [
+    "openai"
+   ],
+   "publicado_em": "2026-12-30T02:52:36Z",
+   "fontes": [
+    {
+     "veiculo": "TechNode",
+     "titulo": "OpenAI’s Skydive has a Chinese challenger. Is talking the new clicking?",
+     "link": "https://technode.com/2026/12/30/openais-skydive-has-a-chinese-challenger-is-talking-the-new-clicking/",
+     "data": "2026-12-30T02:52:36Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a19",
+   "categoria": "lancamento",
+   "nota": 7.56,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-29T13:00:00Z",
+   "fontes": [
+    {
+     "veiculo": "The Verge",
+     "titulo": "Claude’s office suite is a logical step toward workplace slopification",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+     "data": "2026-12-29T13:00:00Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a20",
+   "categoria": "mercado",
+   "nota": 7.0,
+   "labs": [],
+   "publicado_em": "2026-12-30T03:30:22Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "In annual letter, Huawei vows to bet big on AI computing infrastructure next year",
+     "link": "https://www.scmp.com/tech/article/3379754/annual-letter-huawei-vows-bet-big-ai-computing-infrastructure-next-year",
+     "data": "2026-12-30T03:30:22Z"
+    },
+    {
+     "veiculo": "TechNode",
+     "titulo": "Huawei expects annual revenue to surpass $150 billion for the first time",
+     "link": "https://technode.com/2026/12/30/huawei-expects-annual-revenue-to-surpass-150-billion-for-the-first-time/",
+     "data": "2026-12-30T06:18:34Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a21",
+   "categoria": "mercado",
+   "nota": 7.0,
+   "labs": [
+    "inclusionai"
+   ],
+   "publicado_em": "2026-12-29T05:01:11Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "Ant Group’s embodied AI spin-off Robbyant raises US$896.2 million in maiden funding round",
+     "link": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round",
+     "data": "2026-12-29T05:01:11Z"
+    },
+    {
+     "veiculo": "TechNode",
+     "titulo": "Ant Group’s robotics startup Robbyant raises nearly $900 million in Series A funding",
+     "link": "https://technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-million-in-series-a-funding/",
+     "data": "2026-12-29T06:20:47Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a22",
+   "categoria": "capacidade",
+   "nota": 6.93,
+   "labs": [],
+   "publicado_em": "2026-12-29T16:30:26Z",
+   "fontes": [
+    {
+     "veiculo": "media.ccc.de",
+     "titulo": "Small, quirky, needy: building language models from scratch [video]",
+     "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+     "data": "2026-12-29T16:30:26Z",
+     "discussao": "https://news.ycombinator.com/item?id=51106023",
+     "pontos": 291
+    }
+   ],
+   "motivo": "editor: fonte única sem reputação"
+  },
+  {
+   "id": "a23",
+   "categoria": "lancamento",
+   "nota": 6.75,
+   "labs": [
+    "moonshotai"
+   ],
+   "publicado_em": "2026-12-30T06:16:38Z",
+   "fontes": [
+    {
+     "veiculo": "TechNode",
+     "titulo": "Moonshot AI brings Kimi into drug discovery with new life sciences toolkit",
+     "link": "https://technode.com/2026/12/30/moonshot-ai-brings-kimi-into-drug-discovery-with-new-life-sciences-toolkit/",
+     "data": "2026-12-30T06:16:38Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a24",
+   "categoria": "preco",
+   "nota": 6.75,
+   "labs": [
+    "moonshotai"
+   ],
+   "publicado_em": "2026-12-29T06:18:36Z",
+   "fontes": [
+    {
+     "veiculo": "TechNode",
+     "titulo": "Moonshot AI opens Kimi K3.2 Flash API with output pricing of $1.20 per million tokens",
+     "link": "https://technode.com/2026/12/29/moonshot-ai-opens-kimi-k3-2-flash-api-with-output-pricing-of-1-20-per-million-tokens/",
+     "data": "2026-12-29T06:18:36Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a25",
+   "categoria": "mercado",
+   "nota": 6.66,
+   "labs": [
+    "anthropic",
+    "openai"
+   ],
+   "publicado_em": "2026-12-28T20:33:01Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+     "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+     "data": "2026-12-28T20:33:01Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a26",
+   "categoria": "outro",
+   "nota": 6.24,
+   "labs": [
+    "openai"
+   ],
+   "publicado_em": "2026-12-30T01:09:28Z",
+   "fontes": [
+    {
+     "veiculo": "schwitzsplinters.blogspot.com",
+     "titulo": "ChatGPT is not your friend",
+     "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+     "data": "2026-12-30T01:09:28Z",
+     "discussao": "https://news.ycombinator.com/item?id=51112813",
+     "pontos": 246
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a27",
+   "categoria": "capacidade",
+   "nota": 6.23,
+   "labs": [
+    "tencent"
+   ],
+   "publicado_em": "2026-12-29T06:19:09Z",
+   "fontes": [
+    {
+     "veiculo": "TechNode",
+     "titulo": "Tencent adapts Claude Code and Codex frameworks to control robots",
+     "link": "https://technode.com/2026/12/29/tencent-adapts-claude-code-and-codex-frameworks-to-control-robots/",
+     "data": "2026-12-29T06:19:09Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a28",
+   "categoria": "lancamento",
+   "nota": 6.0,
+   "labs": [
+    "alibaba",
+    "qwen"
+   ],
+   "publicado_em": "2026-12-30T12:35:01Z",
+   "fontes": [
+    {
+     "veiculo": "qwen.ai",
+     "titulo": "Alibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images (Qwen)",
+     "link": "https://qwen.ai/blog?id=qwen-image-3.5",
+     "data": "2026-12-30T12:35:01Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a29",
+   "categoria": "mercado",
+   "nota": 6.0,
+   "labs": [],
+   "publicado_em": "2026-12-30T14:10:14Z",
+   "fontes": [
+    {
+     "veiculo": "The Wall Street Journal",
+     "titulo": "How a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks",
+     "link": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?st=GzxYcE&reflink=desktopwebshare_permalink",
+     "data": "2026-12-30T14:10:14Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a30",
+   "categoria": "lancamento",
+   "nota": 6.0,
+   "labs": [],
+   "publicado_em": "2026-12-30T06:20:52Z",
+   "fontes": [
+    {
+     "veiculo": "TechNode",
+     "titulo": "Lenovo’s leaked six-in-one ThinkBook concept doubles as a dual-monitor workstation",
+     "link": "https://technode.com/2026/12/30/lenovos-leaked-six-in-one-thinkbook-concept-doubles-as-a-dual-monitor-workstation/",
+     "data": "2026-12-30T06:20:52Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a31",
+   "categoria": "lancamento",
+   "nota": 6.0,
+   "labs": [
+    "alibaba",
+    "qwen"
+   ],
+   "publicado_em": "2026-12-30T06:15:45Z",
+   "fontes": [
+    {
+     "veiculo": "TechNode",
+     "titulo": "Alibaba launches Qwen-Audio-4 models trained partly on its own AI chips",
+     "link": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/",
+     "data": "2026-12-30T06:15:45Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a32",
+   "categoria": "regulacao",
+   "nota": 6.0,
+   "labs": [],
+   "publicado_em": "2026-12-29T22:00:22Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?",
+     "link": "https://www.scmp.com/tech/tech-war/article/3379638/muddled-middle-us-ai-chip-dilemma-restrict-chinas-rise-or-keep-selling-it",
+     "data": "2026-12-29T22:00:22Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a33",
+   "categoria": "regulacao",
+   "nota": 6.0,
+   "labs": [],
+   "publicado_em": "2026-12-29T13:00:00Z",
+   "fontes": [
+    {
+     "veiculo": "The Verge",
+     "titulo": "A guide to Congress’ big plans for Big Tech",
+     "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+     "data": "2026-12-29T13:00:00Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a34",
+   "categoria": "infraestrutura",
+   "nota": 6.0,
+   "labs": [],
+   "publicado_em": "2026-12-29T06:19:42Z",
+   "fontes": [
+    {
+     "veiculo": "TechNode",
+     "titulo": "Moore Threads unveils new AI training and inference chips alongside 100,000-GPU cluster",
+     "link": "https://technode.com/2026/12/29/moore-threads-unveils-new-ai-training-and-inference-chips-alongside-100000-gpu-cluster/",
+     "data": "2026-12-29T06:19:42Z"
+    },
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "Moore Threads targets US-China computing gap with new 256-chip AI system",
+     "link": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system",
+     "data": "2026-12-29T11:30:25Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a35",
+   "categoria": "lancamento",
+   "nota": 6.0,
+   "labs": [
+    "alibaba",
+    "qwen"
+   ],
+   "publicado_em": "2026-12-29T06:21:51Z",
+   "fontes": [
+    {
+     "veiculo": "TechNode",
+     "titulo": "Alibaba’s Qwen to showcase new AI wearables at CES 2027",
+     "link": "https://technode.com/2026/12/29/alibabas-qwen-to-showcase-new-ai-wearables-at-ces-2027/",
+     "data": "2026-12-29T06:21:51Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a36",
+   "categoria": "outro",
+   "nota": 5.7,
+   "labs": [
+    "anthropic"
+   ],
+   "publicado_em": "2026-12-29T10:49:54Z",
+   "fontes": [
+    {
+     "veiculo": "garymarcus.substack.com",
+     "titulo": "Anthropic has lost the plot",
+     "link": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+     "data": "2026-12-29T10:49:54Z",
+     "discussao": "https://news.ycombinator.com/item?id=51101800",
+     "pontos": 197
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a37",
+   "categoria": "seguranca",
+   "nota": 5.67,
+   "labs": [
+    "minimax"
+   ],
+   "publicado_em": "2026-12-29T13:30:10Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "MiniMax overhauls cybersecurity after AI systems repeatedly breach its defences",
+     "link": "https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences",
+     "data": "2026-12-29T13:30:10Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a38",
+   "categoria": "outro",
+   "nota": 5.65,
+   "labs": [],
+   "publicado_em": "2026-12-28T12:39:41Z",
+   "fontes": [
+    {
+     "veiculo": "somebodygpt.com",
+     "titulo": "SomebodyGPT – Humans Replace AI",
+     "link": "https://somebodygpt.com/",
+     "data": "2026-12-28T12:39:41Z",
+     "discussao": "https://news.ycombinator.com/item?id=51086663",
+     "pontos": 401
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a39",
+   "categoria": "mercado",
+   "nota": 5.57,
+   "labs": [
+    "nvidia"
+   ],
+   "publicado_em": "2026-12-29T16:05:00Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+     "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+     "data": "2026-12-29T16:05:00Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a40",
+   "categoria": "seguranca",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-30T12:15:00Z",
+   "fontes": [
+    {
+     "veiculo": "redwoodresearch.org",
+     "titulo": "US AI labs remain vulnerable to IP exfiltration, including algorithmic secrets, codebases, and training pipelines, and such thefts might help China catch up (Redwood Research)",
+     "link": "https://www.redwoodresearch.org/blog/could-chinese-ip-theft-destroy-the",
+     "data": "2026-12-30T12:15:00Z"
+    }
+   ],
+   "motivo": "editor: fonte única sem reputação"
+  },
+  {
+   "id": "a41",
+   "categoria": "seguranca",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-30T12:00:00Z",
+   "fontes": [
+    {
+     "veiculo": "The Verge",
+     "titulo": "The year AI hacked it all",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+     "data": "2026-12-30T12:00:00Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a42",
+   "categoria": "seguranca",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-30T07:00:08Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "‘AI vs AI’: Hong Kong plans cyber defence trials as financial security threats grow",
+     "link": "https://www.scmp.com/business/banking-finance/article/3379776/ai-vs-ai-hong-kong-plans-cyber-defence-trials-financial-security-threats-grow",
+     "data": "2026-12-30T07:00:08Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a43",
+   "categoria": "seguranca",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-30T07:00:07Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "China races to contain widening AI cyberattacks as businesses struggle to keep pace",
+     "link": "https://www.scmp.com/tech/policy/article/3379785/china-races-contain-widening-ai-cyberattacks-businesses-struggle-keep-pace",
+     "data": "2026-12-30T07:00:07Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a44",
+   "categoria": "infraestrutura",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-30T13:30:01Z",
+   "fontes": [
+    {
+     "veiculo": "Reuters",
+     "titulo": "NRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler from a planned $3.2B Texas gas plant and is in talks to supply another 2.4GW",
+     "link": "https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/",
+     "data": "2026-12-30T13:30:01Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a45",
+   "categoria": "mercado",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-29T20:15:00Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "XPeng CEO says humanoid robots could become more profitable than its cars",
+     "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+     "data": "2026-12-29T20:15:00Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a46",
+   "categoria": "capacidade",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-30T10:55:00Z",
+   "fontes": [
+    {
+     "veiculo": "The Guardian",
+     "titulo": "University of Oxford scientists and others develop an AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack",
+     "link": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+     "data": "2026-12-30T10:55:00Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a47",
+   "categoria": "mercado",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-29T15:45:00Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "AI will get cheaper to use, and pricier to build, in 2027",
+     "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+     "data": "2026-12-29T15:45:00Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a48",
+   "categoria": "mercado",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-29T10:00:17Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "8 of mainland China’s top 10 billionaires lost wealth this year. Who defied the trend?",
+     "link": "https://www.scmp.com/business/money/article/3379500/8-chinas-top-10-billionaires-lost-wealth-year-who-defied-trend",
+     "data": "2026-12-29T10:00:17Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a49",
+   "categoria": "capacidade",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-30T10:15:02Z",
+   "fontes": [
+    {
+     "veiculo": "The Wall Street Journal",
+     "titulo": "Math professor Ermelinda DeLaViña received ~200 proofs for her collection of 500+ graph theory conjectures in 2026, up from one or two per year, driven by AI",
+     "link": "https://www.wsj.com/articles/ai-math-problems-2026-openai-anthropic-d1c8b313?st=Yf7uYN&reflink=desktopwebshare_permalink",
+     "data": "2026-12-30T10:15:02Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a50",
+   "categoria": "seguranca",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-28T22:30:28Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "AI’s gift to workers in 2027 could be more security holes to patch",
+     "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+     "data": "2026-12-28T22:30:28Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a51",
+   "categoria": "seguranca",
+   "nota": 5.0,
+   "labs": [],
+   "publicado_em": "2026-12-28T13:00:38Z",
+   "fontes": [
+    {
+     "veiculo": "Ars Technica",
+     "titulo": "2026 was the year that AI changed security forever",
+     "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+     "data": "2026-12-28T13:00:38Z"
+    }
+   ],
+   "motivo": "fora dos tres primeiros"
+  },
+  {
+   "id": "a52",
+   "categoria": "infraestrutura",
+   "nota": 4.57,
+   "labs": [
+    "nvidia"
+   ],
+   "publicado_em": "2026-12-30T13:00:00Z",
+   "fontes": [
+    {
+     "veiculo": "The Verge",
+     "titulo": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+     "data": "2026-12-30T13:00:00Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a53",
+   "categoria": "infraestrutura",
+   "nota": 4.57,
+   "labs": [
+    "nvidia"
+   ],
+   "publicado_em": "2026-12-30T06:18:44Z",
+   "fontes": [
+    {
+     "veiculo": "TechNode",
+     "titulo": "Horizon Robotics overtakes Nvidia in China’s advanced driver-assistance chip market",
+     "link": "https://technode.com/2026/12/30/horizon-robotics-overtakes-nvidia-in-chinas-advanced-driver-assistance-chip-market/",
+     "data": "2026-12-30T06:18:44Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a54",
+   "categoria": "outro",
+   "nota": 4.56,
+   "labs": [
+    "anthropic",
+    "x-ai"
+   ],
+   "publicado_em": "2026-12-30T15:45:00Z",
+   "fontes": [
+    {
+     "veiculo": "The New York Times",
+     "titulo": "Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX ended the projects and cut access last month (New York Times)",
+     "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.JE3-.y7QxCHAL5E0I&smid=url-share",
+     "data": "2026-12-30T15:45:00Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a55",
+   "categoria": "capacidade",
+   "nota": 4.3,
+   "labs": [
+    "perplexity"
+   ],
+   "publicado_em": "2026-12-28T21:27:00Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "Can a word-guessing game keep AI under control?",
+     "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+     "data": "2026-12-28T21:27:00Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a56",
+   "categoria": "capacidade",
+   "nota": 4.0,
+   "labs": [],
+   "publicado_em": "2026-12-30T09:00:09Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "China eyes AI breakthrough in chip design, but US models remain crucial to progress",
+     "link": "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
+     "data": "2026-12-30T09:00:09Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a57",
+   "categoria": "capacidade",
+   "nota": 4.0,
+   "labs": [
+    "bytedance"
+   ],
+   "publicado_em": "2026-12-30T06:18:24Z",
+   "fontes": [
+    {
+     "veiculo": "TechNode",
+     "titulo": "ByteDance’s SeedWorld lets users draw motion paths to control AI-generated worlds",
+     "link": "https://technode.com/2026/12/30/bytedances-seedworld-lets-users-draw-motion-paths-to-control-ai-generated-worlds/",
+     "data": "2026-12-30T06:18:24Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a58",
+   "categoria": "infraestrutura",
+   "nota": 4.0,
+   "labs": [],
+   "publicado_em": "2026-12-29T02:00:08Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "Year-in-review: milestones that defined China’s chip self-sufficiency drive in 2026",
+     "link": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026",
+     "data": "2026-12-29T02:00:08Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a59",
+   "categoria": "outro",
+   "nota": 3.86,
+   "labs": [
+    "google"
+   ],
+   "publicado_em": "2026-12-29T15:00:00Z",
+   "fontes": [
+    {
+     "veiculo": "Google",
+     "titulo": "60 of our biggest announcements in 2026",
+     "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+     "data": "2026-12-29T15:00:00Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a60",
+   "categoria": "outro",
+   "nota": 3.86,
+   "labs": [
+    "google"
+   ],
+   "publicado_em": "2026-12-29T15:00:00Z",
+   "fontes": [
+    {
+     "veiculo": "Google",
+     "titulo": "The latest AI news we announced in December 2026",
+     "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+     "data": "2026-12-29T15:00:00Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a61",
+   "categoria": "outro",
+   "nota": 3.86,
+   "labs": [
+    "google"
+   ],
+   "publicado_em": "2026-12-28T16:00:00Z",
+   "fontes": [
+    {
+     "veiculo": "Google",
+     "titulo": "6 ways to stick to your 2027 resolutions with Search",
+     "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+     "data": "2026-12-28T16:00:00Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a62",
+   "categoria": "outro",
+   "nota": 3.66,
+   "labs": [
+    "openai"
+   ],
+   "publicado_em": "2026-12-30T01:28:11Z",
+   "fontes": [
+    {
+     "veiculo": "Simon Willison",
+     "titulo": "Jarvis",
+     "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+     "data": "2026-12-30T01:28:11Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a63",
+   "categoria": "outro",
+   "nota": 2.86,
+   "labs": [
+    "google"
+   ],
+   "publicado_em": "2026-12-30T15:27:00Z",
+   "fontes": [
+    {
+     "veiculo": "TechCrunch",
+     "titulo": "How to get the AI pop-ups in your Google Docs to go away",
+     "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+     "data": "2026-12-30T15:27:00Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a64",
+   "categoria": "outro",
+   "nota": 2.86,
+   "labs": [
+    "google"
+   ],
+   "publicado_em": "2026-12-30T11:00:48Z",
+   "fontes": [
+    {
+     "veiculo": "The Verge",
+     "titulo": "Google pulls yet another Pixel AI feature that it hyped at launch",
+     "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+     "data": "2026-12-30T11:00:48Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  },
+  {
+   "id": "a65",
+   "categoria": "outro",
+   "nota": 2.0,
+   "labs": [],
+   "publicado_em": "2026-12-29T08:00:06Z",
+   "fontes": [
+    {
+     "veiculo": "South China Morning Post",
+     "titulo": "SCMP Plus’ year in review 2026: artificial intelligence",
+     "link": "https://www.scmp.com/plus/economy/china-economy/article/3378492/scmp-plus-year-review-2026-artificial-intelligence",
+     "data": "2026-12-29T08:00:06Z"
+    }
+   ],
+   "motivo": "nota abaixo do corte"
+  }
+ ],
+ "itens": [
+  {
+   "fonte": "techmeme",
+   "peso": 3,
+   "titulo": "Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX ended the projects and cut access last month (New York Times)",
+   "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.JE3-.y7QxCHAL5E0I&smid=url-share",
+   "data": "2026-12-30T15:45:00Z",
+   "trecho": "",
+   "veiculo": "The New York Times",
+   "via": "https://www.techmeme.com/261230/p26#a261230p26",
+   "id": "i1"
+  },
+  {
+   "fonte": "techmeme",
+   "peso": 3,
+   "titulo": "How a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks",
+   "link": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?st=GzxYcE&reflink=desktopwebshare_permalink",
+   "data": "2026-12-30T14:10:14Z",
+   "trecho": "",
+   "veiculo": "The Wall Street Journal",
+   "via": "https://www.techmeme.com/261230/p22#a261230p22",
+   "id": "i2"
+  },
+  {
+   "fonte": "techmeme",
+   "peso": 3,
+   "titulo": "NRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler from a planned $3.2B Texas gas plant and is in talks to supply another 2.4GW",
+   "link": "https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/",
+   "data": "2026-12-30T13:30:01Z",
+   "trecho": "",
+   "veiculo": "Reuters",
+   "via": "https://www.techmeme.com/261230/p21#a261230p21",
+   "id": "i3"
+  },
+  {
+   "fonte": "techmeme",
+   "peso": 3,
+   "titulo": "University of Oxford scientists and others develop an AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack",
+   "link": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+   "data": "2026-12-30T10:55:00Z",
+   "trecho": "",
+   "veiculo": "The Guardian",
+   "via": "https://www.techmeme.com/261230/p15#a261230p15",
+   "id": "i4"
+  },
+  {
+   "fonte": "techmeme",
+   "peso": 3,
+   "titulo": "Math professor Ermelinda DeLaViña received ~200 proofs for her collection of 500+ graph theory conjectures in 2026, up from one or two per year, driven by AI",
+   "link": "https://www.wsj.com/articles/ai-math-problems-2026-openai-anthropic-d1c8b313?st=Yf7uYN&reflink=desktopwebshare_permalink",
+   "data": "2026-12-30T10:15:02Z",
+   "trecho": "",
+   "veiculo": "The Wall Street Journal",
+   "via": "https://www.techmeme.com/261230/p14#a261230p14",
+   "id": "i5"
+  },
+  {
+   "fonte": "google",
+   "peso": 3,
+   "titulo": "60 of our biggest announcements in 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "data": "2026-12-29T15:00:00Z",
+   "trecho": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+   "veiculo": "Google",
+   "id": "i6"
+  },
+  {
+   "fonte": "google",
+   "peso": 3,
+   "titulo": "The latest AI news we announced in December 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "data": "2026-12-29T15:00:00Z",
+   "trecho": "Here are Google’s latest AI updates from December 2026",
+   "veiculo": "Google",
+   "id": "i7"
+  },
+  {
+   "fonte": "google",
+   "peso": 3,
+   "titulo": "6 ways to stick to your 2027 resolutions with Search",
+   "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "data": "2026-12-28T16:00:00Z",
+   "trecho": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+   "veiculo": "Google",
+   "id": "i8"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "Anthropic removes Claude feature that silently scanned your devices",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "data": "2026-12-29T11:11:29Z",
+   "trecho": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it…",
+   "veiculo": "The Verge",
+   "pontos": 657,
+   "discussao": "https://news.ycombinator.com/item?id=51101985",
+   "id": "i9"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "How to get the AI pop-ups in your Google Docs to go away",
+   "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "data": "2026-12-30T15:27:00Z",
+   "trecho": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "veiculo": "TechCrunch",
+   "id": "i10"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "data": "2026-12-30T14:28:47Z",
+   "trecho": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was…",
+   "veiculo": "The Verge",
+   "id": "i11"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "data": "2026-12-30T13:00:00Z",
+   "trecho": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud,…",
+   "veiculo": "The Verge",
+   "id": "i12"
+  },
+  {
+   "fonte": "simonwillison",
+   "peso": 2,
+   "titulo": "Quoting Helen Toner",
+   "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+   "data": "2026-12-30T12:44:22Z",
+   "trecho": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague…",
+   "veiculo": "Simon Willison",
+   "id": "i13"
+  },
+  {
+   "fonte": "techmeme",
+   "peso": 2,
+   "titulo": "Alibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images (Qwen)",
+   "link": "https://qwen.ai/blog?id=qwen-image-3.5",
+   "data": "2026-12-30T12:35:01Z",
+   "trecho": "",
+   "veiculo": "qwen.ai",
+   "via": "https://www.techmeme.com/261230/p19#a261230p19",
+   "id": "i14"
+  },
+  {
+   "fonte": "techmeme",
+   "peso": 2,
+   "titulo": "US AI labs remain vulnerable to IP exfiltration, including algorithmic secrets, codebases, and training pipelines, and such thefts might help China catch up (Redwood Research)",
+   "link": "https://www.redwoodresearch.org/blog/could-chinese-ip-theft-destroy-the",
+   "data": "2026-12-30T12:15:00Z",
+   "trecho": "",
+   "veiculo": "redwoodresearch.org",
+   "via": "https://www.techmeme.com/261230/p18#a261230p18",
+   "id": "i15"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "The year AI hacked it all",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "data": "2026-12-30T12:00:00Z",
+   "trecho": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every…",
+   "veiculo": "The Verge",
+   "id": "i16"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "data": "2026-12-30T11:00:48Z",
+   "trecho": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
+   "veiculo": "The Verge",
+   "id": "i17"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "China eyes AI breakthrough in chip design, but US models remain crucial to progress",
+   "link": "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
+   "data": "2026-12-30T09:00:09Z",
+   "trecho": "Chinese researchers are increasingly turning to artificial intelligence agents to write chip-design software in a push to work around tightening US tech curbs, even as new studies reveal that domestic AI models still depend on more capable American rivals to tackle the most demanding tasks. Recent studies and…",
+   "veiculo": "South China Morning Post",
+   "id": "i18"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "‘AI vs AI’: Hong Kong plans cyber defence trials as financial security threats grow",
+   "link": "https://www.scmp.com/business/banking-finance/article/3379776/ai-vs-ai-hong-kong-plans-cyber-defence-trials-financial-security-threats-grow",
+   "data": "2026-12-30T07:00:08Z",
+   "trecho": "The Hong Kong Monetary Authority (HKMA) plans to test the use of artificial intelligence tools to counter increasingly sophisticated AI-powered online threats next year as it seeks to bolster the financial sector’s defences amid a series of cybersecurity incidents. The city’s de facto central bank would introduce a…",
+   "veiculo": "South China Morning Post",
+   "id": "i19"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "China races to contain widening AI cyberattacks as businesses struggle to keep pace",
+   "link": "https://www.scmp.com/tech/policy/article/3379785/china-races-contain-widening-ai-cyberattacks-businesses-struggle-keep-pace",
+   "data": "2026-12-30T07:00:07Z",
+   "trecho": "China is rushing to contain a surging wave of artificial intelligence-assisted cyberattacks spreading beyond financial systems, prompting Beijing to urge businesses to pull the plug on breached networks. Experts warned that mainland Chinese firms lagged behind their Western peers in cybersecurity spending and…",
+   "veiculo": "South China Morning Post",
+   "id": "i20"
+  },
+  {
+   "fonte": "technode",
+   "peso": 2,
+   "titulo": "Lenovo’s leaked six-in-one ThinkBook concept doubles as a dual-monitor workstation",
+   "link": "https://technode.com/2026/12/30/lenovos-leaked-six-in-one-thinkbook-concept-doubles-as-a-dual-monitor-workstation/",
+   "data": "2026-12-30T06:20:52Z",
+   "trecho": "Lenovo is reportedly preparing to unveil a six-in-one ThinkBook AI PC concept at CES 2027, featuring two displays, a detachable keyboard and a dual-hinge design that allows the laptop to transform into a portable dual-monitor workstation. Leaked promotional materials show a Windows 11 device that resembles a…",
+   "veiculo": "TechNode",
+   "id": "i21"
+  },
+  {
+   "fonte": "technode",
+   "peso": 2,
+   "titulo": "Horizon Robotics overtakes Nvidia in China’s advanced driver-assistance chip market",
+   "link": "https://technode.com/2026/12/30/horizon-robotics-overtakes-nvidia-in-chinas-advanced-driver-assistance-chip-market/",
+   "data": "2026-12-30T06:18:44Z",
+   "trecho": "Horizon Robotics overtook Nvidia for the first time in monthly installations of chips powering advanced driver-assistance domain controllers in China, according to November data from automotive research firm NE Times. The Beijing-based chipmaker recorded 282,002 installations during the month, capturing a 29.65%…",
+   "veiculo": "TechNode",
+   "id": "i22"
+  },
+  {
+   "fonte": "technode",
+   "peso": 2,
+   "titulo": "Huawei expects annual revenue to surpass $150 billion for the first time",
+   "link": "https://technode.com/2026/12/30/huawei-expects-annual-revenue-to-surpass-150-billion-for-the-first-time/",
+   "data": "2026-12-30T06:18:34Z",
+   "trecho": "Huawei expects its 2026 revenue to exceed RMB 1 trillion (around $150 billion) for the first time, setting a new company record, rotating chairman Eric Xu said Wednesday in his annual New Year message. Xu also revealed that the number of smartphones, tablets and personal computers running Huawei’s HarmonyOS has…",
+   "veiculo": "TechNode",
+   "id": "i23"
+  },
+  {
+   "fonte": "technode",
+   "peso": 2,
+   "titulo": "ByteDance’s SeedWorld lets users draw motion paths to control AI-generated worlds",
+   "link": "https://technode.com/2026/12/30/bytedances-seedworld-lets-users-draw-motion-paths-to-control-ai-generated-worlds/",
+   "data": "2026-12-30T06:18:24Z",
+   "trecho": "ByteDance has detailed new capabilities of its SeedWorld model, allowing users to draw motion paths for individual objects and control how events unfold inside AI-generated environments. In one demonstration, a user drew a trajectory for an egg rolling across a table. The model independently generated a nearby cat…",
+   "veiculo": "TechNode",
+   "id": "i24"
+  },
+  {
+   "fonte": "technode",
+   "peso": 2,
+   "titulo": "DeepSeek suffers three service disruptions in a single day",
+   "link": "https://technode.com/2026/12/30/deepseek-suffers-three-service-disruptions-in-a-single-day/",
+   "data": "2026-12-30T06:17:30Z",
+   "trecho": "DeepSeek experienced three separate service disruptions on Tuesday, with intermittent performance issues affecting its web-based chatbot and API services for a combined 103 minutes. The first incident began at 3:25 p.m. Beijing time and lasted 34 minutes, followed by another 28-minute disruption at 4:41 p.m. A third…",
+   "veiculo": "TechNode",
+   "id": "i25"
+  },
+  {
+   "fonte": "technode",
+   "peso": 2,
+   "titulo": "Moonshot AI brings Kimi into drug discovery with new life sciences toolkit",
+   "link": "https://technode.com/2026/12/30/moonshot-ai-brings-kimi-into-drug-discovery-with-new-life-sciences-toolkit/",
+   "data": "2026-12-30T06:16:38Z",
+   "trecho": "Moonshot AI launched a life sciences toolkit for its Kimi AI assistant on Wednesday, expanding the company’s reach into pharmaceutical research and biomedical applications. The toolkit is available through both Kimi Work and Kimi.com. The suite integrates around 20 specialized research tools and connects to more than…",
+   "veiculo": "TechNode",
+   "id": "i26"
+  },
+  {
+   "fonte": "technode",
+   "peso": 2,
+   "titulo": "Alibaba launches Qwen-Audio-4 models trained partly on its own AI chips",
+   "link": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/",
+   "data": "2026-12-30T06:15:45Z",
+   "trecho": "Alibaba released its Qwen-Audio-4 family of voice AI models on Wednesday, with part of the post-training process completed on its proprietary Zhenwu AI chips developed by semiconductor subsidiary T-Head. The lineup includes models for real-time voice interaction, speech synthesis and speech recognition.…",
+   "veiculo": "TechNode",
+   "id": "i27"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "Meta AI chief Wang apologises for language after ‘humans are so stupid’ leak",
+   "link": "https://www.scmp.com/news/world/united-states-canada/article/3379757/meta-ai-chief-wang-apologises-language-after-humans-are-so-stupid-leak",
+   "data": "2026-12-30T03:36:22Z",
+   "trecho": "Meta’s chief of artificial intelligence Alexandr Wang apologised on Tuesday for using an ableist slur and other “provocative” language after The New York Times published excerpts from a private meeting he attended last summer. “We’re such retards. Humans are so stupid. A.I. is definitely going to be better at…",
+   "veiculo": "South China Morning Post",
+   "id": "i28"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "In annual letter, Huawei vows to bet big on AI computing infrastructure next year",
+   "link": "https://www.scmp.com/tech/article/3379754/annual-letter-huawei-vows-bet-big-ai-computing-infrastructure-next-year",
+   "data": "2026-12-30T03:30:22Z",
+   "trecho": "Fresh off hitting a record 1 trillion yuan (US$150 billion) in revenue this year, Huawei Technologies has vowed to bet big on AI computing infrastructure next year while bracing for intensifying global supply chain risks. In the Shenzhen-based giant’s annual New Year letter, posted online on Wednesday, rotating…",
+   "veiculo": "South China Morning Post",
+   "id": "i29"
+  },
+  {
+   "fonte": "technode",
+   "peso": 2,
+   "titulo": "OpenAI’s Skydive has a Chinese challenger. Is talking the new clicking?",
+   "link": "https://technode.com/2026/12/30/openais-skydive-has-a-chinese-challenger-is-talking-the-new-clicking/",
+   "data": "2026-12-30T02:52:36Z",
+   "trecho": "On Dec. 14, OpenAI introduced Skydive, allowing users to control computers through voice or text in real time. Two days later, Chinese AI hardware startup CyboPal unveiled a similar experimental desktop assistant, PauliBot. “The industry is changing so fast that waiting another month might have been too late,”…",
+   "veiculo": "TechNode",
+   "id": "i30"
+  },
+  {
+   "fonte": "simonwillison",
+   "peso": 2,
+   "titulo": "Jarvis",
+   "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+   "data": "2026-12-30T01:28:11Z",
+   "trecho": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+   "veiculo": "Simon Willison",
+   "id": "i31"
+  },
+  {
+   "fonte": "simonwillison",
+   "peso": 2,
+   "titulo": "Quoting Amos Wenger",
+   "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+   "data": "2026-12-30T01:19:23Z",
+   "trecho": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to…",
+   "veiculo": "Simon Willison",
+   "id": "i32"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "data": "2026-12-30T00:02:26Z",
+   "trecho": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+   "veiculo": "TechCrunch",
+   "id": "i33"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "data": "2026-12-29T23:23:56Z",
+   "trecho": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+   "veiculo": "TechCrunch",
+   "id": "i34"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "data": "2026-12-29T22:44:41Z",
+   "trecho": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans…",
+   "veiculo": "The Verge",
+   "id": "i35"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?",
+   "link": "https://www.scmp.com/tech/tech-war/article/3379638/muddled-middle-us-ai-chip-dilemma-restrict-chinas-rise-or-keep-selling-it",
+   "data": "2026-12-29T22:00:22Z",
+   "trecho": "When US President Donald Trump and President Xi Jinping met at the G20 summit in Florida earlier this month, their public displays of warmth were unmistakable. At the morning plenary, Trump yielded the floor to Xi, calling him “a friend of mine” who was “respected by everybody, especially me”. He later clapped Xi on…",
+   "veiculo": "South China Morning Post",
+   "id": "i36"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "Google says hacker stole code from 2 Gemini AI models in data breach",
+   "link": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
+   "data": "2026-12-29T20:56:01Z",
+   "trecho": "A hacker stole software code from two of Google’s recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, the Alphabet-owned company said on Tuesday, in what experts said was the first disclosed theft of AI technology from a major Silicon Valley firm. In a blog post, Google said the rogue actor exploited…",
+   "veiculo": "South China Morning Post",
+   "id": "i37"
+  },
+  {
+   "fonte": "simonwillison",
+   "peso": 2,
+   "titulo": "Datasette video advent calendar retrospective",
+   "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "data": "2026-12-29T20:24:35Z",
+   "trecho": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big…",
+   "veiculo": "Simon Willison",
+   "id": "i38"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "data": "2026-12-29T20:15:00Z",
+   "trecho": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+   "veiculo": "TechCrunch",
+   "id": "i39"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "data": "2026-12-29T16:05:00Z",
+   "trecho": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "veiculo": "TechCrunch",
+   "id": "i40"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "AI will get cheaper to use, and pricier to build, in 2027",
+   "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "data": "2026-12-29T15:45:00Z",
+   "trecho": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+   "veiculo": "TechCrunch",
+   "id": "i41"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "PlayStation has been training AI on your personal data for months",
+   "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "data": "2026-12-29T13:57:14Z",
+   "trecho": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's…",
+   "veiculo": "The Verge",
+   "id": "i42"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "MiniMax overhauls cybersecurity after AI systems repeatedly breach its defences",
+   "link": "https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences",
+   "data": "2026-12-29T13:30:10Z",
+   "trecho": "Chinese artificial intelligence developer MiniMax has overhauled its cybersecurity infrastructure after internal tests showed that AI systems were capable of repeatedly penetrating its defences, the company said on Monday. In a post on WeChat, the Shanghai-based company said its simulations of automated AI-powered…",
+   "veiculo": "South China Morning Post",
+   "id": "i43"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "Claude’s office suite is a logical step toward workplace slopification",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "data": "2026-12-29T13:00:00Z",
+   "trecho": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
+   "veiculo": "The Verge",
+   "id": "i44"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "A guide to Congress’ big plans for Big Tech",
+   "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "data": "2026-12-29T13:00:00Z",
+   "trecho": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy…",
+   "veiculo": "The Verge",
+   "id": "i45"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?",
+   "link": "https://www.scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise",
+   "data": "2026-12-29T12:30:11Z",
+   "trecho": "A sweeping US chip bill set to become law this week takes direct aim at China’s surging open-weight AI models, threatening to widen the technological gap with the US by up to nine months, even though analysts question how far Washington’s reach can extend. US President Donald Trump said on Sunday he would allow the…",
+   "veiculo": "South China Morning Post",
+   "id": "i46"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "Moore Threads targets US-China computing gap with new 256-chip AI system",
+   "link": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system",
+   "data": "2026-12-29T11:30:25Z",
+   "trecho": "Chinese graphics processing unit (GPU) maker Moore Threads Technology has unveiled a next-generation AI chip and a “supernode” system designed to train massive 10-trillion-parameter models, in a move that could intensify Beijing’s push to develop domestic alternatives to Nvidia hardware. Speaking at the company’s…",
+   "veiculo": "South China Morning Post",
+   "id": "i47"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "8 of mainland China’s top 10 billionaires lost wealth this year. Who defied the trend?",
+   "link": "https://www.scmp.com/business/money/article/3379500/8-chinas-top-10-billionaires-lost-wealth-year-who-defied-trend",
+   "data": "2026-12-29T10:00:17Z",
+   "trecho": "Eight of mainland China’s 10 richest people have seen their fortunes shrink this year amid global artificial intelligence stock volatility and geopolitical tensions, while two have bucked the trend. Worries over soaring AI spending could further shift investor sentiment towards business magnates in traditional…",
+   "veiculo": "South China Morning Post",
+   "id": "i48"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "SCMP Plus’ year in review 2026: artificial intelligence",
+   "link": "https://www.scmp.com/plus/economy/china-economy/article/3378492/scmp-plus-year-review-2026-artificial-intelligence",
+   "data": "2026-12-29T08:00:06Z",
+   "trecho": "Artificial intelligence (AI) moved out of the research lab and into the real world in 2026 as start-ups went from chasing benchmark scores to facing financial reality. Autonomous agents applied large language models to writing software code, rewiring enterprise workflows and powering apps, while equity markets…",
+   "veiculo": "South China Morning Post",
+   "id": "i49"
+  },
+  {
+   "fonte": "technode",
+   "peso": 2,
+   "titulo": "Alibaba’s Qwen to showcase new AI wearables at CES 2027",
+   "link": "https://technode.com/2026/12/29/alibabas-qwen-to-showcase-new-ai-wearables-at-ces-2027/",
+   "data": "2026-12-29T06:21:51Z",
+   "trecho": "Alibaba’s Qwen will showcase new AI hardware at CES 2027 in Las Vegas, with its upcoming lineup expected to include smart glasses and AI-powered earphones. The exhibition follows Qwen’s October launch of its N1 smart glasses series, which introduced features including biometric monitoring and eye-tracking controls.…",
+   "veiculo": "TechNode",
+   "id": "i50"
+  },
+  {
+   "fonte": "technode",
+   "peso": 2,
+   "titulo": "Ant Group’s robotics startup Robbyant raises nearly $900 million in Series A funding",
+   "link": "https://technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-million-in-series-a-funding/",
+   "data": "2026-12-29T06:20:47Z",
+   "trecho": "Robbyant, the embodied AI company backed by Ant Group, announced Tuesday that it has raised RMB 6 billion ($896 million) in a Series A funding round involving more than 20 institutional and strategic investors. Participants included China Telecom’s AI investment fund, Shenzhen Capital Group, Legend Capital, Primavera…",
+   "veiculo": "TechNode",
+   "id": "i51"
+  },
+  {
+   "fonte": "technode",
+   "peso": 2,
+   "titulo": "Moore Threads unveils new AI training and inference chips alongside 100,000-GPU cluster",
+   "link": "https://technode.com/2026/12/29/moore-threads-unveils-new-ai-training-and-inference-chips-alongside-100000-gpu-cluster/",
+   "data": "2026-12-29T06:19:42Z",
+   "trecho": "Chinese GPU maker Moore Threads unveiled its new flagship MTT S6000 training processor and MTT T1000 inference chip at its annual developer conference on Tuesday, alongside a supercomputing architecture designed to accommodate 100,000 GPUs. The S6000 supports native FP4 computation and higher-bandwidth connections…",
+   "veiculo": "TechNode",
+   "id": "i52"
+  },
+  {
+   "fonte": "technode",
+   "peso": 2,
+   "titulo": "Tencent adapts Claude Code and Codex frameworks to control robots",
+   "link": "https://technode.com/2026/12/29/tencent-adapts-claude-code-and-codex-frameworks-to-control-robots/",
+   "data": "2026-12-29T06:19:09Z",
+   "trecho": "Tencent has unveiled Hypa, short for Hunyuan Physical Agent, a research framework that adapts AI coding agent architectures used by Claude Code and OpenAI’s Codex to control robots and perform physical tasks. The framework gives AI agents five interfaces for accessing robot specifications, checking joint positions…",
+   "veiculo": "TechNode",
+   "id": "i53"
+  },
+  {
+   "fonte": "technode",
+   "peso": 2,
+   "titulo": "Moonshot AI opens Kimi K3.2 Flash API with output pricing of $1.20 per million tokens",
+   "link": "https://technode.com/2026/12/29/moonshot-ai-opens-kimi-k3-2-flash-api-with-output-pricing-of-1-20-per-million-tokens/",
+   "data": "2026-12-29T06:18:36Z",
+   "trecho": "Moonshot AI opened API access to Kimi K3.2 Flash on Monday, six days after introducing its first Flash model. The company charges RMB 2 ($0.30) per million input tokens and RMB 8 ($1.20) per million output tokens. Cached input costs just RMB 0.04 ($0.006) per million tokens, a 98% reduction from standard input…",
+   "veiculo": "TechNode",
+   "id": "i54"
+  },
+  {
+   "fonte": "technode",
+   "peso": 2,
+   "titulo": "ByteDance’s microdrama app PineDrama reaches 50 million monthly users in under a year",
+   "link": "https://technode.com/2026/12/29/bytedances-microdrama-app-pinedrama-reaches-50-million-monthly-users-in-under-a-year/",
+   "data": "2026-12-29T06:18:05Z",
+   "trecho": "ByteDance’s overseas microdrama app PineDrama has attracted 144 million downloads worldwide and reached 50 million monthly active users since launching in January, according to market research firm Sensor Tower. The app briefly climbed to fifth place among free non-gaming iPhone apps in the US App Store in late…",
+   "veiculo": "TechNode",
+   "id": "i55"
+  },
+  {
+   "fonte": "technode",
+   "peso": 2,
+   "titulo": "DeepSeek accounts for more than half of all AI token usage on OpenRouter",
+   "link": "https://technode.com/2026/12/29/deepseek-accounts-for-more-than-half-of-all-ai-token-usage-on-openrouter/",
+   "data": "2026-12-29T06:17:54Z",
+   "trecho": "DeepSeek accounted for 56.3% of total token consumption on AI model aggregation platform OpenRouter in the week ending December 27, with three versions of its V4.1 Flash model collectively processing 157.5 trillion tokens. Overall weekly token consumption on OpenRouter fell from 308 trillion to 280 trillion, but…",
+   "veiculo": "TechNode",
+   "id": "i56"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "Ant Group’s embodied AI spin-off Robbyant raises US$896.2 million in maiden funding round",
+   "link": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round",
+   "data": "2026-12-29T05:01:11Z",
+   "trecho": "Robbyant, the embodied artificial intelligence firm spun out of Chinese fintech giant Ant Group, has closed a 6 billion yuan (US$896.2 million) maiden funding round, capitalising on strong investor appetite for the software powering China’s fast-growing robotics sector. The round drew backing from more than 20…",
+   "veiculo": "South China Morning Post",
+   "id": "i57"
+  },
+  {
+   "fonte": "scmp",
+   "peso": 2,
+   "titulo": "Year-in-review: milestones that defined China’s chip self-sufficiency drive in 2026",
+   "link": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026",
+   "data": "2026-12-29T02:00:08Z",
+   "trecho": "As 2026 nears its end, China’s semiconductor industry can look back on a year spent pivoting from survival to aggressive scaling, and from home-grown artificial intelligence accelerators to breakthroughs in memory and foundational manufacturing tools. Despite tightened Washington export controls, the country’s…",
+   "veiculo": "South China Morning Post",
+   "id": "i58"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "data": "2026-12-28T22:30:28Z",
+   "trecho": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+   "veiculo": "TechCrunch",
+   "id": "i59"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "Can a word-guessing game keep AI under control?",
+   "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "data": "2026-12-28T21:27:00Z",
+   "trecho": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "veiculo": "TechCrunch",
+   "id": "i60"
+  },
+  {
+   "fonte": "techcrunch",
+   "peso": 2,
+   "titulo": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "data": "2026-12-28T20:33:01Z",
+   "trecho": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "veiculo": "TechCrunch",
+   "id": "i61"
+  },
+  {
+   "fonte": "verge",
+   "peso": 2,
+   "titulo": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "data": "2026-12-28T15:13:10Z",
+   "trecho": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with…",
+   "veiculo": "The Verge",
+   "id": "i62"
+  },
+  {
+   "fonte": "ars",
+   "peso": 2,
+   "titulo": "2026 was the year that AI changed security forever",
+   "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "data": "2026-12-28T13:00:38Z",
+   "trecho": "The good, the bad, and the hype of AI's role in today's security regimens.",
+   "veiculo": "Ars Technica",
+   "id": "i63"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Anthropic is stealing researchers' work and banning their accounts?",
+   "link": "https://twitter.com/centendwiz/status/2137249654743941211",
+   "data": "2026-12-28T12:36:17Z",
+   "trecho": "",
+   "veiculo": "X",
+   "pontos": 2062,
+   "discussao": "https://news.ycombinator.com/item?id=51086611",
+   "id": "i64"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Check if Claude Desktop's hidden device check ran on your computer",
+   "link": "https://github.com/LayoutXML/Umber-Finch-check",
+   "data": "2026-12-28T20:36:56Z",
+   "trecho": "",
+   "veiculo": "GitHub",
+   "pontos": 1145,
+   "discussao": "https://news.ycombinator.com/item?id=51093851",
+   "id": "i65"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+   "data": "2026-12-30T04:39:27Z",
+   "trecho": "",
+   "veiculo": "X",
+   "pontos": 1129,
+   "discussao": "https://news.ycombinator.com/item?id=51114459",
+   "id": "i66"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Removing a fraud prevention test from Claude",
+   "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "data": "2026-12-29T01:18:53Z",
+   "trecho": "",
+   "veiculo": "support.claude.com",
+   "pontos": 1109,
+   "discussao": "https://news.ycombinator.com/item?id=51097445",
+   "id": "i67"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "I'm starting to feel like I need a lawyer present when talking to Claude",
+   "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
+   "data": "2026-12-29T14:26:54Z",
+   "trecho": "",
+   "veiculo": "X",
+   "pontos": 996,
+   "discussao": "https://news.ycombinator.com/item?id=51104148",
+   "id": "i68"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "The Mind of a DeepSeek Engineer",
+   "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "data": "2026-12-28T19:51:59Z",
+   "trecho": "",
+   "veiculo": "fredgao.com",
+   "pontos": 894,
+   "discussao": "https://news.ycombinator.com/item?id=51093131",
+   "id": "i69"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Why Anthropic is a bad company",
+   "link": "https://osano.ai/words/anthropic-is-evil",
+   "data": "2026-12-29T18:35:08Z",
+   "trecho": "",
+   "veiculo": "osano.ai",
+   "pontos": 756,
+   "discussao": "https://news.ycombinator.com/item?id=51107845",
+   "id": "i70"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "OpenRouter for Uncensored Models",
+   "link": "https://openuncensored.com",
+   "data": "2026-12-29T01:30:04Z",
+   "trecho": "",
+   "veiculo": "openuncensored.com",
+   "pontos": 718,
+   "discussao": "https://news.ycombinator.com/item?id=51097527",
+   "id": "i71"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+   "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "data": "2026-12-29T11:37:46Z",
+   "trecho": "",
+   "veiculo": "notebookcheck.net",
+   "pontos": 716,
+   "discussao": "https://news.ycombinator.com/item?id=51102198",
+   "id": "i72"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "link": "https://github.com/simeronAI/marlin",
+   "data": "2026-12-29T15:45:09Z",
+   "trecho": "",
+   "veiculo": "GitHub",
+   "pontos": 580,
+   "discussao": "https://news.ycombinator.com/item?id=51105330",
+   "id": "i73"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Fraude – Anthropic Wall of Shame",
+   "link": "https://edison-land.github.io/fraude/?lang=en",
+   "data": "2026-12-28T20:39:57Z",
+   "trecho": "",
+   "veiculo": "edison-land.github.io",
+   "pontos": 533,
+   "discussao": "https://news.ycombinator.com/item?id=51093899",
+   "id": "i74"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Every \"rogue AI\" incident was prompted to go rogue",
+   "link": "https://emeraldbook.org/news/dec-2526-2/",
+   "data": "2026-12-29T04:13:21Z",
+   "trecho": "",
+   "veiculo": "emeraldbook.org",
+   "pontos": 470,
+   "discussao": "https://news.ycombinator.com/item?id=51098769",
+   "id": "i75"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "SomebodyGPT – Humans Replace AI",
+   "link": "https://somebodygpt.com/",
+   "data": "2026-12-28T12:39:41Z",
+   "trecho": "",
+   "veiculo": "somebodygpt.com",
+   "pontos": 401,
+   "discussao": "https://news.ycombinator.com/item?id=51086663",
+   "id": "i76"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Small, quirky, needy: building language models from scratch [video]",
+   "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+   "data": "2026-12-29T16:30:26Z",
+   "trecho": "",
+   "veiculo": "media.ccc.de",
+   "pontos": 291,
+   "discussao": "https://news.ycombinator.com/item?id=51106023",
+   "id": "i77"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "ChatGPT is not your friend",
+   "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+   "data": "2026-12-30T01:09:28Z",
+   "trecho": "",
+   "veiculo": "schwitzsplinters.blogspot.com",
+   "pontos": 246,
+   "discussao": "https://news.ycombinator.com/item?id=51112813",
+   "id": "i78"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+   "data": "2026-12-29T15:18:47Z",
+   "trecho": "",
+   "veiculo": "reddit.com",
+   "pontos": 220,
+   "discussao": "https://news.ycombinator.com/item?id=51104907",
+   "id": "i79"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Anthropic has lost the plot",
+   "link": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+   "data": "2026-12-29T10:49:54Z",
+   "trecho": "",
+   "veiculo": "garymarcus.substack.com",
+   "pontos": 197,
+   "discussao": "https://news.ycombinator.com/item?id=51101800",
+   "id": "i80"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+   "link": "https://github.com/colombo-77/trapman",
+   "data": "2026-12-29T11:30:35Z",
+   "trecho": "",
+   "veiculo": "GitHub",
+   "pontos": 170,
+   "discussao": "https://news.ycombinator.com/item?id=51102137",
+   "id": "i81"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Mistral AI discloses breach, asks users to rotate credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "data": "2026-12-28T18:06:20Z",
+   "trecho": "",
+   "veiculo": "bleepingcomputer.com",
+   "pontos": 168,
+   "discussao": "https://news.ycombinator.com/item?id=51091536",
+   "id": "i82"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "AI is making everything sound the same",
+   "link": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+   "data": "2026-12-29T05:47:47Z",
+   "trecho": "",
+   "veiculo": "thereader.mitpress.mit.edu",
+   "pontos": 155,
+   "discussao": "https://news.ycombinator.com/item?id=51099528",
+   "id": "i83"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant",
+   "link": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+   "data": "2026-12-29T20:48:02Z",
+   "trecho": "",
+   "veiculo": "The New York Times",
+   "pontos": 142,
+   "discussao": "https://news.ycombinator.com/item?id=51109732",
+   "id": "i84"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+   "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+   "data": "2026-12-30T02:47:06Z",
+   "trecho": "",
+   "veiculo": "soullessmusic.com",
+   "pontos": 104,
+   "discussao": "https://news.ycombinator.com/item?id=51113632",
+   "id": "i85"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Trust in Claude Is Eroding",
+   "link": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+   "data": "2026-12-29T20:46:58Z",
+   "trecho": "",
+   "veiculo": "daringfireball.net",
+   "pontos": 104,
+   "discussao": "https://news.ycombinator.com/item?id=51109718",
+   "id": "i86"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Anthropic ignores training opt-out if your account is flagged for safety review",
+   "link": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+   "data": "2026-12-29T16:08:33Z",
+   "trecho": "",
+   "veiculo": "web.archive.org",
+   "pontos": 102,
+   "discussao": "https://news.ycombinator.com/item?id=51105698",
+   "id": "i87"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "American companies must protect 'open-weight' AI from regulatory capture",
+   "link": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+   "data": "2026-12-28T23:38:45Z",
+   "trecho": "",
+   "veiculo": "Fortune",
+   "pontos": 99,
+   "discussao": "https://news.ycombinator.com/item?id=51096430",
+   "id": "i88"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+   "link": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+   "data": "2026-12-29T19:02:16Z",
+   "trecho": "",
+   "veiculo": "darklight1.substack.com",
+   "pontos": 91,
+   "discussao": "https://news.ycombinator.com/item?id=51108219",
+   "id": "i89"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
+   "link": "https://news.ycombinator.com/item?id=51104172",
+   "data": "2026-12-29T14:28:09Z",
+   "trecho": "",
+   "veiculo": "news.ycombinator.com",
+   "pontos": 85,
+   "discussao": "https://news.ycombinator.com/item?id=51104172",
+   "id": "i90"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Claude Desktop ran hidden system checks on users' PCs",
+   "link": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
+   "data": "2026-12-28T18:51:26Z",
+   "trecho": "",
+   "veiculo": "neowin.net",
+   "pontos": 83,
+   "discussao": "https://news.ycombinator.com/item?id=51092266",
+   "id": "i91"
+  },
+  {
+   "fonte": "hn",
+   "peso": 1,
+   "titulo": "Anthropic under fire for hoovering up metadata on Claude users",
+   "link": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+   "data": "2026-12-29T05:03:20Z",
+   "trecho": "",
+   "veiculo": "The Register",
+   "pontos": 81,
+   "discussao": "https://news.ycombinator.com/item?id=51099141",
+   "id": "i92"
+  },
+  {
+   "fonte": "tecnoblog",
+   "peso": 1,
+   "titulo": "Chefe da Meta chama humanos de “retardados” e diz que IA nos suplantará; depois, pede desculpas",
+   "link": "https://tecnoblog.net/noticias/chefe-da-meta-chama-humanos-de-retardados-e-diz-que-ia-nos-suplantara-depois-pede-desculpas/",
+   "data": "2026-12-30T16:21:06Z",
+   "trecho": "Alexandr Wang afirmou, em evento privado, que a inteligência artificial será mais competente que os humanos nos negócios. Chefe da Meta chama humanos de “retardados” e diz que IA nos suplantará; depois, pede desculpas",
+   "veiculo": "Tecnoblog",
+   "id": "i93"
+  },
+  {
+   "fonte": "tecnoblog",
+   "peso": 1,
+   "titulo": "IA em 2026: modelos poderosos, agentes autônomos e muita polêmica",
+   "link": "https://tecnoblog.net/noticias/ia-em-2026-modelos-poderosos-agentes-autonomos-e-muita-polemica/",
+   "data": "2026-12-30T15:09:22Z",
+   "trecho": "Claude Mythos, casamento entre agentes e crise na Nvidia marcaram um ano de avanços e controvérsias no setor. IA em 2026: modelos poderosos, agentes autônomos e muita polêmica",
+   "veiculo": "Tecnoblog",
+   "id": "i94"
+  },
+  {
+   "fonte": "tecnoblog",
+   "peso": 1,
+   "titulo": "Ar-condicionado LG Dual Inverter de 9.000 BTUs tem 36% OFF no Magalu",
+   "link": "https://tecnoblog.net/achados/ar-condicionado-lg-dual-inverter-de-9-000-btus-tem-36-off-no-magalu/",
+   "data": "2026-12-30T12:45:57Z",
+   "trecho": "Ar-condicionado Split LG Dual Inverter AI Voice possui seis níveis de ventilação, resfria ambientes de até 15 m² e pode alcançar até 70% de eficiência energética Ar-condicionado LG Dual Inverter de 9.000 BTUs tem 36% OFF no Magalu",
+   "veiculo": "Tecnoblog",
+   "id": "i95"
+  },
+  {
+   "fonte": "tecnoblog",
+   "peso": 1,
+   "titulo": "Anthropic admite que Claude também coletava dados de celulares",
+   "link": "https://tecnoblog.net/noticias/anthropic-admite-que-claude-tambem-coletava-dados-de-celulares/",
+   "data": "2026-12-30T12:16:45Z",
+   "trecho": "Empresa diz que interrompeu a coleta de informações em dispositivos Android e iOS. Código responsável pelas verificações ainda será removido dos apps. Anthropic admite que Claude também coletava dados de celulares",
+   "veiculo": "Tecnoblog",
+   "id": "i96"
+  },
+  {
+   "fonte": "tecnoblog",
+   "peso": 1,
+   "titulo": "Surpresa natalina: hacker invade Google e rouba código do Gemini",
+   "link": "https://tecnoblog.net/noticias/surpresa-natalina-hacker-invade-google-e-rouba-codigo-do-gemini/",
+   "data": "2026-12-30T11:50:50Z",
+   "trecho": "Ataque atingiu dois modelos de IA em um ambiente de testes na nuvem. Empresa diz que não há indícios de acesso a dados de usuários. Surpresa natalina: hacker invade Google e rouba código do Gemini",
+   "veiculo": "Tecnoblog",
+   "id": "i97"
+  },
+  {
+   "fonte": "tecnoblog",
+   "peso": 1,
+   "titulo": "Laboratórios da China adotam “No Claude” e se posicionam contra Anthropic",
+   "link": "https://tecnoblog.net/noticias/laboratorios-da-china-adotam-no-claude-e-se-posicionam-contra-anthropic/",
+   "data": "2026-12-29T23:07:46Z",
+   "trecho": "Desenvolvedores de IA no país optam por limitar acesso de modelos proprietários à tecnologia da empresa estadunidense. Laboratórios da China adotam “No Claude” e se posicionam contra Anthropic",
+   "veiculo": "Tecnoblog",
+   "id": "i98"
+  },
+  {
+   "fonte": "tecnoblog",
+   "peso": 1,
+   "titulo": "Suas imagens de IA estão piorando o calor? Calma, que a gente explica",
+   "link": "https://tecnoblog.net/noticias/arte-com-ia-e-onda-de-calor-afinal-o-que-uma-coisa-tem-a-ver-com-a-outra/",
+   "data": "2026-12-29T19:27:48Z",
+   "trecho": "Popularização da inteligência artificial aumenta demanda por processamento. Brasil tem 535 data centers em operação. Suas imagens de IA estão piorando o calor? Calma, que a gente explica",
+   "veiculo": "Tecnoblog",
+   "id": "i99"
+  },
+  {
+   "fonte": "tecnoblog",
+   "peso": 1,
+   "titulo": "ChatGPT permite testar apps para iPhone sem precisar de um Mac",
+   "link": "https://tecnoblog.net/noticias/chatgpt-permite-testar-apps-para-iphone-sem-precisar-de-um-mac/",
+   "data": "2026-12-29T15:19:32Z",
+   "trecho": "Codex Cloud passa a oferecer prévias interativas de aplicativos para iPhone e iPad. ChatGPT permite testar apps para iPhone sem precisar de um Mac",
+   "veiculo": "Tecnoblog",
+   "id": "i100"
+  },
+  {
+   "fonte": "tecnoblog",
+   "peso": 1,
+   "titulo": "Fone que grava e transcreve conversas com IA é homologado no Brasil",
+   "link": "https://tecnoblog.net/noticias/fone-que-grava-e-transcreve-conversas-com-ia-e-homologado-no-brasil/",
+   "data": "2026-12-29T14:10:24Z",
+   "trecho": "Nothing Ear (Note) consegue gravar reuniões mesmo sem o celular por perto. Fone que grava e transcreve conversas com IA é homologado no Brasil",
+   "veiculo": "Tecnoblog",
+   "id": "i101"
+  },
+  {
+   "fonte": "tecnoblog",
+   "peso": 1,
+   "titulo": "VibePhoto: Microsoft refez galeria do Windows com IA",
+   "link": "https://tecnoblog.net/noticias/vibephoto-microsoft-refez-galeria-do-windows-com-ia/",
+   "data": "2026-12-28T15:28:28Z",
+   "trecho": "Agentes de IA escreveram a maior parte da nova interface do aplicativo Fotos. VibePhoto: Microsoft refez galeria do Windows com IA",
+   "veiculo": "Tecnoblog",
+   "id": "i102"
+  }
+ ],
+ "editor": {
+  "aprovada": true,
+  "acoes": [
+   "Barrado antes da redação, fonte única sem reputação: Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "Barrado antes da redação, fonte única sem reputação: OpenRouter for Uncensored Models",
+   "Barrado antes da redação, fonte única sem reputação: Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "Barrado antes da redação, fonte única sem reputação: Every \"rogue AI\" incident was prompted to go rogue",
+   "Barrado antes da redação, fonte única sem reputação: What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+   "Barrado antes da redação, fonte única sem reputação: Small, quirky, needy: building language models from scratch [video]",
+   "Barrado antes da redação, fonte única sem reputação: US AI labs remain vulnerable to IP exfiltration, including algorithmic secrets, ",
+   "Corrigido (A Anthropic publicou o fato em canal próprio, então a informação deve ser atribuída a ela, com os detalhes concretos.): Anthropic remove do Claude módulo que coletava dados de dispositivos sem avisar",
+   "Corrigido (O anúncio é do Google e deve ser atribuído a ele, com os detalhes de como ocorreu a invasão.): Google diz que hacker roubou código de dois modelos Gemini"
+  ],
+  "revisao": {
+   "a1": {
+    "veredito": "corrigir",
+    "motivo": "A Anthropic publicou o fato em canal próprio, então a informação deve ser atribuída a ela, com os detalhes concretos."
+   },
+   "a6": {
+    "veredito": "ok",
+    "motivo": "Os números e o título conferem com o texto do TechNode, sem acusação envolvida."
+   },
+   "a8": {
+    "veredito": "corrigir",
+    "motivo": "O anúncio é do Google e deve ser atribuído a ele, com os detalhes de como ocorreu a invasão."
+   }
+  }
+ },
+ "movimentos": [
+  {
+   "id": "1131d132ef01",
+   "lab": "tencent",
+   "fonte": "Hugging Face",
+   "link": "https://huggingface.co/tencent/Joi-C1-Avatar",
+   "data": "2026-12-22",
+   "chaves": [
+    "hf:tencent/Joi-C1-Avatar"
+   ],
+   "tipo": "modelo",
+   "pt": {
+    "titulo": "Joi-C1-Avatar, da Tencent, sai com pesos abertos no Hugging Face",
+    "simples": "A Tencent publicou de forma aberta o Joi-C1-Avatar, um modelo que gera vídeo a partir de imagem.",
+    "tecnico": "Joi-C1-Avatar, image-to-video, pesos abertos no Hugging Face."
+   },
+   "en": {
+    "titulo": "Joi-C1-Avatar from Tencent released with open weights on Hugging Face",
+    "simples": "Tencent has openly published Joi-C1-Avatar, a model that generates video from an image.",
+    "tecnico": "Joi-C1-Avatar, image-to-video, open weights on Hugging Face."
+   }
+  }
+ ],
+ "movimentos_ignorados": [],
+ "fontes_movimentos": {
+  "anthropic": {
+   "ok": true,
+   "itens": 27
+  },
+  "openai": {
+   "ok": true,
+   "itens": 2
+  },
+  "google_api": {
+   "ok": true,
+   "itens": 0
+  },
+  "google_app": {
+   "ok": true,
+   "itens": 0
+  },
+  "deepseek": {
+   "ok": false,
+   "erro": "RuntimeError: link de noticias nao encontrado"
+  },
+  "z-ai": {
+   "ok": true,
+   "itens": 0
+  },
+  "minimax": {
+   "ok": true,
+   "itens": 0
+  },
+  "moonshotai": {
+   "ok": true,
+   "itens": 1
+  },
+  "qwen": {
+   "ok": true,
+   "itens": 0
+  },
+  "hf": {
+   "ok": true,
+   "itens": 4
+  }
+ }
+}
