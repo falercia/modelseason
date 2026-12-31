@@ -1,0 +1,359 @@
+{
+ "versao": 1,
+ "dia": "2026-12-31",
+ "gerado_em": "2026-12-31T15:19:19Z",
+ "fontes": {
+  "catalogo": [
+   "2026-12-24",
+   "2026-12-31"
+  ],
+  "trafego": "2026-12-30"
+ },
+ "citacao": "Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-31",
+ "licenca": "CC BY 4.0",
+ "estado": {
+  "ultimo_dia": "2026-12-30",
+  "lider_7d": "deepseek/deepseek-v4.1-flash-20261214",
+  "top10_7d": [
+   "deepseek/deepseek-v4.1-flash-20261214",
+   "deepseek/deepseek-v4.1-flash-20261017",
+   "tencent/hy4.1-flash-20261224",
+   "deepseek/deepseek-v4.1-flash-20260910",
+   "openai/gpt-6-luna-20260922",
+   "z-ai/glm-5.3-flash-20260826",
+   "upstage/solar-mini-4-5-20261125",
+   "moonshotai/kimi-k3.1-pro-20261023",
+   "meta/muse-ember-1.1-20261208",
+   "minimax/minimax-m4-20261203"
+  ]
+ },
+ "principal": "preco:deepseek/deepseek-v4.1-flash-20261214",
+ "eventos": [
+  {
+   "tipo": "preco",
+   "slug": "deepseek/deepseek-v4.1-flash-20261214",
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "nome": "DeepSeek V4.1 Flash 1214",
+   "lab": "DeepSeek",
+   "vendor": "deepseek",
+   "dados": {
+    "de": 0.04,
+    "para": 0.2625,
+    "variacao_pct": 556.2,
+    "entrada_de": 0.02,
+    "entrada_para": 0.15,
+    "saida_de": 0.1,
+    "saida_para": 0.6,
+    "desde": "2026-12-30"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 41.92,
+     "rank_7d": 1,
+     "pico_share": 41.157,
+     "semanas_com_volume": 2
+    },
+    "laboratorio": {
+     "share_tokens": 59.72,
+     "share_gasto": 18.95
+    }
+   },
+   "relevancia": 70
+  },
+  {
+   "tipo": "top10",
+   "slug": "minimax/minimax-m4-20261203",
+   "id": null,
+   "nome": "MiniMax M4",
+   "lab": "MiniMax",
+   "vendor": "minimax",
+   "dados": {
+    "posicao": 10,
+    "share": 1.46,
+    "lancamento": "2026-12-03"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 1.46,
+     "rank_7d": 10,
+     "pico_share": 0.807,
+     "semanas_com_volume": 4
+    },
+    "laboratorio": {
+     "share_tokens": 2.02,
+     "share_gasto": 2.17
+    }
+   },
+   "relevancia": 53
+  },
+  {
+   "tipo": "preco",
+   "slug": "z-ai/glm-5.3-20260816",
+   "id": "z-ai/glm-5.3",
+   "nome": "GLM 5.3",
+   "lab": "Z.ai (GLM)",
+   "vendor": "z-ai",
+   "dados": {
+    "de": 0.8375,
+    "para": 0.4466,
+    "variacao_pct": -46.7,
+    "entrada_de": 0.45,
+    "entrada_para": 0.0774,
+    "saida_de": 2.0,
+    "saida_para": 1.554,
+    "desde": "2026-12-30"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.75,
+     "rank_7d": 21,
+     "pico_share": 3.165,
+     "semanas_com_volume": 19
+    },
+    "laboratorio": {
+     "share_tokens": 3.84,
+     "share_gasto": 2.23,
+     "lider": {
+      "slug": "z-ai/glm-5.3-flash-20260826",
+      "nome": "GLM 5.3 Flash",
+      "share_7d": 2.16,
+      "preco_misto": 0.1187
+     }
+    }
+   },
+   "relevancia": 32
+  },
+  {
+   "tipo": "removido",
+   "slug": "fish-audio/s1-20260729",
+   "id": "fish-audio/s1",
+   "nome": "S1",
+   "lab": "Fish Audio",
+   "vendor": "fish-audio",
+   "dados": {
+    "visto_em": "2026-12-30",
+    "expira": "2026-12-31"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "removido",
+   "slug": "fish-audio/transcribe-1-20260729",
+   "id": "fish-audio/transcribe-1",
+   "nome": "Transcribe 1",
+   "lab": "Fish Audio",
+   "vendor": "fish-audio",
+   "dados": {
+    "visto_em": "2026-12-30",
+    "expira": "2026-12-31"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "removido",
+   "slug": "microsoft/mai-voice-2",
+   "id": "microsoft/mai-voice-2",
+   "nome": "MAI-Voice-2",
+   "lab": "Microsoft",
+   "vendor": "microsoft",
+   "dados": {
+    "visto_em": "2026-12-30",
+    "expira": "2026-12-31"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "removido",
+   "slug": "microsoft/mai-voice-2-flash-20260723",
+   "id": "microsoft/mai-voice-2-flash",
+   "nome": "MAI-Voice-2-Flash",
+   "lab": "Microsoft",
+   "vendor": "microsoft",
+   "dados": {
+    "visto_em": "2026-12-30",
+    "expira": "2026-12-31"
+   },
+   "cruzamento": {
+    "modelo": null,
+    "laboratorio": null
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "removido",
+   "slug": "microsoft/phi-4",
+   "id": "microsoft/phi-4",
+   "nome": "Phi 4",
+   "lab": "Microsoft",
+   "vendor": "microsoft",
+   "dados": {
+    "visto_em": "2026-12-30",
+    "expira": "2026-12-31"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 1.12,
+     "semanas_com_volume": 14
+    },
+    "laboratorio": null
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "removido",
+   "slug": "mistralai/codestral-2508",
+   "id": "mistralai/codestral-2508",
+   "nome": "Codestral 2508",
+   "lab": "Mistral AI",
+   "vendor": "mistralai",
+   "dados": {
+    "visto_em": "2026-12-30",
+    "expira": "2026-12-31"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.0,
+     "rank_7d": null,
+     "pico_share": 0.08,
+     "semanas_com_volume": 4
+    },
+    "laboratorio": {
+     "share_tokens": 1.72,
+     "share_gasto": 0.25,
+     "lider": {
+      "slug": "mistralai/mistral-5-flash-20261217",
+      "nome": "Mistral 5 Flash",
+      "share_7d": 1.18,
+      "preco_misto": 0.123
+     }
+    }
+   },
+   "relevancia": 30
+  },
+  {
+   "tipo": "preco",
+   "slug": "tencent/hy4-flash-20261116",
+   "id": "tencent/hy4-flash",
+   "nome": "Hy4 flash",
+   "lab": "Tencent",
+   "vendor": "tencent",
+   "dados": {
+    "de": 0.0614,
+    "para": 0.0875,
+    "variacao_pct": 42.6,
+    "entrada_de": 0.035,
+    "entrada_para": 0.05,
+    "saida_de": 0.1405,
+    "saida_para": 0.2,
+    "desde": "2026-12-30"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.11,
+     "rank_7d": 51,
+     "pico_share": 34.779,
+     "semanas_com_volume": 6
+    },
+    "laboratorio": {
+     "share_tokens": 6.7,
+     "share_gasto": 0.72,
+     "lider": {
+      "slug": "tencent/hy4.1-flash-20261224",
+      "nome": "Hy4.1 flash",
+      "share_7d": 8.48,
+      "preco_misto": 0.0614
+     }
+    }
+   },
+   "relevancia": 29
+  },
+  {
+   "tipo": "preco",
+   "slug": "z-ai/glm-5.2-20260616",
+   "id": "z-ai/glm-5.2",
+   "nome": "GLM 5.2",
+   "lab": "Z.ai (GLM)",
+   "vendor": "z-ai",
+   "dados": {
+    "de": 1.07,
+    "para": 1.3487,
+    "variacao_pct": 26.1,
+    "entrada_de": 0.62,
+    "entrada_para": 0.065,
+    "saida_de": 2.42,
+    "saida_para": 5.2,
+    "desde": "2026-12-30"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.13,
+     "rank_7d": 47,
+     "pico_share": 6.065,
+     "semanas_com_volume": 28
+    },
+    "laboratorio": {
+     "share_tokens": 3.84,
+     "share_gasto": 2.23,
+     "lider": {
+      "slug": "z-ai/glm-5.3-flash-20260826",
+      "nome": "GLM 5.3 Flash",
+      "share_7d": 2.16,
+      "preco_misto": 0.1187
+     }
+    }
+   },
+   "relevancia": 26
+  },
+  {
+   "tipo": "preco",
+   "slug": "google/gemma-4-26b-a4b-it-20260403",
+   "id": "google/gemma-4-26b-a4b-it",
+   "nome": "Gemma 4 26B A4B",
+   "lab": "Google",
+   "vendor": "google",
+   "dados": {
+    "de": 0.1125,
+    "para": 0.0894,
+    "variacao_pct": -20.6,
+    "entrada_de": 0.075,
+    "entrada_para": 0.0455,
+    "saida_de": 0.225,
+    "saida_para": 0.221,
+    "desde": "2026-12-30"
+   },
+   "cruzamento": {
+    "modelo": {
+     "share_7d": 0.16,
+     "rank_7d": 46,
+     "pico_share": 0.737,
+     "semanas_com_volume": 37
+    },
+    "laboratorio": {
+     "share_tokens": 2.58,
+     "share_gasto": 12.91,
+     "lider": {
+      "slug": "google/gemini-4-neon-20261118",
+      "nome": "Gemini 4 Neon",
+      "share_7d": 0.91,
+      "preco_misto": 6.0
+     }
+    }
+   },
+   "relevancia": 25
+  }
+ ]
+}
